@@ -1,0 +1,108 @@
+{
+  "provenance": {
+    "video": "lvbench",
+    "clip_id": 0,
+    "clip_sha256": "ffd283394bf06e62444e51ca1f4f1508452c72c52066fecf30e059edea186763",
+    "memory_input_signature": "ceda392d36f196f48cf5bd72bca5abd966df60bc00eba30d9ee53d7a23fe7630",
+    "formal_input_signature_match": true,
+    "source": "first actual formal clip, empty initial graph",
+    "face_identity_count": 2,
+    "voice_identity_count": 1
+  },
+  "rows": [
+    {
+      "video": "lvbench",
+      "clip_id": 0,
+      "repeat": 0,
+      "warmup": true,
+      "input_tokens": 23133,
+      "seconds": 2.947089051,
+      "tokens_per_s": 7849.440447736237,
+      "inputs_embeds_shape": [
+        1,
+        23133,
+        3584
+      ],
+      "inputs_embeds_dtype": "torch.bfloat16",
+      "last_hidden_state_fingerprint": "63c5aab0e0b45ef61ed26453e34afdd9e221848ee54fd6c9795ecbfca68cdb20",
+      "empty_kv_cache_before": true,
+      "output_cache_length": 23133,
+      "peak_allocated_bytes": {
+        "0": 13768326144,
+        "1": 12477516800
+      }
+    },
+    {
+      "video": "lvbench",
+      "clip_id": 0,
+      "repeat": 1,
+      "warmup": false,
+      "input_tokens": 23133,
+      "seconds": 2.939321618,
+      "tokens_per_s": 7870.183330172751,
+      "inputs_embeds_shape": [
+        1,
+        23133,
+        3584
+      ],
+      "inputs_embeds_dtype": "torch.bfloat16",
+      "last_hidden_state_fingerprint": "63c5aab0e0b45ef61ed26453e34afdd9e221848ee54fd6c9795ecbfca68cdb20",
+      "empty_kv_cache_before": true,
+      "output_cache_length": 23133,
+      "peak_allocated_bytes": {
+        "0": 14336842752,
+        "1": 13401356288
+      }
+    },
+    {
+      "video": "lvbench",
+      "clip_id": 0,
+      "repeat": 2,
+      "warmup": false,
+      "input_tokens": 23133,
+      "seconds": 2.939925145,
+      "tokens_per_s": 7868.5676876307,
+      "inputs_embeds_shape": [
+        1,
+        23133,
+        3584
+      ],
+      "inputs_embeds_dtype": "torch.bfloat16",
+      "last_hidden_state_fingerprint": "63c5aab0e0b45ef61ed26453e34afdd9e221848ee54fd6c9795ecbfca68cdb20",
+      "empty_kv_cache_before": true,
+      "output_cache_length": 23133,
+      "peak_allocated_bytes": {
+        "0": 14336842752,
+        "1": 13401356288
+      }
+    },
+    {
+      "video": "lvbench",
+      "clip_id": 0,
+      "repeat": 3,
+      "warmup": false,
+      "input_tokens": 23133,
+      "seconds": 2.943570404,
+      "tokens_per_s": 7858.823410020942,
+      "inputs_embeds_shape": [
+        1,
+        23133,
+        3584
+      ],
+      "inputs_embeds_dtype": "torch.bfloat16",
+      "last_hidden_state_fingerprint": "63c5aab0e0b45ef61ed26453e34afdd9e221848ee54fd6c9795ecbfca68cdb20",
+      "empty_kv_cache_before": true,
+      "output_cache_length": 23133,
+      "peak_allocated_bytes": {
+        "0": 14336842752,
+        "1": 13401356288
+      }
+    }
+  ],
+  "n_measured": 3,
+  "input_tokens": 23133,
+  "mean_seconds": 2.9409390556666666,
+  "mean_tokens_per_s": 7865.858142608131,
+  "weighted_tokens_per_s": 7865.854940253462,
+  "sample_std_seconds": 0.00229870762569618
+}

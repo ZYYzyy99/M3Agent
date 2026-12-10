@@ -1,0 +1,2163 @@
+{
+  "schema_version": 2,
+  "experiment_id": "m3-rebench-20261206-lvbench",
+  "run_id": "run-001",
+  "status": "complete",
+  "n_full_runs": 1,
+  "gpu_group": "primary",
+  "gpu_uuids": [
+    "GPU-d7ce969b-ef5d-46ee-0137-55f2412435cc",
+    "GPU-82cd5a7f-7a07-fd45-6081-1d6aa2191dab"
+  ],
+  "media_seconds": 3292.636009,
+  "counts": {
+    "planned": 110,
+    "successful_unique": 110,
+    "final_failed": 0,
+    "aborted": 0,
+    "not_started": 0,
+    "completion_rate": 1.0,
+    "final_failure_rate": 0.0,
+    "conservation_pass": true
+  },
+  "progress": {
+    "prepare": {
+      "stage": "prepare",
+      "status": "complete",
+      "completed_clips": 110,
+      "total_clips": 110,
+      "updated_at_unix": 1796586982.928214
+    },
+    "preprocess": {
+      "stage": "preprocess",
+      "status": "complete",
+      "completed_clips": 110,
+      "total_clips": 110,
+      "updated_at_unix": 1796589886.3566234
+    },
+    "memorize": {
+      "stage": "memorize",
+      "status": "complete",
+      "completed_clips": 110,
+      "total_clips": 110,
+      "nodes": 3851,
+      "edges": 5160,
+      "signature": "7e789a0633b58711c54eac6974f90fd6953e65dc7dd5a28d31e1ed438ad07eaf",
+      "updated_at_unix": 1796596149.55696
+    }
+  },
+  "outer_stage_execution_seconds": {
+    "prepare": 694.158097795007,
+    "preprocess": 2902.3786475420056,
+    "memorize": 6258.548627324999,
+    "reload": 3.3636200400069356,
+    "qa": 171.34117194500868
+  },
+  "pipeline_execution_seconds": 10029.790164647027,
+  "ingest_execution_seconds": 9855.085372662012,
+  "stage_rtf": {
+    "prepare": 0.21082138927522343,
+    "preprocess": 0.8814757050608463,
+    "memorize": 1.9007714822464603,
+    "reload": 0.001021558420309111,
+    "qa": 0.05203769000784462
+  },
+  "ingest_rtf": 2.99306857658253,
+  "successful_clips_per_ingest_second": 0.011161750085406647,
+  "module_work_distributions": {
+    "asr": {
+      "n": 110,
+      "sum": 271.002645633067,
+      "p50": 2.1947724240017124,
+      "p95": 5.004817787004868,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "asr_audio_decode": {
+      "n": 110,
+      "sum": 2.8622108650160953,
+      "p50": 0.025745708000613376,
+      "p95": 0.02961247699568048,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "audio_export": {
+      "n": 110,
+      "sum": 6.659855491074268,
+      "p50": 0.060717289001331665,
+      "p95": 0.06536066000990104,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "character_mapping_refresh": {
+      "n": 20,
+      "sum": 0.7792505369870923,
+      "p50": 0.03924961999291554,
+      "p95": 0.04462009298731573,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "checkpoint_restore": {
+      "n": 1,
+      "sum": 0.0002663229970494285,
+      "p50": 0.0002663229970494285,
+      "p95": 0.0002663229970494285,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "checkpoint_save": {
+      "n": 110,
+      "sum": 10.160935098901973,
+      "p50": 0.09075348399346694,
+      "p95": 0.1765823939931579,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "control": {
+      "n": 55,
+      "sum": 98.97244811992277,
+      "p50": 1.2945651010086294,
+      "p95": 4.8945961839926895,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "embedding": {
+      "n": 256,
+      "sum": 376.0515689289896,
+      "p50": 1.3922860260063317,
+      "p95": 2.0474456590018235,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "embedding_batch": {
+      "n": 1152,
+      "sum": 359.7292844774347,
+      "p50": 0.28992581900092773,
+      "p95": 0.4676155649940483,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "face_clustering": {
+      "n": 110,
+      "sum": 1.9665187610225985,
+      "p50": 0.01632368798891548,
+      "p95": 0.03167448799649719,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "face_detection_and_features": {
+      "n": 4171,
+      "sum": 9285.712912888353,
+      "p50": 1.5430074320029235,
+      "p95": 4.992430156009505,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "face_identity_search": {
+      "n": 239,
+      "sum": 3.590927985162125,
+      "p50": 0.014093904988840222,
+      "p95": 0.029033470986178145,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "face_model_access": {
+      "n": 4171,
+      "sum": 9.979799317443394,
+      "p50": 0.00019468599930405617,
+      "p95": 0.0016083110094768927,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "face_onnx_forward": {
+      "n": 166049,
+      "sum": 15313.324417685464,
+      "p50": 0.05260769899177831,
+      "p95": 0.2846347890008474,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "face_processing": {
+      "n": 220,
+      "sum": 2423.8210180100577,
+      "p50": 0.34310334202018566,
+      "p95": 33.7053036980069,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "graph_checkpoint": {
+      "n": 110,
+      "sum": 10.185835746044177,
+      "p50": 0.09097392798867077,
+      "p95": 0.17681556701427326,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "graph_load_validate": {
+      "n": 19,
+      "sum": 4.659590306022437,
+      "p50": 0.20144966599764302,
+      "p95": 0.4572260339919012,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "graph_update": {
+      "n": 220,
+      "sum": 2.3413533358252607,
+      "p50": 0.0005308949912432581,
+      "p95": 0.04568589900736697,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "json_cache_write": {
+      "n": 926,
+      "sum": 1.2353377051040297,
+      "p50": 0.0009260719962185249,
+      "p95": 0.003477952996036038,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "media_frame_sampling": {
+      "n": 220,
+      "sum": 344.7915754611022,
+      "p50": 1.5533860760042444,
+      "p95": 1.7074773869971978,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "memorization_inference": {
+      "n": 114,
+      "sum": 5659.414165040973,
+      "p50": 49.34280039099394,
+      "p95": 60.11847050700453,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "memorization_total": {
+      "n": 1,
+      "sum": 6251.2010506769875,
+      "p50": 6251.2010506769875,
+      "p95": 6251.2010506769875,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "memorize_clip": {
+      "n": 110,
+      "sum": 6035.144128340005,
+      "p50": 53.66536992701003,
+      "p95": 64.84840826399159,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "memory_cache_read": {
+      "n": 110,
+      "sum": 0.03105827384570148,
+      "p50": 0.00027267300174571574,
+      "p95": 0.0003305640129838139,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "memory_context_prepare": {
+      "n": 220,
+      "sum": 4.12763072096277,
+      "p50": 0.018484526008251123,
+      "p95": 0.040336678008316085,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "memory_decoding_accepted": {
+      "n": 110,
+      "sum": 5541.506804065066,
+      "p50": 50.47328926998307,
+      "p95": 60.319188469002256,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "memory_embedding_and_graph_update": {
+      "n": 220,
+      "sum": 326.3985298425396,
+      "p50": 1.460668261977844,
+      "p95": 2.021804660995258,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "memory_generation": {
+      "n": 110,
+      "sum": 5690.283856572816,
+      "p50": 50.59080390300369,
+      "p95": 61.30627550301142,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "memory_input_preparation": {
+      "n": 114,
+      "sum": 915.3735252459446,
+      "p50": 7.9900347189977765,
+      "p95": 8.834045740004512,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "memory_json_validation": {
+      "n": 110,
+      "sum": 0.06707653607008979,
+      "p50": 0.0006200910138431937,
+      "p95": 0.0007279900019057095,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "memory_model_load": {
+      "n": 1,
+      "sum": 6.177186304994393,
+      "p50": 6.177186304994393,
+      "p95": 6.177186304994393,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "multimodal_decode": {
+      "n": 114,
+      "sum": 635.4902667660499,
+      "p50": 5.5283705570036545,
+      "p95": 6.345911721000448,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "multimodal_processor": {
+      "n": 114,
+      "sum": 274.43707371001074,
+      "p50": 2.3977304930158425,
+      "p95": 2.5132996189931873,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "preprocess_total": {
+      "n": 1,
+      "sum": 2897.052562477009,
+      "p50": 2897.052562477009,
+      "p95": 2897.052562477009,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "prompt_format": {
+      "n": 114,
+      "sum": 0.09685852895199787,
+      "p50": 0.0007797150028636679,
+      "p95": 0.0009503670007688925,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "pyannote_clustering": {
+      "n": 107,
+      "sum": 0.46720050496514887,
+      "p50": 0.004049399998621084,
+      "p95": 0.00658256201131735,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "pyannote_component_forward": {
+      "n": 548,
+      "sum": 17.028153685096186,
+      "p50": 0.010959011997329071,
+      "p95": 0.06556040099530946,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "pyannote_pipeline": {
+      "n": 107,
+      "sum": 21.658015838096617,
+      "p50": 0.19900251399667468,
+      "p95": 0.20588178899197374,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "question_outer": {
+      "n": 19,
+      "sum": 169.1008277188812,
+      "p50": 4.138746276992606,
+      "p95": 41.74543112597894,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "question_scored": {
+      "n": 19,
+      "sum": 169.11136510802316,
+      "p50": 4.139291905012215,
+      "p95": 41.745899398985785,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "question_total": {
+      "n": 19,
+      "sum": 161.8059150199988,
+      "p50": 3.8109150390082505,
+      "p95": 41.41842265398009,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "retrieval": {
+      "n": 36,
+      "sum": 60.61507408984471,
+      "p50": 0.4773723669932224,
+      "p95": 12.531379818014102,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "retrieval_similarity": {
+      "n": 36,
+      "sum": 6.859828943008324,
+      "p50": 0.1845293100050185,
+      "p95": 0.3188833009917289,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "silero_vad": {
+      "n": 110,
+      "sum": 9.22289993695449,
+      "p50": 0.08425566399819218,
+      "p95": 0.08626735000871122,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "video_decode": {
+      "n": 220,
+      "sum": 402.91929879100644,
+      "p50": 1.824110481000389,
+      "p95": 1.994776419000118,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "video_prepare": {
+      "n": 1,
+      "sum": 692.3849519919895,
+      "p50": 692.3849519919895,
+      "p95": 692.3849519919895,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "video_reencode": {
+      "n": 110,
+      "sum": 685.4195108209533,
+      "p50": 6.192503616999602,
+      "p95": 7.39798600100039,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "voice_audio_decode": {
+      "n": 326,
+      "sum": 0.26201014904654585,
+      "p50": 0.000763112009735778,
+      "p95": 0.0012567119993036613,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "voice_audio_split": {
+      "n": 110,
+      "sum": 0.47016575493034907,
+      "p50": 0.004169562002061866,
+      "p95": 0.005718159998650663,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "voice_embedding_complete": {
+      "n": 326,
+      "sum": 12.747438237871393,
+      "p50": 0.03170627899817191,
+      "p95": 0.076268559001619,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "voice_fbank": {
+      "n": 326,
+      "sum": 0.8535142579785315,
+      "p50": 0.0024589660024503246,
+      "p95": 0.003910322004230693,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "voice_forward": {
+      "n": 326,
+      "sum": 9.09569097100757,
+      "p50": 0.02675237700168509,
+      "p95": 0.04442993200791534,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "voice_identity_matching": {
+      "n": 103,
+      "sum": 4.248628745874157,
+      "p50": 0.03825978400709573,
+      "p95": 0.0914774329867214,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "voice_identity_search": {
+      "n": 326,
+      "sum": 4.155036146970815,
+      "p50": 0.011951748005230911,
+      "p95": 0.02343572798417881,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "voice_model_access": {
+      "n": 326,
+      "sum": 0.5484167949616676,
+      "p50": 0.00010843900963664055,
+      "p95": 0.00012913200771436095,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "voice_processing": {
+      "n": 220,
+      "sum": 290.68507238807797,
+      "p50": 0.1420396569883451,
+      "p95": 4.085881726001389,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "wav2vec2_alignment": {
+      "n": 107,
+      "sum": 50.98004426195985,
+      "p50": 0.448781147992122,
+      "p95": 0.8737109829962719,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "whisper_beam_decode": {
+      "n": 186,
+      "sum": 135.63075666608347,
+      "p50": 0.7379047059948789,
+      "p95": 1.6034920519887237,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "whisper_encoder": {
+      "n": 183,
+      "sum": 9.94009503700363,
+      "p50": 0.05177013500360772,
+      "p95": 0.06032564499764703,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "whisper_transcribe_frontend_vad": {
+      "n": 134,
+      "sum": 37.45853241512668,
+      "p50": 0.28618130199902225,
+      "p95": 0.3292017289932119,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "whisper_transcription_consume": {
+      "n": 134,
+      "sum": 146.5672977619106,
+      "p50": 1.017808912001783,
+      "p95": 1.8003457540035015,
+      "algorithm": "nearest rank ceil(p*n)"
+    },
+    "word_speaker_assignment": {
+      "n": 107,
+      "sum": 0.15262252300453838,
+      "p50": 0.001478329999372363,
+      "p95": 0.0019045859953621402,
+      "algorithm": "nearest rank ceil(p*n)"
+    }
+  },
+  "memory_latency": {
+    "all_attempts": {
+      "seconds": {
+        "n": 114,
+        "sum": 5659.414165040973,
+        "p50": 49.34280039099394,
+        "p95": 60.11847050700453,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "ttft_request_s": {
+        "n": 114,
+        "sum": 1449.5158083189453,
+        "p50": 12.659970835025888,
+        "p95": 13.47944078099681,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "ttft_model_s": {
+        "n": 114,
+        "sum": 534.1422830730007,
+        "p50": 4.679378842993174,
+        "p95": 4.838679067994235,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "tpot_s": {
+        "n": 114,
+        "sum": 5.222473452816977,
+        "p50": 0.04584897211858509,
+        "p95": 0.046581140650669116,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "decode_tokens_per_s": {
+        "n": 114,
+        "sum": 2488.8252752474355,
+        "p50": 21.81035300059937,
+        "p95": 22.20151634122397,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "output_tokens_per_call_s": {
+        "n": 114,
+        "sum": 1836.07991201591,
+        "p50": 16.194472779069216,
+        "p95": 17.25901863255511,
+        "algorithm": "nearest rank ceil(p*n)"
+      }
+    },
+    "returned": {
+      "seconds": {
+        "n": 114,
+        "sum": 5659.414165040973,
+        "p50": 49.34280039099394,
+        "p95": 60.11847050700453,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "ttft_request_s": {
+        "n": 114,
+        "sum": 1449.5158083189453,
+        "p50": 12.659970835025888,
+        "p95": 13.47944078099681,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "ttft_model_s": {
+        "n": 114,
+        "sum": 534.1422830730007,
+        "p50": 4.679378842993174,
+        "p95": 4.838679067994235,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "tpot_s": {
+        "n": 114,
+        "sum": 5.222473452816977,
+        "p50": 0.04584897211858509,
+        "p95": 0.046581140650669116,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "decode_tokens_per_s": {
+        "n": 114,
+        "sum": 2488.8252752474355,
+        "p50": 21.81035300059937,
+        "p95": 22.20151634122397,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "output_tokens_per_call_s": {
+        "n": 114,
+        "sum": 1836.07991201591,
+        "p50": 16.194472779069216,
+        "p95": 17.25901863255511,
+        "algorithm": "nearest rank ceil(p*n)"
+      }
+    },
+    "failed": {
+      "seconds": {
+        "n": 0,
+        "sum": null,
+        "p50": null,
+        "p95": null,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "ttft_request_s": {
+        "n": 0,
+        "sum": null,
+        "p50": null,
+        "p95": null,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "ttft_model_s": {
+        "n": 0,
+        "sum": null,
+        "p50": null,
+        "p95": null,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "tpot_s": {
+        "n": 0,
+        "sum": null,
+        "p50": null,
+        "p95": null,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "decode_tokens_per_s": {
+        "n": 0,
+        "sum": null,
+        "p50": null,
+        "p95": null,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "output_tokens_per_call_s": {
+        "n": 0,
+        "sum": null,
+        "p50": null,
+        "p95": null,
+        "algorithm": "nearest rank ceil(p*n)"
+      }
+    },
+    "baseline": {
+      "seconds": {
+        "n": 110,
+        "sum": 5437.32813008799,
+        "p50": 49.34280039099394,
+        "p95": 59.888976485002786,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "ttft_request_s": {
+        "n": 110,
+        "sum": 1398.7668558199657,
+        "p50": 12.659970835025888,
+        "p95": 13.47944078099681,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "ttft_model_s": {
+        "n": 110,
+        "sum": 515.5096141440008,
+        "p50": 4.679378842993174,
+        "p95": 4.838679067994235,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "tpot_s": {
+        "n": 110,
+        "sum": 5.0361860479344385,
+        "p50": 0.04581002037820693,
+        "p95": 0.046500429730709524,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "decode_tokens_per_s": {
+        "n": 110,
+        "sum": 2402.935880834084,
+        "p50": 21.82646070158391,
+        "p95": 22.20151634122397,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "output_tokens_per_call_s": {
+        "n": 110,
+        "sum": 1770.79994859269,
+        "p50": 16.194472779069216,
+        "p95": 17.116247183945557,
+        "algorithm": "nearest rank ceil(p*n)"
+      }
+    },
+    "recovery": {
+      "seconds": {
+        "n": 4,
+        "sum": 222.08603495298303,
+        "p50": 47.42286766099278,
+        "p95": 73.78931484199711,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "ttft_request_s": {
+        "n": 4,
+        "sum": 50.748952498979634,
+        "p50": 12.650529552978696,
+        "p95": 12.849741290992824,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "ttft_model_s": {
+        "n": 4,
+        "sum": 18.63266892899992,
+        "p50": 4.61724886400043,
+        "p95": 4.762079039006494,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "tpot_s": {
+        "n": 4,
+        "sum": 0.18628740488253726,
+        "p50": 0.04650508945453655,
+        "p95": 0.046691229337837384,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "decode_tokens_per_s": {
+        "n": 4,
+        "sum": 85.88939441335123,
+        "p50": 21.418601450267722,
+        "p95": 21.550471554129086,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "output_tokens_per_call_s": {
+        "n": 4,
+        "sum": 65.27996342321973,
+        "p50": 15.625370192186887,
+        "p95": 17.807453937050347,
+        "algorithm": "nearest rank ceil(p*n)"
+      }
+    },
+    "first_after_load": {
+      "seconds": {
+        "n": 1,
+        "sum": 49.34280039099394,
+        "p50": 49.34280039099394,
+        "p95": 49.34280039099394,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "ttft_request_s": {
+        "n": 1,
+        "sum": 14.384477055995376,
+        "p50": 14.384477055995376,
+        "p95": 14.384477055995376,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "ttft_model_s": {
+        "n": 1,
+        "sum": 5.550431315990863,
+        "p50": 5.550431315990863,
+        "p95": 5.550431315990863,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "tpot_s": {
+        "n": 1,
+        "sum": 0.046581140650669116,
+        "p50": 0.046581140650669116,
+        "p95": 0.046581140650669116,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "decode_tokens_per_s": {
+        "n": 1,
+        "sum": 21.467915685006645,
+        "p50": 21.467915685006645,
+        "p95": 21.467915685006645,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "output_tokens_per_call_s": {
+        "n": 1,
+        "sum": 15.22004832201354,
+        "p50": 15.22004832201354,
+        "p95": 15.22004832201354,
+        "algorithm": "nearest rank ceil(p*n)"
+      }
+    },
+    "resident": {
+      "seconds": {
+        "n": 113,
+        "sum": 5610.071364649979,
+        "p50": 49.47354143499979,
+        "p95": 60.11847050700453,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "ttft_request_s": {
+        "n": 113,
+        "sum": 1435.13133126295,
+        "p50": 12.659970835025888,
+        "p95": 13.431300906013348,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "ttft_model_s": {
+        "n": 113,
+        "sum": 528.5918517570099,
+        "p50": 4.679378842993174,
+        "p95": 4.830580775014823,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "tpot_s": {
+        "n": 113,
+        "sum": 5.175892312166307,
+        "p50": 0.04584897211858509,
+        "p95": 0.04656991323590511,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "decode_tokens_per_s": {
+        "n": 113,
+        "sum": 2467.357359562429,
+        "p50": 21.81073977871459,
+        "p95": 22.20151634122397,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "output_tokens_per_call_s": {
+        "n": 113,
+        "sum": 1820.8598636938964,
+        "p50": 16.21808186779377,
+        "p95": 17.25901863255511,
+        "algorithm": "nearest rank ceil(p*n)"
+      }
+    },
+    "schema_accepted": {
+      "seconds": {
+        "n": 110,
+        "sum": 5513.4769440139935,
+        "p50": 50.13381963199936,
+        "p95": 60.11847050700453,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "ttft_request_s": {
+        "n": 110,
+        "sum": 1397.9178594729747,
+        "p50": 12.655960436008172,
+        "p95": 13.47944078099681,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "ttft_model_s": {
+        "n": 110,
+        "sum": 515.5151429020189,
+        "p50": 4.681788881978719,
+        "p95": 4.838679067994235,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "tpot_s": {
+        "n": 110,
+        "sum": 5.04076454734595,
+        "p50": 0.04584978519020389,
+        "p95": 0.046581140650669116,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "decode_tokens_per_s": {
+        "n": 110,
+        "sum": 2400.7681032005185,
+        "p50": 21.806788747440468,
+        "p95": 22.20151634122397,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "output_tokens_per_call_s": {
+        "n": 110,
+        "sum": 1781.9296356382852,
+        "p50": 16.253895465727243,
+        "p95": 17.25901863255511,
+        "algorithm": "nearest rank ceil(p*n)"
+      }
+    },
+    "returned_invalid_json": {
+      "seconds": {
+        "n": 4,
+        "sum": 145.9372210269794,
+        "p50": 37.10817588600912,
+        "p95": 44.148098971985746,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "ttft_request_s": {
+        "n": 4,
+        "sum": 51.59794884597068,
+        "p50": 12.897167908988195,
+        "p95": 13.23797971798922,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "ttft_model_s": {
+        "n": 4,
+        "sum": 18.627140170981875,
+        "p50": 4.614335582999047,
+        "p95": 4.756246459000977,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "tpot_s": {
+        "n": 4,
+        "sum": 0.18170890547102525,
+        "p50": 0.045224104609360015,
+        "p95": 0.04587965769219536,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "decode_tokens_per_s": {
+        "n": 4,
+        "sum": 88.05717204691759,
+        "p50": 21.954031543626897,
+        "p95": 22.194886654786142,
+        "algorithm": "nearest rank ceil(p*n)"
+      },
+      "output_tokens_per_call_s": {
+        "n": 4,
+        "sum": 54.150276377624635,
+        "p50": 14.444252659744432,
+        "p95": 15.776882771472586,
+        "algorithm": "nearest rank ceil(p*n)"
+      }
+    }
+  },
+  "memory_local_tokens": {
+    "input_tokens": {
+      "known_sum": 2575818,
+      "known_n": 114,
+      "unknown_n": 0,
+      "complete": true
+    },
+    "output_tokens": {
+      "known_sum": 91847,
+      "known_n": 114,
+      "unknown_n": 0,
+      "complete": true
+    },
+    "total_tokens": {
+      "known_sum": 2667665,
+      "known_n": 114,
+      "unknown_n": 0,
+      "complete": true
+    }
+  },
+  "weighted_tpot_s": 0.04585448058974381,
+  "weighted_tpot_formula": "sum(t_last-t_first)/sum(N_observed-1), N_observed>=2",
+  "memory_retry_count": 4,
+  "generation_attempts": 114,
+  "returned_generation_attempts": 114,
+  "unclosed_generation_attempts": 0,
+  "unknown_attempt_usage_complete": true,
+  "json_valid_return_rate": 0.9649122807017544,
+  "base_success_rate": 0.9636363636363636,
+  "recovery_success_rate": 1.0,
+  "api_requests": 55,
+  "api_failed_attempts": 0,
+  "api_retries": 0,
+  "api_usage": {
+    "prompt_tokens": {
+      "known_sum": 104378,
+      "unknown_requests": 0
+    },
+    "completion_tokens": {
+      "known_sum": 20268,
+      "unknown_requests": 0
+    },
+    "total_tokens": {
+      "known_sum": 124646,
+      "unknown_requests": 0
+    }
+  },
+  "api_usage_by_condition": {
+    "memory": {
+      "requests": 55,
+      "usage": {
+        "prompt_tokens": {
+          "known_sum": 104378,
+          "known_n": 55,
+          "unknown_n": 0,
+          "complete": true
+        },
+        "completion_tokens": {
+          "known_sum": 20268,
+          "known_n": 55,
+          "unknown_n": 0,
+          "complete": true
+        },
+        "total_tokens": {
+          "known_sum": 124646,
+          "known_n": 55,
+          "unknown_n": 0,
+          "complete": true
+        }
+      }
+    }
+  },
+  "api_cost": null,
+  "api_cost_reason": "unavailable; no actual bill or verified versioned pricing table; local tokens not billed as API",
+  "asr_selected_segment_tokens": {
+    "known_sum": 12425,
+    "known_n": 110,
+    "unknown_n": 0,
+    "complete": true
+  },
+  "asr_token_scope": "Parent exported final-result usage and diagnostic all-attempt selected-segment usage are alternative views, never added together; neither includes every beam hypothesis",
+  "embedding_document_tokens": {
+    "known_sum": 88969,
+    "known_n": 220,
+    "unknown_n": 0,
+    "complete": true
+  },
+  "embedding_query_tokens": {
+    "known_sum": 17789,
+    "known_n": 36,
+    "unknown_n": 0,
+    "complete": true
+  },
+  "memory_tokens_per_media_minute": {
+    "input_tokens": 46937.796822229924,
+    "output_tokens": 1673.6802929133005,
+    "total_tokens": 48611.47711514322
+  },
+  "gpu_resources": {
+    "GPU-d7ce969b-ef5d-46ee-0137-55f2412435cc": {
+      "sampled_whole_card_peak_mib": 22924,
+      "time_weighted_utilization_percent": 21.107845986397002,
+      "covered_seconds": 10015.22849314002,
+      "scope": "whole card incl holder; gaps >15s and different sessions excluded; sampled peak, not instantaneous"
+    },
+    "GPU-82cd5a7f-7a07-fd45-6081-1d6aa2191dab": {
+      "sampled_whole_card_peak_mib": 22924,
+      "time_weighted_utilization_percent": 24.557153175689518,
+      "covered_seconds": 10015.22849314002,
+      "scope": "whole card incl holder; gaps >15s and different sessions excluded; sampled peak, not instantaneous"
+    }
+  },
+  "process_tree_rss_sampled_peak_bytes": 12609839104,
+  "model_process_gpu_sampled_peak_mib": {
+    "GPU-d7ce969b-ef5d-46ee-0137-55f2412435cc": 18170,
+    "GPU-82cd5a7f-7a07-fd45-6081-1d6aa2191dab": 16708
+  },
+  "non_model_process_gpu_sampled_peak_mib": {
+    "GPU-d7ce969b-ef5d-46ee-0137-55f2412435cc": 22914,
+    "GPU-82cd5a7f-7a07-fd45-6081-1d6aa2191dab": 22914
+  },
+  "unique_face_sampling_frame_throughput": {
+    "preprocess": {
+      "unique_face_sampling_frames": 16573,
+      "measured_clips": 110,
+      "fps": 5.710143993112512,
+      "scope": "unique source clip/frame positions within this stage at the frozen face sampling rate; retries deduplicated, Qwen video encoder frames separate"
+    },
+    "memorize": {
+      "unique_face_sampling_frames": 16573,
+      "measured_clips": 110,
+      "fps": 2.6480580381914454,
+      "scope": "unique source clip/frame positions within this stage at the frozen face sampling rate; retries deduplicated, Qwen video encoder frames separate"
+    }
+  },
+  "process_tree_pss_sampled_peak_bytes": 12310233088,
+  "resource_sampling_errors": 0,
+  "monitoring_complete": true,
+  "pytorch_peaks": {
+    "peak_allocated_bytes": {
+      "0": 13815214080,
+      "1": 12521078784
+    },
+    "peak_reserved_bytes": {
+      "0": 14250147840,
+      "1": 12922650624
+    }
+  },
+  "graph": {
+    "path": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/runs/m3-rebench-20261206-lvbench/memory.pkl",
+    "bytes": 47080226,
+    "sha256": "e39423c5b30cbbf121ed1a72716c41d8465b2aad2da723011eb8e244c949b66e",
+    "reload_s": 0.25061752399778925,
+    "nodes": 3851,
+    "node_types": {
+      "voice": 55,
+      "img": 50,
+      "episodic": 1690,
+      "semantic": 2056
+    },
+    "directional_edge_entries": 5160,
+    "unique_effective_undirected_edges": 2580,
+    "effective_edge_definition": "positive weight with both endpoints present",
+    "isolated_nodes": 1729,
+    "isolated_node_ratio": 0.4489742923915866,
+    "edge_weight_min": 1.0,
+    "edge_weight_max": 59.0,
+    "automatic_character_count": 46,
+    "not_true_person_count": true,
+    "text_vector_dimensions": {
+      "1024": 3746
+    },
+    "embedding_signature": {
+      "schema_version": 1,
+      "model": "Qwen/Qwen3-Embedding-0.6B",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "dimension": 1024,
+      "pooling": "last_non_padding_token",
+      "normalization": "l2",
+      "max_length": 8192,
+      "query_instruction": "Given a question about a video, retrieve relevant episodic or semantic memories that answer the question"
+    },
+    "text_clips": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "memory_cache_clips": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "per_clip_memories": [
+      {
+        "clip_id": 0,
+        "episodic_count": 18,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "ceda392d36f196f48cf5bd72bca5abd966df60bc00eba30d9ee53d7a23fe7630"
+      },
+      {
+        "clip_id": 1,
+        "episodic_count": 16,
+        "semantic_count": 18,
+        "present_in_text_clip_index": true,
+        "input_signature": "8516e253f81eb546a57f8d4239b4e89305a1b967eb52353cd247629e9981fc87"
+      },
+      {
+        "clip_id": 2,
+        "episodic_count": 12,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "b84ae2089d793e482ff0b7284783c2ea2e2c61fa5e6e4562a02f1850ca945318"
+      },
+      {
+        "clip_id": 3,
+        "episodic_count": 10,
+        "semantic_count": 22,
+        "present_in_text_clip_index": true,
+        "input_signature": "876f8b50d12ac62f28fdcd012e7f33086b0d5bfa7420e21c89fc9e6371e48aca"
+      },
+      {
+        "clip_id": 4,
+        "episodic_count": 11,
+        "semantic_count": 18,
+        "present_in_text_clip_index": true,
+        "input_signature": "ad55bde7011d6798c54a5bc2f9592b7c700b0167b936ee59e3a24e3ae39f8b2f"
+      },
+      {
+        "clip_id": 5,
+        "episodic_count": 21,
+        "semantic_count": 22,
+        "present_in_text_clip_index": true,
+        "input_signature": "e5ea75258a3ae06f069a8781e567f48e5d5a376ace916382e1695ebfb097db19"
+      },
+      {
+        "clip_id": 6,
+        "episodic_count": 17,
+        "semantic_count": 24,
+        "present_in_text_clip_index": true,
+        "input_signature": "f3c9e77184b5c017a7a94fae3fd143772c9fd36f68acdb9488cf069752f39f49"
+      },
+      {
+        "clip_id": 7,
+        "episodic_count": 13,
+        "semantic_count": 17,
+        "present_in_text_clip_index": true,
+        "input_signature": "97aaceb10656940b1d112ed0f868d2c2ef1a941f8815a526b096fd69ec1a1bb5"
+      },
+      {
+        "clip_id": 8,
+        "episodic_count": 9,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "d5745419e32df8e16036831c03eda6c27e84406abf2e939d3c01be4954d69b29"
+      },
+      {
+        "clip_id": 9,
+        "episodic_count": 16,
+        "semantic_count": 23,
+        "present_in_text_clip_index": true,
+        "input_signature": "70d459881ab0610024e911ece15ce832939180ad9fa9d9e5d2b6cded65c29506"
+      },
+      {
+        "clip_id": 10,
+        "episodic_count": 18,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "3f190eab9f5db70d00738f835524606896d45401d7cd225e503f63fcd3715e2f"
+      },
+      {
+        "clip_id": 11,
+        "episodic_count": 12,
+        "semantic_count": 18,
+        "present_in_text_clip_index": true,
+        "input_signature": "7698cb3de143582a24d7958b113a9b0c0e09b20b7e463727a58dca55b86baeed"
+      },
+      {
+        "clip_id": 12,
+        "episodic_count": 20,
+        "semantic_count": 19,
+        "present_in_text_clip_index": true,
+        "input_signature": "4be388885b626d05996c1db7e6c210ceaf9906ed8f3d5b4fadecaa8b1bbb0224"
+      },
+      {
+        "clip_id": 13,
+        "episodic_count": 7,
+        "semantic_count": 23,
+        "present_in_text_clip_index": true,
+        "input_signature": "151a4da0b302d6412dd6772f4d48cc84a5f69b229db4547b1bfa727c40a02f3d"
+      },
+      {
+        "clip_id": 14,
+        "episodic_count": 15,
+        "semantic_count": 19,
+        "present_in_text_clip_index": true,
+        "input_signature": "1c3951acb39f38a32fe86fd32167c8db583df3a0e7798e221c0c80d92aa233aa"
+      },
+      {
+        "clip_id": 15,
+        "episodic_count": 20,
+        "semantic_count": 24,
+        "present_in_text_clip_index": true,
+        "input_signature": "fc161284a9e5fa49b743b8b1ab871878221a114af966aaffdb8c63d0dec7c0f2"
+      },
+      {
+        "clip_id": 16,
+        "episodic_count": 15,
+        "semantic_count": 26,
+        "present_in_text_clip_index": true,
+        "input_signature": "1361915ca7240e74362a0f0dffd93a7e41df09617a5f92d51c511ca859d57606"
+      },
+      {
+        "clip_id": 17,
+        "episodic_count": 12,
+        "semantic_count": 22,
+        "present_in_text_clip_index": true,
+        "input_signature": "c97aab777b74e44e241059a617c02a72c64d7c68154e219c367e73d457b1fa6d"
+      },
+      {
+        "clip_id": 18,
+        "episodic_count": 18,
+        "semantic_count": 24,
+        "present_in_text_clip_index": true,
+        "input_signature": "a584c975c6dc443e12db99bff363fa11019807449bd38e0a7e723166aef965dc"
+      },
+      {
+        "clip_id": 19,
+        "episodic_count": 19,
+        "semantic_count": 16,
+        "present_in_text_clip_index": true,
+        "input_signature": "69da10a55ef2d77465452b0773739e8a406574f0c87cfddd90baf5dc11f76937"
+      },
+      {
+        "clip_id": 20,
+        "episodic_count": 14,
+        "semantic_count": 17,
+        "present_in_text_clip_index": true,
+        "input_signature": "5c0de09666c3262ff317b824d903ced186bcf098049cfb3acf90169b11c20106"
+      },
+      {
+        "clip_id": 21,
+        "episodic_count": 13,
+        "semantic_count": 19,
+        "present_in_text_clip_index": true,
+        "input_signature": "3b06a8f49d971ffa715a157af61a43fd7157f5be75615cb3b1f5813426624bca"
+      },
+      {
+        "clip_id": 22,
+        "episodic_count": 20,
+        "semantic_count": 23,
+        "present_in_text_clip_index": true,
+        "input_signature": "cd40ada1e751d1771ba2d2e07fb77eb7e179d6f150116bd65086dd0784237425"
+      },
+      {
+        "clip_id": 23,
+        "episodic_count": 10,
+        "semantic_count": 16,
+        "present_in_text_clip_index": true,
+        "input_signature": "a8f09690214848124b7f51fd1c7b6c104ca833f18154d3f20eb5ecafefeb9a60"
+      },
+      {
+        "clip_id": 24,
+        "episodic_count": 14,
+        "semantic_count": 21,
+        "present_in_text_clip_index": true,
+        "input_signature": "9195468078f540d82bc0876c8c2c7072a7719e88064b65b1f0ba683688dced64"
+      },
+      {
+        "clip_id": 25,
+        "episodic_count": 14,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "8390a037b83e3f3d6acf5a2af85b29a0e62e486126ae787f2caea11d8cab1c13"
+      },
+      {
+        "clip_id": 26,
+        "episodic_count": 16,
+        "semantic_count": 16,
+        "present_in_text_clip_index": true,
+        "input_signature": "f2e95973d1c335dc2f6e6f6848f9270c9042fc9cc380834a9334222711362bc9"
+      },
+      {
+        "clip_id": 27,
+        "episodic_count": 14,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "d0e0ff7a5b3e76c4a5e1ab0b0302f12d528704b565eb3c1ca064e333a3482d71"
+      },
+      {
+        "clip_id": 28,
+        "episodic_count": 19,
+        "semantic_count": 23,
+        "present_in_text_clip_index": true,
+        "input_signature": "6fa5f208253952f97d7aba58e4bd37450fc58216919351e5bc580fb936e4d3da"
+      },
+      {
+        "clip_id": 29,
+        "episodic_count": 12,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "f4ed36aa2b1599b9ee570f790979831691cde233a0371b7c9bdafb244801d092"
+      },
+      {
+        "clip_id": 30,
+        "episodic_count": 13,
+        "semantic_count": 24,
+        "present_in_text_clip_index": true,
+        "input_signature": "a6730237d65588412a46f8332e3a05ffbf42f8b97b8dfc5408fb3133835966bd"
+      },
+      {
+        "clip_id": 31,
+        "episodic_count": 11,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "b21e0a783af2a65f0424c58dc8ae98f8a505c3cb5fadd1130613dbec92f771a0"
+      },
+      {
+        "clip_id": 32,
+        "episodic_count": 19,
+        "semantic_count": 24,
+        "present_in_text_clip_index": true,
+        "input_signature": "c5da16e23ec64950ace9b15d11a785977f1946b76480956f3718b00434d8e0b7"
+      },
+      {
+        "clip_id": 33,
+        "episodic_count": 19,
+        "semantic_count": 22,
+        "present_in_text_clip_index": true,
+        "input_signature": "d8012c62b9bcc96fe54bb3bd3915a0c230626318151531877adff5bd17ba340f"
+      },
+      {
+        "clip_id": 34,
+        "episodic_count": 14,
+        "semantic_count": 19,
+        "present_in_text_clip_index": true,
+        "input_signature": "ce500163d2142e98f9ea3ce60d4267c886299d7894ea66b100230e2272678c12"
+      },
+      {
+        "clip_id": 35,
+        "episodic_count": 16,
+        "semantic_count": 22,
+        "present_in_text_clip_index": true,
+        "input_signature": "29d579c3e9f9c35fb1115ee0f1c8e8e162296a66cdebc485dbf5916ab6e36fac"
+      },
+      {
+        "clip_id": 36,
+        "episodic_count": 20,
+        "semantic_count": 23,
+        "present_in_text_clip_index": true,
+        "input_signature": "343cbfb1412994a5ebf6942712b475eb5f37d415b6d9b6d1775a8bb2fdc53c80"
+      },
+      {
+        "clip_id": 37,
+        "episodic_count": 12,
+        "semantic_count": 18,
+        "present_in_text_clip_index": true,
+        "input_signature": "50d7115915b30676f4ca9c43669cba3af0c472a3ddce8bfc1fadbd583e37630f"
+      },
+      {
+        "clip_id": 38,
+        "episodic_count": 20,
+        "semantic_count": 22,
+        "present_in_text_clip_index": true,
+        "input_signature": "ccdfbaac55b082acf6e4f9dce1bf9200090ace7e880d8b9e2282bcec87f8af29"
+      },
+      {
+        "clip_id": 39,
+        "episodic_count": 16,
+        "semantic_count": 26,
+        "present_in_text_clip_index": true,
+        "input_signature": "235a803a0e6b77e8453a3f59624c8e8605f2313b76e049bcc6ce8b1cc566b79e"
+      },
+      {
+        "clip_id": 40,
+        "episodic_count": 11,
+        "semantic_count": 16,
+        "present_in_text_clip_index": true,
+        "input_signature": "0e0d39a0dd88febf841f259218594495a6e08bba4d9d50b79ee2d499bb44b75a"
+      },
+      {
+        "clip_id": 41,
+        "episodic_count": 13,
+        "semantic_count": 13,
+        "present_in_text_clip_index": true,
+        "input_signature": "6f533ba6e570a46270851175d7680d394d55421dae06225b53ca6256b1aba10c"
+      },
+      {
+        "clip_id": 42,
+        "episodic_count": 8,
+        "semantic_count": 18,
+        "present_in_text_clip_index": true,
+        "input_signature": "ee986286d82bf908f26048ca14474b64e1fd0cd8bce6ab205572f347857b2892"
+      },
+      {
+        "clip_id": 43,
+        "episodic_count": 11,
+        "semantic_count": 19,
+        "present_in_text_clip_index": true,
+        "input_signature": "51982463956029fe61b183ef377ed4cb8900ebeaa6679d6f6bbdc8fe3623ddbf"
+      },
+      {
+        "clip_id": 44,
+        "episodic_count": 16,
+        "semantic_count": 15,
+        "present_in_text_clip_index": true,
+        "input_signature": "3138d205a1b68591625cdfc5270894748c29345a4a5d4e9d178134923dab95ae"
+      },
+      {
+        "clip_id": 45,
+        "episodic_count": 14,
+        "semantic_count": 17,
+        "present_in_text_clip_index": true,
+        "input_signature": "2af27a6a38a190b597aa9019db98df088e87f2ff4799e3e1bd523abf60f8ff94"
+      },
+      {
+        "clip_id": 46,
+        "episodic_count": 8,
+        "semantic_count": 14,
+        "present_in_text_clip_index": true,
+        "input_signature": "745946273fe03dbe2334ce80ce7bc8379b36819da69b74741e8537dfe90cff06"
+      },
+      {
+        "clip_id": 47,
+        "episodic_count": 17,
+        "semantic_count": 24,
+        "present_in_text_clip_index": true,
+        "input_signature": "816e8093353e2fd7473cd8fb2a2999c6d557673999e097f10e4f94a4d3d5d208"
+      },
+      {
+        "clip_id": 48,
+        "episodic_count": 14,
+        "semantic_count": 16,
+        "present_in_text_clip_index": true,
+        "input_signature": "17dfda94ff777f1cb1223b479c5a897b07f2ea6a3e3544986aff2c0f24ac797c"
+      },
+      {
+        "clip_id": 49,
+        "episodic_count": 17,
+        "semantic_count": 27,
+        "present_in_text_clip_index": true,
+        "input_signature": "0da2280b64c9dfb6bd49ab531e891cc242c9155c5ee3d3ce976f1df24d5eae2a"
+      },
+      {
+        "clip_id": 50,
+        "episodic_count": 10,
+        "semantic_count": 18,
+        "present_in_text_clip_index": true,
+        "input_signature": "3bbf9f06e95e45e8d68f34f0ae163709bcd299cfb64a1e997cd68765b72cd1d6"
+      },
+      {
+        "clip_id": 51,
+        "episodic_count": 19,
+        "semantic_count": 22,
+        "present_in_text_clip_index": true,
+        "input_signature": "03b6e53466bfa4c492c0b1b63f6149683d1764164886f4e2135b1675ba323ab2"
+      },
+      {
+        "clip_id": 52,
+        "episodic_count": 12,
+        "semantic_count": 16,
+        "present_in_text_clip_index": true,
+        "input_signature": "c43419cf450c142f502fe6f52dfeca8b7055e47b783afc449bf2cd77fcf337fc"
+      },
+      {
+        "clip_id": 53,
+        "episodic_count": 13,
+        "semantic_count": 16,
+        "present_in_text_clip_index": true,
+        "input_signature": "fc697578a32a3daa7d883103c999990d00c1881aa06937f188fba8eae5e871d7"
+      },
+      {
+        "clip_id": 54,
+        "episodic_count": 14,
+        "semantic_count": 18,
+        "present_in_text_clip_index": true,
+        "input_signature": "081e0c15475fa93259f3d78b1bf425bcd9bc21257e909da4f596d910f1a12d16"
+      },
+      {
+        "clip_id": 55,
+        "episodic_count": 16,
+        "semantic_count": 24,
+        "present_in_text_clip_index": true,
+        "input_signature": "68e3f6ebefbd784e40b898b010804d84457f56eff57f20928f34233eb74e80d1"
+      },
+      {
+        "clip_id": 56,
+        "episodic_count": 18,
+        "semantic_count": 16,
+        "present_in_text_clip_index": true,
+        "input_signature": "41d0d8c4bbda4ffbe384241c6fc0dfd7851e4888308605e67846d7632a67aa0a"
+      },
+      {
+        "clip_id": 57,
+        "episodic_count": 18,
+        "semantic_count": 21,
+        "present_in_text_clip_index": true,
+        "input_signature": "a9b67fd83d8a7ce819e812a681a64b02fb628e55442022f0b87951894a27bea8"
+      },
+      {
+        "clip_id": 58,
+        "episodic_count": 19,
+        "semantic_count": 21,
+        "present_in_text_clip_index": true,
+        "input_signature": "6cc2ab9103ab2aad8e410588b91b31778b1df06abcbee4ebdb95c3e74bac86e5"
+      },
+      {
+        "clip_id": 59,
+        "episodic_count": 18,
+        "semantic_count": 21,
+        "present_in_text_clip_index": true,
+        "input_signature": "fcb9545bb21505e2bf7698bddbd77a11a4b2cc618cfe6dd07ef311823ee0e9b1"
+      },
+      {
+        "clip_id": 60,
+        "episodic_count": 13,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "95709ec6dbbf3c5aff2591a4e4d591ee9a7bf3aed6778bf44febe2a78bba9306"
+      },
+      {
+        "clip_id": 61,
+        "episodic_count": 16,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "3a0ef5019fec80812cb9edb5386657a0f7a5a4d533ff7f73ad7e14e520723259"
+      },
+      {
+        "clip_id": 62,
+        "episodic_count": 19,
+        "semantic_count": 18,
+        "present_in_text_clip_index": true,
+        "input_signature": "39efa8163335dec26570ebab98d34d6b4040565002623400628d7605b03ed56e"
+      },
+      {
+        "clip_id": 63,
+        "episodic_count": 19,
+        "semantic_count": 27,
+        "present_in_text_clip_index": true,
+        "input_signature": "7fa1bb88a332b2f6e144ca48278a562222272f21651aab0bd57ced7d35662bd3"
+      },
+      {
+        "clip_id": 64,
+        "episodic_count": 17,
+        "semantic_count": 15,
+        "present_in_text_clip_index": true,
+        "input_signature": "f18cd8f56537bd3cf68a13ae2b896f6c8fe1bb058408726842104e610ae20474"
+      },
+      {
+        "clip_id": 65,
+        "episodic_count": 15,
+        "semantic_count": 19,
+        "present_in_text_clip_index": true,
+        "input_signature": "4622c93899ec626b51b00e49366c4cd5472f687a5a611afb3aa9388733c83e60"
+      },
+      {
+        "clip_id": 66,
+        "episodic_count": 13,
+        "semantic_count": 19,
+        "present_in_text_clip_index": true,
+        "input_signature": "96cf6ef4ddb8aba5dcfa74e51459bdb9cef059c4237c92ebf52a2def0f3815da"
+      },
+      {
+        "clip_id": 67,
+        "episodic_count": 18,
+        "semantic_count": 22,
+        "present_in_text_clip_index": true,
+        "input_signature": "e2fda050e6fd2ec40578242cb343ce44f60ee467ab1d7bbee04b65496f4c8ffd"
+      },
+      {
+        "clip_id": 68,
+        "episodic_count": 14,
+        "semantic_count": 16,
+        "present_in_text_clip_index": true,
+        "input_signature": "9f640985ea25db65f56e06daf080c4ce28bea03add27c7d73e932028ddcddb4c"
+      },
+      {
+        "clip_id": 69,
+        "episodic_count": 10,
+        "semantic_count": 17,
+        "present_in_text_clip_index": true,
+        "input_signature": "115ee9438231b3c8cef48ef217591f6040a960c5466562428d7f166a659b214f"
+      },
+      {
+        "clip_id": 70,
+        "episodic_count": 13,
+        "semantic_count": 17,
+        "present_in_text_clip_index": true,
+        "input_signature": "fcdda8f327c35a2543bb473133bacf75be5ecc7b959155b8bfb083261f55cce5"
+      },
+      {
+        "clip_id": 71,
+        "episodic_count": 15,
+        "semantic_count": 23,
+        "present_in_text_clip_index": true,
+        "input_signature": "3ad4c41d535d9b55039efe52fe6b4ef59ffae3c1b9603377507d2f81d8fe8e2d"
+      },
+      {
+        "clip_id": 72,
+        "episodic_count": 13,
+        "semantic_count": 21,
+        "present_in_text_clip_index": true,
+        "input_signature": "ad9b4dec3d926007a15a5e4a11500fb39322dc2dcd56dd78b3719f11d0c5a1bd"
+      },
+      {
+        "clip_id": 73,
+        "episodic_count": 18,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "46ca44220ee66ae97a592f115c82c60ef35f4c3981c35e2d79a0fbcc326d8daf"
+      },
+      {
+        "clip_id": 74,
+        "episodic_count": 14,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "5cc0ac565989635c7431425c17a2d00a33fb1f914bfd8380e9afc390f3b6fe94"
+      },
+      {
+        "clip_id": 75,
+        "episodic_count": 10,
+        "semantic_count": 18,
+        "present_in_text_clip_index": true,
+        "input_signature": "46d1de3f34bc6c29424ba97a3e2e3d5f91200ec4991bff9b9744af41a3906925"
+      },
+      {
+        "clip_id": 76,
+        "episodic_count": 20,
+        "semantic_count": 16,
+        "present_in_text_clip_index": true,
+        "input_signature": "a2983aee6dc79e73a8a295cf4bb14ffa3d088605278ff5f2c9e58328b8c9f510"
+      },
+      {
+        "clip_id": 77,
+        "episodic_count": 19,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "554dca95582e31c7d493c296d46be72761c3e62eaad9c5a821dbb865ff1c7276"
+      },
+      {
+        "clip_id": 78,
+        "episodic_count": 22,
+        "semantic_count": 19,
+        "present_in_text_clip_index": true,
+        "input_signature": "92ef3ea1a51c962f1ea3477ed3b531d857331957273de7c2159e36df851f9106"
+      },
+      {
+        "clip_id": 79,
+        "episodic_count": 17,
+        "semantic_count": 22,
+        "present_in_text_clip_index": true,
+        "input_signature": "028c057a95296370a1275776136e326d35d86c96a41ce6282f40e0eed7528509"
+      },
+      {
+        "clip_id": 80,
+        "episodic_count": 14,
+        "semantic_count": 23,
+        "present_in_text_clip_index": true,
+        "input_signature": "7896c19c84d71023eec31b97b98f05c10a36136b381243a883dde39cebb07bef"
+      },
+      {
+        "clip_id": 81,
+        "episodic_count": 12,
+        "semantic_count": 19,
+        "present_in_text_clip_index": true,
+        "input_signature": "772dac7571f64ac2813b41522b14bb355ab680a48b119c9f7ab82240ed89eaee"
+      },
+      {
+        "clip_id": 82,
+        "episodic_count": 14,
+        "semantic_count": 21,
+        "present_in_text_clip_index": true,
+        "input_signature": "a712a2215fe91891a172397cca4e1e8b6c5736a63f924e363fb1f25e1d4e351d"
+      },
+      {
+        "clip_id": 83,
+        "episodic_count": 22,
+        "semantic_count": 23,
+        "present_in_text_clip_index": true,
+        "input_signature": "89d61e57389a4f29c70e33af019faa3ad1d5998400be7aba5a43d8b9e2a0ad31"
+      },
+      {
+        "clip_id": 84,
+        "episodic_count": 20,
+        "semantic_count": 24,
+        "present_in_text_clip_index": true,
+        "input_signature": "c4a6c6cbb467aec02fc97733ff5356d72e3b3c3b56160247a8612b9dc7fd293a"
+      },
+      {
+        "clip_id": 85,
+        "episodic_count": 12,
+        "semantic_count": 18,
+        "present_in_text_clip_index": true,
+        "input_signature": "bcd8d36f5d0770e92c2256ddfc1fca69f336ee306190e8f02d88200c0466d140"
+      },
+      {
+        "clip_id": 86,
+        "episodic_count": 10,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "83042573296042b13f428514c8e80bf180db83c04d16e40192e7165041b5f6e7"
+      },
+      {
+        "clip_id": 87,
+        "episodic_count": 12,
+        "semantic_count": 16,
+        "present_in_text_clip_index": true,
+        "input_signature": "b4434121e874529d8cc508133da97d95ec809646a99ed2edcd9bfc8a00a514cc"
+      },
+      {
+        "clip_id": 88,
+        "episodic_count": 15,
+        "semantic_count": 21,
+        "present_in_text_clip_index": true,
+        "input_signature": "09fa4c151751abe7c3ffb0e703e009ddd897b5fee15d94087186185445df4385"
+      },
+      {
+        "clip_id": 89,
+        "episodic_count": 14,
+        "semantic_count": 19,
+        "present_in_text_clip_index": true,
+        "input_signature": "7c9d62905dcc6950125de45bc33b119caf89c97279baf004bcee02c815dd67f1"
+      },
+      {
+        "clip_id": 90,
+        "episodic_count": 15,
+        "semantic_count": 17,
+        "present_in_text_clip_index": true,
+        "input_signature": "5f8393bd2e426a9467204f8653f2f2e3107073dafda37ceb1d3d4c7a48dca70e"
+      },
+      {
+        "clip_id": 91,
+        "episodic_count": 18,
+        "semantic_count": 27,
+        "present_in_text_clip_index": true,
+        "input_signature": "2f9550b39ec52fe07cc774b0d99d4c8d144d397c85142ecd6f3eb6aa54c8bfe1"
+      },
+      {
+        "clip_id": 92,
+        "episodic_count": 16,
+        "semantic_count": 24,
+        "present_in_text_clip_index": true,
+        "input_signature": "95de9b80d2acbe2f3f3f881083e9f4cd98d68715def6e28d724b2e3ad6b2bfbe"
+      },
+      {
+        "clip_id": 93,
+        "episodic_count": 14,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "d9e73d5467eea0e778f54af6b92ea5628f9a878368e5930d23c6d53820ab1488"
+      },
+      {
+        "clip_id": 94,
+        "episodic_count": 18,
+        "semantic_count": 22,
+        "present_in_text_clip_index": true,
+        "input_signature": "b10e4ee87230d0a1e8300598207868fa0905d0e7a75dde3a696df27b40e35ec9"
+      },
+      {
+        "clip_id": 95,
+        "episodic_count": 16,
+        "semantic_count": 19,
+        "present_in_text_clip_index": true,
+        "input_signature": "076348110b2d0126ceb9392e46a70a4621aea8e9d18a3c50a1fb9feb100019e2"
+      },
+      {
+        "clip_id": 96,
+        "episodic_count": 15,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "528def6e53addabaab683632c24f0783552822d36d392beb3b3354f6cbe1a20b"
+      },
+      {
+        "clip_id": 97,
+        "episodic_count": 19,
+        "semantic_count": 18,
+        "present_in_text_clip_index": true,
+        "input_signature": "ef911e561262586db06de3fa3b59327c14165a7675087507d60be30dbcfb3cdc"
+      },
+      {
+        "clip_id": 98,
+        "episodic_count": 16,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "08a31ceb419659d1926e9f5dd55c2424626d3c599df81b2565971050e7015021"
+      },
+      {
+        "clip_id": 99,
+        "episodic_count": 17,
+        "semantic_count": 21,
+        "present_in_text_clip_index": true,
+        "input_signature": "ef60cc84d38836f7dea17ae8a4dc0a2438345f9e78bf12e717dc7f48045155c8"
+      },
+      {
+        "clip_id": 100,
+        "episodic_count": 11,
+        "semantic_count": 22,
+        "present_in_text_clip_index": true,
+        "input_signature": "3243c79cad2caed5cf83003c47120c2959d19dd5f11f86176d6c20c2b87fdc85"
+      },
+      {
+        "clip_id": 101,
+        "episodic_count": 19,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "7939ff0a83cb5efd1490e9415ed6a106f21bfe43039ab0b7938d194636eba6a0"
+      },
+      {
+        "clip_id": 102,
+        "episodic_count": 11,
+        "semantic_count": 22,
+        "present_in_text_clip_index": true,
+        "input_signature": "74060b7161b9ec04929092fdec7ad0bef8825e5b49adb2809e450e6a175674c9"
+      },
+      {
+        "clip_id": 103,
+        "episodic_count": 11,
+        "semantic_count": 16,
+        "present_in_text_clip_index": true,
+        "input_signature": "b4da3d7b72238bcf1384a6eee640543b9912e7e985d92359ec022c9405faa92b"
+      },
+      {
+        "clip_id": 104,
+        "episodic_count": 36,
+        "semantic_count": 17,
+        "present_in_text_clip_index": true,
+        "input_signature": "931f618c2cb404e32ef9724ffc346c52b104b669cb4646e9da83ff471e459cc2"
+      },
+      {
+        "clip_id": 105,
+        "episodic_count": 16,
+        "semantic_count": 24,
+        "present_in_text_clip_index": true,
+        "input_signature": "fda32b75674f1904a1a37c98bfe0ea13487bcc197066ac8671c92c93ad90bdfa"
+      },
+      {
+        "clip_id": 106,
+        "episodic_count": 25,
+        "semantic_count": 20,
+        "present_in_text_clip_index": true,
+        "input_signature": "56cb84e4538a5af74f8664719a1fdab102eec048620c042f2f3687b509f6848a"
+      },
+      {
+        "clip_id": 107,
+        "episodic_count": 14,
+        "semantic_count": 21,
+        "present_in_text_clip_index": true,
+        "input_signature": "619f6c94d8b79aa54399d91e90de29abe1a445a1fdcf4ebd5207db9bd9ef5b73"
+      },
+      {
+        "clip_id": 108,
+        "episodic_count": 15,
+        "semantic_count": 21,
+        "present_in_text_clip_index": true,
+        "input_signature": "6cc6e2253e3d50bcb0924f14dd8779bd6265af4796f0c8f3e57fd740bf15641e"
+      },
+      {
+        "clip_id": 109,
+        "episodic_count": 17,
+        "semantic_count": 18,
+        "present_in_text_clip_index": true,
+        "input_signature": "0b8a6c054f178ed430c8199982d45fc8fdd46dea184570d3993b28c9711ebe43"
+      }
+    ],
+    "planned_clips": 110,
+    "all_clips_present": true,
+    "checkpoints": [
+      {
+        "path": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/runs/m3-rebench-20261206-lvbench/memory.checkpoint.pkl",
+        "bytes": 47077166,
+        "sha256": "bc7c950085ddd2e24e219dbf1ebbf43815e8892b1d419ee167b8cbc091291042"
+      },
+      {
+        "path": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/runs/m3-rebench-20261206-lvbench/memory.checkpoint.previous.pkl",
+        "bytes": 46664363,
+        "sha256": "c9e1c739ebbd9682ad3352a91a16a03107f6199fdeea45410a724acc9ab2d78a"
+      }
+    ],
+    "build_progress": {
+      "stage": "memorize",
+      "status": "complete",
+      "completed_clips": 110,
+      "total_clips": 110,
+      "nodes": 3851,
+      "edges": 5160,
+      "signature": "7e789a0633b58711c54eac6974f90fd6953e65dc7dd5a28d31e1ed438ad07eaf",
+      "updated_at_unix": 1796596149.55696
+    }
+  },
+  "quality": {
+    "planned": 19,
+    "valid": 19,
+    "mcq_planned": 19,
+    "mcq_correct": 12,
+    "accuracy": 0.631578947368421,
+    "invalid_or_unanswered_mcq": 0,
+    "short_answer_pending": 0,
+    "short_answer_scored": 0,
+    "derivation": {
+      "source_file": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/scores.json",
+      "source_sha256": "e54df33f38e75f3273b26909893598d4239a5ba1caae321e508374be4e7ddaff",
+      "scoring_code_sha256": "3dae4a51fd2769c33357eef87abf63f5afec83f44ba66703a0e3579e9be85eb0",
+      "rule": "796: original letter/full-option matcher; 830 and LVBench: strict original A-D optional ASCII punctuation; Shawshank: original assess_shawshank.parse_choice; short answers pending human review",
+      "algorithm_output_changed": false,
+      "answers_supplied_to_model": false,
+      "difference_from_ingress_parser_count": 0
+    }
+  },
+  "no_memory_quality": null,
+  "counting_note": "Nested module work is not added to outer stage time; successful units counted once; stage failures can include committed clips",
+  "limitations": {
+    "complete_run_variance": null,
+    "speedup_vs_single_gpu": null,
+    "ASR_WER": null,
+    "speaker_DER": null,
+    "face_precision_recall": null,
+    "semantic_accuracy": null
+  },
+  "raw_event_count": 201687,
+  "source_event_files": {
+    "events.3150325.jsonl": "1b979852cd6b229a88b2af2782d27a6435bf9a162fdeaa823888c53f35f927a2",
+    "events.3125449.jsonl": "414e83ad6a9119972fa36716eae712303336401d4fb9015959e3465cb660827c",
+    "events.3457010.jsonl": "7a4306b3491e424651b7dca306d188a62c34195722a4e224f362a6db1c2b215c",
+    "events.3456943.jsonl": "aa8eeb79f45ca4aee4175c22508a801524bed89399543c5060d0c6de5b65ba59",
+    "events.3150816.jsonl": "90f283429b91c1d6ce576e41ba41ab508600a9dbc2c5e11f6adbd597969d6064",
+    "events.3261310.jsonl": "b756ef7ab5fc7a8e0be2011762ccba1fdee1bab05d0f1c359d79af78c550b0cf",
+    "events.3263399.jsonl": "2434f8e5297d1cfbfbb9940753b8e8028ef1152d1084835e52245bdad6d38489",
+    "events.3457178.jsonl": "a32aaffe38cbed0633efb450a05ee26910406d9370910907bb689af81190cc67"
+  },
+  "asr_attempt_tokens_from_diagnostics": {
+    "known_sum": 12425,
+    "known_n": 134,
+    "unknown_n": 0,
+    "complete": true
+  },
+  "incomplete_spans": [],
+  "cold_load_to_first_token": [
+    {
+      "session_id": "761356e33e71446b8df1a017a8831c9b",
+      "model_load_s": 6.177186304994393,
+      "model_load_start_to_first_token_s": 20.56205112398311,
+      "scope": "same-process monotonic model-load start through first observed token; excludes earlier Python/import/cache/identity work"
+    }
+  ],
+  "first_stage_start_to_last_stage_end_s": 10037.847488,
+  "first_stage_start_to_last_stage_end_monotonic_s": 10037.847507667,
+  "outside_stage_waits_s": 8.057343019972905,
+  "calendar_vs_monotonic_window_delta_s": -1.966700074262917e-05
+}

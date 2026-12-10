@@ -1,0 +1,16 @@
+{
+  "policy": "whisperx-bounds-v1",
+  "decode_policy": "segment-vad/word-no-vad/word-vad-v1",
+  "audio_seconds": 30.0,
+  "attempts": [
+    {
+      "vad_filter": true,
+      "word_timestamps": false,
+      "hallucination_silence_threshold": null,
+      "started_at_unix": 1796579776.7551947,
+      "raw_segments": [],
+      "whisper_segment_output_tokens": 0
+    }
+  ],
+  "status": "complete"
+}

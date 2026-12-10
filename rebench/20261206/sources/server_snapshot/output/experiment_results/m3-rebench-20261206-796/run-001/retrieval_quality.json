@@ -1,0 +1,20 @@
+{
+  "796-1": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "796-2": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "796-3": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  }
+}

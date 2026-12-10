@@ -1,0 +1,63 @@
+{
+  "id": "MCQ08",
+  "type": "mcq",
+  "prompt": "Andy 为监狱长 Norton 处理非法资金时，使用了什么虚构身份？\nA. Henry Adams。\nB. Randall Stephens。\nC. Tommy Williams。\nD. Brooks Hatlen。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+  "options": {
+    "A": "Henry Adams。",
+    "B": "Randall Stephens。",
+    "C": "Tommy Williams。",
+    "D": "Brooks Hatlen。"
+  },
+  "reference": {
+    "id": "MCQ08",
+    "answer": "B",
+    "evidence": "Andy 创建并使用 Randall Stephens 身份处理监狱长非法资金。",
+    "dimensions": [
+      "人物身份",
+      "实体关联"
+    ],
+    "original_question": null
+  },
+  "time_reference": null,
+  "answer": "B",
+  "predicted": "B",
+  "result_valid": true,
+  "correct": true,
+  "grade_status": "automatic_option_comparison",
+  "trace": {
+    "status": "answered",
+    "question": "Andy 为监狱长 Norton 处理非法资金时，使用了什么虚构身份？\nA. Henry Adams。\nB. Randall Stephens。\nC. Tommy Williams。\nD. Brooks Hatlen。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+    "answer": "B",
+    "trace": [
+      {
+        "round": 1,
+        "action": "Answer",
+        "content": "B"
+      }
+    ],
+    "conversations": [
+      {
+        "role": "system",
+        "content": "You are given a question and some relevant knowledge. Your task is to reason about whether the provided knowledge is sufficient to answer the question. If it is sufficient, output [Answer] followed by the answer. If it is not sufficient, output [Search] and generate a query that will be encoded into embeddings for a vector similarity search. The query will help retrieve additional information from a memory bank.\n\nQuestion: Andy 为监狱长 Norton 处理非法资金时，使用了什么虚构身份？\nA. Henry Adams。\nB. Randall Stephens。\nC. Tommy Williams。\nD. Brooks Hatlen。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Answer]\nContent: B"
+      }
+    ]
+  },
+  "error_type": null,
+  "seconds": 1.7455194359936286,
+  "condition": "memory",
+  "tools": {
+    "Search": 0,
+    "Answer": 1,
+    "other": 0,
+    "retrieved_unique_clips": [],
+    "empty_searches": 0
+  }
+}

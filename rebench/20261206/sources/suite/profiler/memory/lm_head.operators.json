@@ -1,0 +1,215 @@
+{
+  "phase": "lm_head",
+  "shapes": {
+    "arg0": [
+      1,
+      1,
+      3584
+    ]
+  },
+  "output_shapes": [
+    1,
+    1,
+    152064
+  ],
+  "supported_operator_flops": 1089994752,
+  "operators": [
+    {
+      "operator": "aten::to",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1,
+          1,
+          3584
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 4.3629999999999995,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::linear",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1,
+          1,
+          3584
+        ],
+        [
+          152064,
+          3584
+        ],
+        []
+      ],
+      "cpu_total_us": 6613.677,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::t",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          152064,
+          3584
+        ]
+      ],
+      "cpu_total_us": 27.99000000000001,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::transpose",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          152064,
+          3584
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 17.661,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          152064,
+          3584
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 4.778999999999996,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::matmul",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1,
+          1,
+          3584
+        ],
+        [
+          3584,
+          152064
+        ]
+      ],
+      "cpu_total_us": 6575.843,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::reshape",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1,
+          1,
+          3584
+        ],
+        []
+      ],
+      "cpu_total_us": 13.936000000000035,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::view",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1,
+          1,
+          3584
+        ],
+        []
+      ],
+      "cpu_total_us": 10.322000000000003,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::mm",
+      "count": 1,
+      "flops": 1089994752,
+      "input_shapes": [
+        [
+          1,
+          3584
+        ],
+        [
+          3584,
+          152064
+        ]
+      ],
+      "cpu_total_us": 6510.731,
+      "device_total_us": 0
+    },
+    {
+      "operator": "cudaOccupancyMaxActiveBlocksPerMultiprocessorWithFlags",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 5759.727999999999,
+      "device_total_us": 0
+    },
+    {
+      "operator": "Unrecognized",
+      "count": 3,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 5736.4349999999995,
+      "device_total_us": 0
+    },
+    {
+      "operator": "cudaLaunchKernel",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 26.853000000000065,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::_unsafe_view",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1,
+          152064
+        ],
+        []
+      ],
+      "cpu_total_us": 7.2150000000001455,
+      "device_total_us": 0
+    },
+    {
+      "operator": "cudaDeviceSynchronize",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 11.778999999999542,
+      "device_total_us": 0
+    }
+  ],
+  "convention": "1 MAC=2 FLOPs; PyTorch operator formulas, not hardware instruction counts",
+  "coverage": "Nonzero profiler FLOPs only. Zero does not prove zero mathematical work; FlashAttention, activations, normalization, fused kernels and non-PyTorch backends may be uncovered."
+}

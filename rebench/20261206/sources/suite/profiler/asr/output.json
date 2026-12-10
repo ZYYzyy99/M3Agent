@@ -1,0 +1,788 @@
+{
+  "segments": [
+    {
+      "start": 0.441,
+      "end": 1.344,
+      "text": " This is Takara.",
+      "words": [
+        {
+          "word": "This",
+          "start": 0.441,
+          "end": 0.622,
+          "score": 0.91,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "is",
+          "start": 0.682,
+          "end": 0.862,
+          "score": 0.88,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "Takara.",
+          "start": 0.903,
+          "end": 1.344,
+          "score": 0.8,
+          "speaker": "SPEAKER_00"
+        }
+      ],
+      "speaker": "SPEAKER_00"
+    },
+    {
+      "start": 1.886,
+      "end": 6.12,
+      "text": "Now Takara was here six months ago to reveal a painful secret to",
+      "words": [
+        {
+          "word": "Now",
+          "start": 1.886,
+          "end": 2.046,
+          "score": 0.999,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "Takara",
+          "start": 2.147,
+          "end": 2.608,
+          "score": 0.765,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "was",
+          "start": 2.648,
+          "end": 2.789,
+          "score": 0.795,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "here",
+          "start": 2.829,
+          "end": 3.03,
+          "score": 0.762,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "six",
+          "start": 3.11,
+          "end": 3.291,
+          "score": 0.989,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "months",
+          "start": 3.331,
+          "end": 3.531,
+          "score": 0.879,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "ago",
+          "start": 3.572,
+          "end": 3.732,
+          "score": 0.889,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "to",
+          "start": 4.575,
+          "end": 4.695,
+          "score": 0.857,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "reveal",
+          "start": 4.735,
+          "end": 5.077,
+          "score": 0.879,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "a",
+          "start": 5.137,
+          "end": 5.197,
+          "score": 0.664,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "painful",
+          "start": 5.277,
+          "end": 5.658,
+          "score": 0.889,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "secret",
+          "start": 5.719,
+          "end": 6.04,
+          "score": 0.93,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "to",
+          "start": 6.06,
+          "end": 6.12,
+          "score": 0.198,
+          "speaker": "SPEAKER_00"
+        }
+      ],
+      "speaker": "SPEAKER_00"
+    },
+    {
+      "start": 6.12,
+      "end": 9.313,
+      "text": " her boyfriend Jason and her sister Brittany.",
+      "words": [
+        {
+          "word": "her",
+          "start": 6.12,
+          "end": 6.261,
+          "score": 0.598,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "boyfriend",
+          "start": 6.281,
+          "end": 6.743,
+          "score": 0.874,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "Jason",
+          "start": 6.803,
+          "end": 7.225,
+          "score": 0.87,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "and",
+          "start": 7.767,
+          "end": 7.887,
+          "score": 0.691,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "her",
+          "start": 8.169,
+          "end": 8.309,
+          "score": 0.838,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "sister",
+          "start": 8.41,
+          "end": 8.811,
+          "score": 0.819,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "Brittany.",
+          "start": 8.972,
+          "end": 9.313,
+          "score": 0.775,
+          "speaker": "SPEAKER_00"
+        }
+      ],
+      "speaker": "SPEAKER_00"
+    },
+    {
+      "start": 10.097,
+      "end": 10.86,
+      "text": "Take a look at her last",
+      "words": [
+        {
+          "word": "Take",
+          "start": 10.097,
+          "end": 10.277,
+          "score": 0.866,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "a",
+          "start": 10.318,
+          "end": 10.338,
+          "score": 0.998,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "look",
+          "start": 10.378,
+          "end": 10.518,
+          "score": 0.944,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "at",
+          "start": 10.539,
+          "end": 10.579,
+          "score": 0.996,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "her",
+          "start": 10.619,
+          "end": 10.679,
+          "score": 0.995,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "last",
+          "start": 10.719,
+          "end": 10.86,
+          "score": 0.89,
+          "speaker": "SPEAKER_00"
+        }
+      ],
+      "speaker": "SPEAKER_00"
+    },
+    {
+      "start": 10.96,
+      "end": 11.342,
+      "text": " appearance.",
+      "words": [
+        {
+          "word": "appearance.",
+          "start": 10.96,
+          "end": 11.342,
+          "score": 0.924,
+          "speaker": "SPEAKER_00"
+        }
+      ],
+      "speaker": "SPEAKER_00"
+    },
+    {
+      "start": 12.166,
+      "end": 15.42,
+      "text": "When we first met Takara she was overcome with emotion and desperate",
+      "words": [
+        {
+          "word": "When",
+          "start": 12.166,
+          "end": 12.286,
+          "score": 0.999,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "we",
+          "start": 12.326,
+          "end": 12.427,
+          "score": 0.832,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "first",
+          "start": 12.487,
+          "end": 12.708,
+          "score": 0.787,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "met",
+          "start": 12.768,
+          "end": 12.929,
+          "score": 0.824,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "Takara",
+          "start": 12.969,
+          "end": 13.431,
+          "score": 0.903,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "she",
+          "start": 13.491,
+          "end": 13.592,
+          "score": 0.81,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "was",
+          "start": 13.652,
+          "end": 13.773,
+          "score": 0.863,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "overcome",
+          "start": 13.853,
+          "end": 14.215,
+          "score": 0.851,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "with",
+          "start": 14.255,
+          "end": 14.375,
+          "score": 0.863,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "emotion",
+          "start": 14.416,
+          "end": 14.797,
+          "score": 0.984,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "and",
+          "start": 14.837,
+          "end": 14.938,
+          "score": 0.826,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "desperate",
+          "start": 15.038,
+          "end": 15.42,
+          "score": 0.931,
+          "speaker": "SPEAKER_00"
+        }
+      ],
+      "speaker": "SPEAKER_00"
+    },
+    {
+      "start": 15.48,
+      "end": 16.364,
+      "text": " to get the truth out.",
+      "words": [
+        {
+          "word": "to",
+          "start": 15.48,
+          "end": 15.56,
+          "score": 0.476,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "get",
+          "start": 15.581,
+          "end": 15.741,
+          "score": 0.914,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "the",
+          "start": 15.801,
+          "end": 15.882,
+          "score": 0.948,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "truth",
+          "start": 15.922,
+          "end": 16.143,
+          "score": 0.994,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "out.",
+          "start": 16.223,
+          "end": 16.364,
+          "score": 0.89,
+          "speaker": "SPEAKER_00"
+        }
+      ],
+      "speaker": "SPEAKER_00"
+    },
+    {
+      "start": 17.026,
+      "end": 18.693,
+      "text": "My sister Brittany means a lot to me.",
+      "words": [
+        {
+          "word": "My",
+          "start": 17.026,
+          "end": 17.127,
+          "score": 0.509,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "sister",
+          "start": 17.187,
+          "end": 17.528,
+          "score": 0.686,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "Brittany",
+          "start": 17.568,
+          "end": 17.849,
+          "score": 0.418,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "means",
+          "start": 17.869,
+          "end": 18.07,
+          "score": 0.276,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "a",
+          "start": 18.09,
+          "end": 18.11,
+          "score": 0.699,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "lot",
+          "start": 18.171,
+          "end": 18.412,
+          "score": 0.701,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "to",
+          "start": 18.432,
+          "end": 18.572,
+          "score": 0.56,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "me.",
+          "start": 18.592,
+          "end": 18.693,
+          "score": 0.658,
+          "speaker": "SPEAKER_01"
+        }
+      ],
+      "speaker": "SPEAKER_01"
+    },
+    {
+      "start": 18.713,
+      "end": 20.6,
+      "text": "I've been keeping a secret for a year and it's",
+      "words": [
+        {
+          "word": "I've",
+          "start": 18.713,
+          "end": 18.994,
+          "score": 0.5,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "been",
+          "start": 19.014,
+          "end": 19.174,
+          "score": 0.532,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "keeping",
+          "start": 19.195,
+          "end": 19.456,
+          "score": 0.781,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "a",
+          "start": 19.516,
+          "end": 19.556,
+          "score": 0.664,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "secret",
+          "start": 19.576,
+          "end": 19.877,
+          "score": 0.323,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "for",
+          "start": 19.897,
+          "end": 20.058,
+          "score": 0.877,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "a",
+          "start": 20.118,
+          "end": 20.178,
+          "score": 0.659,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "year",
+          "start": 20.198,
+          "end": 20.379,
+          "score": 0.932,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "and",
+          "start": 20.419,
+          "end": 20.48,
+          "score": 0.388,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "it's",
+          "start": 20.5,
+          "end": 20.6,
+          "score": 0.299,
+          "speaker": "SPEAKER_01"
+        }
+      ],
+      "speaker": "SPEAKER_01"
+    },
+    {
+      "start": 20.64,
+      "end": 21.362,
+      "text": " really hurt me.",
+      "words": [
+        {
+          "word": "really",
+          "start": 20.64,
+          "end": 20.881,
+          "score": 0.749,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "hurt",
+          "start": 20.921,
+          "end": 21.141,
+          "score": 0.585,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "me.",
+          "start": 21.202,
+          "end": 21.362,
+          "score": 0.904,
+          "speaker": "SPEAKER_01"
+        }
+      ],
+      "speaker": "SPEAKER_01"
+    },
+    {
+      "start": 21.723,
+      "end": 23.468,
+      "text": "I know these things are going to crush my sister.",
+      "words": [
+        {
+          "word": "I",
+          "start": 21.723,
+          "end": 21.763,
+          "score": 0.49,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "know",
+          "start": 21.783,
+          "end": 22.004,
+          "score": 0.591,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "these",
+          "start": 22.024,
+          "end": 22.184,
+          "score": 0.653,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "things",
+          "start": 22.204,
+          "end": 22.425,
+          "score": 0.314,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "are",
+          "start": 22.485,
+          "end": 22.565,
+          "score": 0.25,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "going",
+          "start": 22.585,
+          "end": 22.706,
+          "score": 0.425,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "to",
+          "start": 22.726,
+          "end": 22.766,
+          "score": 0.01,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "crush",
+          "start": 22.826,
+          "end": 23.067,
+          "score": 0.658,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "my",
+          "start": 23.087,
+          "end": 23.227,
+          "score": 0.802,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "sister.",
+          "start": 23.247,
+          "end": 23.468,
+          "score": 0.349,
+          "speaker": "SPEAKER_01"
+        }
+      ],
+      "speaker": "SPEAKER_01"
+    },
+    {
+      "start": 24.029,
+      "end": 25.995,
+      "text": "I've been sleeping away with Raymond for a year.",
+      "words": [
+        {
+          "word": "I've",
+          "start": 24.029,
+          "end": 24.33,
+          "score": 0.224,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "been",
+          "start": 24.35,
+          "end": 24.47,
+          "score": 0.244,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "sleeping",
+          "start": 24.491,
+          "end": 24.751,
+          "score": 0.4,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "away",
+          "start": 24.771,
+          "end": 24.912,
+          "score": 0.587,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "with",
+          "start": 24.932,
+          "end": 25.012,
+          "score": 0.0,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "Raymond",
+          "start": 25.032,
+          "end": 25.413,
+          "score": 0.79,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "for",
+          "start": 25.493,
+          "end": 25.714,
+          "score": 0.779,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "a",
+          "start": 25.734,
+          "end": 25.754,
+          "score": 0.916,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "word": "year.",
+          "start": 25.794,
+          "end": 25.995,
+          "score": 0.882,
+          "speaker": "SPEAKER_01"
+        }
+      ],
+      "speaker": "SPEAKER_01"
+    },
+    {
+      "start": 28.707,
+      "end": 29.879,
+      "text": " Tell her the rest of the secret.",
+      "words": [
+        {
+          "word": "Tell",
+          "start": 28.707,
+          "end": 28.848,
+          "score": 0.278,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "her",
+          "start": 28.869,
+          "end": 28.97,
+          "score": 0.406,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "the",
+          "start": 28.99,
+          "end": 29.071,
+          "score": 0.916,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "rest",
+          "start": 29.111,
+          "end": 29.293,
+          "score": 0.761,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "of",
+          "start": 29.313,
+          "end": 29.374,
+          "score": 0.331,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "the",
+          "start": 29.414,
+          "end": 29.495,
+          "score": 0.833,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "word": "secret.",
+          "start": 29.535,
+          "end": 29.879,
+          "score": 0.85,
+          "speaker": "SPEAKER_00"
+        }
+      ],
+      "speaker": "SPEAKER_00"
+    }
+  ],
+  "whisper_selected_segment_tokens": 121,
+  "whisper_native_compute_type": "float16",
+  "whisper_native_device": "cuda",
+  "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+  "torch_version": "2.8.0+cu128",
+  "torch_build_cuda": "12.8",
+  "pyannote_models_profiled": [
+    {
+      "component": "_segmentation",
+      "class": "PyanNet",
+      "dtype": "torch.float32"
+    },
+    {
+      "component": "_embedding",
+      "class": "WeSpeakerResNet34",
+      "dtype": "torch.float32"
+    }
+  ],
+  "whisper_flops": null,
+  "whisper_flops_reason": "unavailable; CTranslate2 native encoder/beam decoder not covered by PyTorch profiler; actual native call shapes/times saved in independent events",
+  "CPU_clustering_flops": null,
+  "CPU_clustering_flops_reason": "unavailable; NumPy/scikit-learn/VBx/PLDA work outside PyTorch operator profiler"
+}

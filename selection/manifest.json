@@ -1,0 +1,1867 @@
+{
+  "source_directory": "D:\\CurProj\\Server\\M3\\四视频全流程补测_20261206",
+  "selected_files": 310,
+  "selected_bytes": 10210663,
+  "files": [
+    {
+      "path": "rebench/20261206/00_补测汇总.md",
+      "bytes": 2408,
+      "sha256": "e788ac9b2995784b86c69cbc57d0da5b74f01768dc67639dc5c402ebf0d5c578",
+      "reason": "最新报告或指标覆盖清单"
+    },
+    {
+      "path": "rebench/20261206/01_模块配置与Prompt.md",
+      "bytes": 8375,
+      "sha256": "c3c5da23ce4b0b56b5cf2372b32b6555ef5bc717666a39cbcdbd4eac98353927",
+      "reason": "最新报告或指标覆盖清单"
+    },
+    {
+      "path": "rebench/20261206/02_时延_TTFT_TPOT_Token.md",
+      "bytes": 4396,
+      "sha256": "364e0fe0c366fae8f89398f5f9b0223a9fb1ee41e6348f77ada1ab3a3604e60b",
+      "reason": "最新报告或指标覆盖清单"
+    },
+    {
+      "path": "rebench/20261206/03_计算量分析与覆盖范围.md",
+      "bytes": 2838,
+      "sha256": "7e2b1fcf64550613bbe1c9825ef5b82752d0169ca512b17f2d217f23e0fa6f32",
+      "reason": "最新报告或指标覆盖清单"
+    },
+    {
+      "path": "rebench/20261206/04_记忆文件与图结构.md",
+      "bytes": 3341,
+      "sha256": "d4481581f12c36c6dd9f05d165c6450428169c18a34c2afb11cf733fb4350382",
+      "reason": "最新报告或指标覆盖清单"
+    },
+    {
+      "path": "rebench/20261206/05_检索流程与逐题结果.md",
+      "bytes": 12952,
+      "sha256": "30c6ae34f40efc1a846be9f647e6d06d83dce56329325d4ebffbcf883fb05462",
+      "reason": "最新报告或指标覆盖清单"
+    },
+    {
+      "path": "rebench/20261206/06_历史对照_异常与缺测.md",
+      "bytes": 2235,
+      "sha256": "1de8120ce34072343b6e5e56f42ed16b08b21a8fa4c0df40e352694ad7306c4a",
+      "reason": "最新报告或指标覆盖清单"
+    },
+    {
+      "path": "rebench/20261206/07_Prefill小样本补测.md",
+      "bytes": 3693,
+      "sha256": "813f0e11965566e36fe3bce9e8c81222a6d980b22080dfe3ff155633eb0e80b1",
+      "reason": "最新报告或指标覆盖清单"
+    },
+    {
+      "path": "rebench/20261206/08逐点回答.md",
+      "bytes": 44336,
+      "sha256": "0633f3261fbc338d11875b8e9f51cd83561409398cba49c74afb9af0468a43ac",
+      "reason": "最新报告或指标覆盖清单"
+    },
+    {
+      "path": "rebench/20261206/09_记忆模块配置与性能详解.md",
+      "bytes": 92360,
+      "sha256": "7c9a8f0dbb46a25b1a4e05f4f3efc51f62e7d284fdc314da79537fa7915b6818",
+      "reason": "最新报告或指标覆盖清单"
+    },
+    {
+      "path": "rebench/20261206/experiments/796.md",
+      "bytes": 845,
+      "sha256": "5e724c4ad331b2612539548f7b92d1ec629e945d30b03b78b5bf9a915cee3dcf",
+      "reason": "四个逐视频报告"
+    },
+    {
+      "path": "rebench/20261206/experiments/830.md",
+      "bytes": 845,
+      "sha256": "a3c376ec1718a415269357d891089924b983b0817f5748d4cde87331fb9acb48",
+      "reason": "四个逐视频报告"
+    },
+    {
+      "path": "rebench/20261206/experiments/lvbench.md",
+      "bytes": 870,
+      "sha256": "c8f4b527beef468b162e4a56d22dd1eb3c81f77e57f8d9fb901b153a19d26bfa",
+      "reason": "四个逐视频报告"
+    },
+    {
+      "path": "rebench/20261206/experiments/shawshank.md",
+      "bytes": 888,
+      "sha256": "45def6612a875cb2b2e23235af7b83eb634a412973021d992a3b1f3e99ef85d9",
+      "reason": "四个逐视频报告"
+    },
+    {
+      "path": "rebench/20261206/implementation/audit_whisper_parameters.py",
+      "bytes": 8013,
+      "sha256": "3cef97ac11a53ab7d8416d0de90692685dbad25b7f13150f6a0f1a70f708d4cd",
+      "reason": "后续补测/核验执行代码；排除临时写报告脚本"
+    },
+    {
+      "path": "rebench/20261206/implementation/extract_796_io.py",
+      "bytes": 4172,
+      "sha256": "87c078113ebcf24eecf25cb7ad39044ad19560d2d54782564f105b14f65d12ca",
+      "reason": "后续补测/核验执行代码；排除临时写报告脚本"
+    },
+    {
+      "path": "rebench/20261206/implementation/prefill_supplement.py",
+      "bytes": 10550,
+      "sha256": "bacdf512a2815078e4a79f67022acc1d384ae7ca7fe7dc8db15ce8a25f73d4c8",
+      "reason": "后续补测/核验执行代码；排除临时写报告脚本"
+    },
+    {
+      "path": "rebench/20261206/metrics_coverage.md",
+      "bytes": 11279,
+      "sha256": "280207cf6e40527556a6b6bd0341c1ed63e4793374c1b764f4737fbb666b0165",
+      "reason": "最新报告或指标覆盖清单"
+    },
+    {
+      "path": "rebench/20261206/plots/memory_calls.png",
+      "bytes": 130511,
+      "sha256": "0c1bab08869261ea61a3f1ee72801b5c6ccf63fe2d4b71b3a4aa0c4c5cb86d94",
+      "reason": "实测图表"
+    },
+    {
+      "path": "rebench/20261206/plots/resources_796.png",
+      "bytes": 474948,
+      "sha256": "4326e688e7d7b3a92b9cdd11c5fe791a3856fc7298e77979c742e0e19e4f85e9",
+      "reason": "实测图表"
+    },
+    {
+      "path": "rebench/20261206/plots/resources_830.png",
+      "bytes": 490667,
+      "sha256": "4e00f3349f620596416d483a3522f6edd61256a4d944eb0f03a9595850c947f2",
+      "reason": "实测图表"
+    },
+    {
+      "path": "rebench/20261206/plots/resources_lvbench.png",
+      "bytes": 447414,
+      "sha256": "3989938349ce8908361c7fb1f109db5befe2e032a502672bb5ea8587d88f63be",
+      "reason": "实测图表"
+    },
+    {
+      "path": "rebench/20261206/plots/resources_shawshank.png",
+      "bytes": 310993,
+      "sha256": "9fc1731163cb912b590fa4c2e2b1cdf9c7fd9f41cfcf1c447b7f992652013296",
+      "reason": "实测图表"
+    },
+    {
+      "path": "rebench/20261206/plots/stages.png",
+      "bytes": 83878,
+      "sha256": "7fc1b640e409af27d40227dc2b6510b5117a69132e71684cf19971bee2b3cd72",
+      "reason": "实测图表"
+    },
+    {
+      "path": "rebench/20261206/report_totals.json",
+      "bytes": 576,
+      "sha256": "f80351497e7f2d6e58d9cb0a3b9f9c8f8db64144f36666b7f9a625576df76c64",
+      "reason": "正式结果与后续补核验索引"
+    },
+    {
+      "path": "rebench/20261206/sources/asset_audit.json",
+      "bytes": 15607,
+      "sha256": "94c1ebab7c57308b2c2388d24d978312ae43416307ec843fd27147b860d6860d",
+      "reason": "环境、预检或后续独立补测证据"
+    },
+    {
+      "path": "rebench/20261206/sources/environment_audit.json",
+      "bytes": 96902,
+      "sha256": "2821a03b237612ed42805194d02825fa168d8fe8a37f9539bbe8a5b3db0681e1",
+      "reason": "环境、预检或后续独立补测证据"
+    },
+    {
+      "path": "rebench/20261206/sources/frozen.json",
+      "bytes": 22640,
+      "sha256": "1876212d0587af1fa43aca404b103acc493148cf34f1d68eeaeaa0855e9f314b",
+      "reason": "环境、预检或后续独立补测证据"
+    },
+    {
+      "path": "rebench/20261206/sources/measurement_overhead.json",
+      "bytes": 111224,
+      "sha256": "0afe21b431dbd6e1b442ceff2bfcb06acf18a2f0ffd16d1c7144ff957eaa30ca",
+      "reason": "环境、预检或后续独立补测证据"
+    },
+    {
+      "path": "rebench/20261206/sources/model_metadata/NVME2/liangh/models/M3-Agent-Memorization/config.json",
+      "bytes": 2605,
+      "sha256": "64003c8444da4941753d3d0d8388ed9b242c89b8177fad0bb90a545b031b11ae",
+      "reason": "真实模型配置；不含模型权重"
+    },
+    {
+      "path": "rebench/20261206/sources/model_metadata/NVME2/liangh/models/M3-Agent-Memorization/generation_config.json",
+      "bytes": 74,
+      "sha256": "b9acf52072249e0e1850541d51ca4c85a30b9d7e23c2f2093ec0fb4139059ac7",
+      "reason": "真实模型配置；不含模型权重"
+    },
+    {
+      "path": "rebench/20261206/sources/model_metadata/NVME2/liangh/models/M3-Agent-Memorization/preprocessor_config.json",
+      "bytes": 667,
+      "sha256": "b47055ce61463ce143e9aab741d55c0aa520801a0a5d63be73c5b17cecb6bc69",
+      "reason": "真实模型配置；不含模型权重"
+    },
+    {
+      "path": "rebench/20261206/sources/model_metadata/NVME2/liangh/models/Qwen3-Embedding-0.6B/1_Pooling/config.json",
+      "bytes": 313,
+      "sha256": "37bf193fa101f19101bfad9c31d3eb0f786e247b7b1e5cb7f007d730eed1ddbd",
+      "reason": "真实模型配置；不含模型权重"
+    },
+    {
+      "path": "rebench/20261206/sources/model_metadata/NVME2/liangh/models/Qwen3-Embedding-0.6B/config.json",
+      "bytes": 727,
+      "sha256": "b5bf1f51fc45be473a54718cef92448d90a1be001bf9b9a44b8c7f10a19feaa9",
+      "reason": "真实模型配置；不含模型权重"
+    },
+    {
+      "path": "rebench/20261206/sources/model_metadata/NVME2/liangh/models/Qwen3-Embedding-0.6B/generation_config.json",
+      "bytes": 117,
+      "sha256": "28396d421a2108acce96383f6a7de78008f7f1b17f807958f3c14c51dbfb65fb",
+      "reason": "真实模型配置；不含模型权重"
+    },
+    {
+      "path": "rebench/20261206/sources/model_metadata/NVME2/liangh/models/Qwen3-Embedding-0.6B/m3-model-manifest.json",
+      "bytes": 2093,
+      "sha256": "2cf19d04b1071a5d1e4b9807a1ad814b396b772f59806737985c7dbc3f57f261",
+      "reason": "真实模型配置；不含模型权重"
+    },
+    {
+      "path": "rebench/20261206/sources/model_metadata/NVME2/liangh/models/faster-whisper-large-v3/config.json",
+      "bytes": 2394,
+      "sha256": "a9306624f5ec14270a014b647e5c316b6e03a662c369758d1b90697a7b0655b9",
+      "reason": "真实模型配置；不含模型权重"
+    },
+    {
+      "path": "rebench/20261206/sources/model_metadata/NVME2/liangh/models/faster-whisper-large-v3/m3-model-manifest.json",
+      "bytes": 1122,
+      "sha256": "f41c04e71ac01620ca04124cebebe85352ce30be5cd0d3664e12f4d156e5ddd8",
+      "reason": "真实模型配置；不含模型权重"
+    },
+    {
+      "path": "rebench/20261206/sources/model_metadata/NVME2/liangh/models/faster-whisper-large-v3/preprocessor_config.json",
+      "bytes": 340,
+      "sha256": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711",
+      "reason": "真实模型配置；不含模型权重"
+    },
+    {
+      "path": "rebench/20261206/sources/model_metadata/NVME2/liangh/models/speaker-diarization-community-1/config.yaml",
+      "bytes": 444,
+      "sha256": "5ce2bfa9a938dc132cec1172592d65173cbb8f444ea1e4133f10f9391de155be",
+      "reason": "真实模型配置；不含模型权重"
+    },
+    {
+      "path": "rebench/20261206/sources/model_metadata/NVME2/liangh/models/speaker-diarization-community-1/m3-model-manifest.json",
+      "bytes": 1195,
+      "sha256": "87c88c1ac12dd28376c22f3a9a47496c939338030409941193944575da74d4e1",
+      "reason": "真实模型配置；不含模型权重"
+    },
+    {
+      "path": "rebench/20261206/sources/model_metadata/NVME2/liangh/models/wav2vec2-base-960h/config.json",
+      "bytes": 1596,
+      "sha256": "d3ec255c063d9f95057b553b19c20135b259875834a4fe9deb218a6be25b4cf3",
+      "reason": "真实模型配置；不含模型权重"
+    },
+    {
+      "path": "rebench/20261206/sources/model_metadata/NVME2/liangh/models/wav2vec2-base-960h/m3-model-manifest.json",
+      "bytes": 1520,
+      "sha256": "325836014096f9b319ed05925f0439895d6aeed2781cc9e679025595cae96f99",
+      "reason": "真实模型配置；不含模型权重"
+    },
+    {
+      "path": "rebench/20261206/sources/model_metadata/NVME2/liangh/models/wav2vec2-base-960h/preprocessor_config.json",
+      "bytes": 159,
+      "sha256": "b225d617c025463b9e157e06afea8b90dc7078fc70b013c533328423e0486b4a",
+      "reason": "真实模型配置；不含模型权重"
+    },
+    {
+      "path": "rebench/20261206/sources/prefill-supplement-20261207/796.json",
+      "bytes": 3012,
+      "sha256": "6f237d2b52f6d3b1a2e57ad6236ab1e2fb4e6ca2acc78ed9d4cd8a9fcdf80fed",
+      "reason": "独立Prefill逐次结果与原始校验清单"
+    },
+    {
+      "path": "rebench/20261206/sources/prefill-supplement-20261207/830.json",
+      "bytes": 3021,
+      "sha256": "34ad9b033c543c14b8bdccc58c69990ff2fcc60bbf61458dc7d089aa9f090dbf",
+      "reason": "独立Prefill逐次结果与原始校验清单"
+    },
+    {
+      "path": "rebench/20261206/sources/prefill-supplement-20261207/lvbench.json",
+      "bytes": 3037,
+      "sha256": "e78c5c0632986c02a9466ed7dcf4a383453f6e19d8d5709e6bbae1f61cbc7300",
+      "reason": "独立Prefill逐次结果与原始校验清单"
+    },
+    {
+      "path": "rebench/20261206/sources/prefill-supplement-20261207/results.json",
+      "bytes": 16801,
+      "sha256": "5ea98612f1d75c4b02f5318a6e36f318f59dda6388e5ad0c5be8bd644d874796",
+      "reason": "独立Prefill逐次结果与原始校验清单"
+    },
+    {
+      "path": "rebench/20261206/sources/prefill-supplement-20261207/sha256_manifest.json",
+      "bytes": 2591,
+      "sha256": "60bb8bf9a1f60fd185ace0636d94fdf1acbeb4635bb4bbd9bd58e28b3cef9999",
+      "reason": "独立Prefill逐次结果与原始校验清单"
+    },
+    {
+      "path": "rebench/20261206/sources/prefill-supplement-20261207/shawshank.json",
+      "bytes": 3050,
+      "sha256": "b8c854f5176ad6e6d19aa60244de532f6d3278da235b852327b49857b62e7748",
+      "reason": "独立Prefill逐次结果与原始校验清单"
+    },
+    {
+      "path": "rebench/20261206/sources/prefill-supplement-20261207/terminal.json",
+      "bytes": 781,
+      "sha256": "b365225be6363c6346ead6fca2286b38a4cb19a4030f58d193906a0d22a4f34f",
+      "reason": "独立Prefill逐次结果与原始校验清单"
+    },
+    {
+      "path": "rebench/20261206/sources/preflight_validation.json",
+      "bytes": 5796,
+      "sha256": "16601da109337b7a2f8dad4f441a394388ccb48ad1087637f6cdd9ed8be4b2f3",
+      "reason": "环境、预检或后续独立补测证据"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-796/run-001/config.json",
+      "bytes": 24563,
+      "sha256": "8673a543207c3dc3d647c6a1f0d48dfbf64c7530efb519225fd274444f191c0c",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-796/run-001/generation_attempts.json",
+      "bytes": 64995,
+      "sha256": "4546dcee6239670540ba6a658f23a6361a25af0a4bcfc72732604b9b7bb0e419",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-796/run-001/graph_extended.json",
+      "bytes": 2262,
+      "sha256": "cbfe1016341a4666a18aa063d8b7b204140bab747274b6f2e83e4a1323452c7c",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-796/run-001/graph_inspection.json",
+      "bytes": 30948,
+      "sha256": "1dd187523b465284dd45208028d88329a2ad3e0007b420a21fa153131b512e5c",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-796/run-001/qa/796-1.json",
+      "bytes": 52838,
+      "sha256": "255548b5d9b6fb16e0a30551e0146b4cd607aecbe68ce6813cfbd03fef57925b",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-796/run-001/qa/796-2.json",
+      "bytes": 33555,
+      "sha256": "3458d773181d52c6e201c228bae71baa01cdbe515877fa3b9d414b3bcb107dfd",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-796/run-001/qa/796-3.json",
+      "bytes": 29473,
+      "sha256": "dde2e53e735957376e7861deb3d019503e29a0924a8fd8feced720f6967faa36",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-796/run-001/qa/question_sources.json",
+      "bytes": 297,
+      "sha256": "099866542bd16f9fab67e6038bc399a489ddae47529976393e6d2899c1946243",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-796/run-001/qa/scores_canonical.json",
+      "bytes": 119940,
+      "sha256": "191df6ed83e8bcf6693c77e5ac06091134f711fa69ca08fabf4eece39f9ef893",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-796/run-001/retrieval_quality.json",
+      "bytes": 431,
+      "sha256": "8dad3089c4a54d88d8405b0d360654a315ed6a38a96bdce0bd3c047ed4b5294a",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-796/run-001/summary.json",
+      "bytes": 64983,
+      "sha256": "f2856db9c599bf3e491eca20c44880988436ac06674d20718a6e755be8c8bdd0",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-830/run-001/config.json",
+      "bytes": 24551,
+      "sha256": "41793ae459667cd4333e62afcceb3c9ee60df17aaaf51195051e1decd45c885f",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-830/run-001/generation_attempts.json",
+      "bytes": 65539,
+      "sha256": "bc073462c1fe3131f7f61259c57a27e5d2b16a00edd7e29012d1ccce839803ca",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-830/run-001/graph_extended.json",
+      "bytes": 2292,
+      "sha256": "dbfb681d90fa08f819417bc508eba650ae60420d6492751f61ffd89087e58b0c",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-830/run-001/graph_inspection.json",
+      "bytes": 30681,
+      "sha256": "31903f2fe3af78926fe3b96603735f04abdc7e7bf03cf6eef694d0238d2130b8",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-830/run-001/qa/830-1.json",
+      "bytes": 15553,
+      "sha256": "bbe31a9a7f745160e040dad208b0a3bcf2b20bb7f9de07f917889d87b764f847",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-830/run-001/qa/830-2.json",
+      "bytes": 41663,
+      "sha256": "c0e5154b721c9f11d10d4c128d2d90efb2f1e05b66d5b8f8fb4686e1e84eb78a",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-830/run-001/qa/830-3.json",
+      "bytes": 14612,
+      "sha256": "eab9ee50245bac1d54ee479b4246be80caee74fe4920c4a2dab91634c55e669e",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-830/run-001/qa/question_sources.json",
+      "bytes": 297,
+      "sha256": "be6055c12fe8538447e19c41f5416e10049e2c1284fe5908246f9ba11954b953",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-830/run-001/qa/scores_canonical.json",
+      "bytes": 74866,
+      "sha256": "e9adc2e23e368f7c43c680f763965927e567c55d065d6ae404ec78b5545bd1c2",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-830/run-001/retrieval_quality.json",
+      "bytes": 431,
+      "sha256": "c80c2bc65836a9643dd3040eb75c1e57c5bc4074d967aa65df50b09ad6755f7d",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-830/run-001/summary.json",
+      "bytes": 65235,
+      "sha256": "68e4c8affdbc2c7380dd60fd1c9ebd414cf221d1e08418ab6c39e602ca406fa1",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/config.json",
+      "bytes": 24393,
+      "sha256": "e26fc04398106520d95d119cf96cf276d8902bedd2f34d3c1e4f21ced4b71315",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/generation_attempts.json",
+      "bytes": 62223,
+      "sha256": "d2860613205c2a092c6c4ec6fdfa9b980eff65b4f5410078aaa795679c9067de",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/graph_extended.json",
+      "bytes": 2316,
+      "sha256": "5d58da1cb8bae6f3a3f3d96ec07085f79acb0620ba2aab574d93a464edc2428e",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/graph_inspection.json",
+      "bytes": 28537,
+      "sha256": "59d5ea228251c2356fad49b921897e9730dd236d1d4ac153c399ae8c27931f2c",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5064.json",
+      "bytes": 48566,
+      "sha256": "7c07664d4066eb405f6e11c1864eb41e91833b99cc98f09ebdeca38398e504a9",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5067.json",
+      "bytes": 16719,
+      "sha256": "a95ebaeaf228cca33c508535e76f2b292b382b720fa4e92984bef54b9ffe99c8",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5068.json",
+      "bytes": 17661,
+      "sha256": "61378c54b837342dcbf7a74627ad3e672ee7d36cf78c0f048e375ccca94c8990",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5069.json",
+      "bytes": 15838,
+      "sha256": "b224e68e93630da80459bb3399397839409cc37585afd27ccfe7961aa78ca134",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5070.json",
+      "bytes": 24230,
+      "sha256": "6c6e209eee205d883807429e5e4b15145f079cadada95d4717fde447679c19df",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5071.json",
+      "bytes": 39653,
+      "sha256": "711306f81e7f94f046159b6e08740f41eda35ac84d418a18b279a1c4ed4bc9bb",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5073.json",
+      "bytes": 16894,
+      "sha256": "c9b27bcbe71591f928f90bbec71ed3e71b63329e98b4dd3affa780ce99a57921",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5075.json",
+      "bytes": 47142,
+      "sha256": "69fe25da0bf2b490ad8ae6b08aa056026f4dea2c5c3692abf36e9eab67bd6893",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5078.json",
+      "bytes": 17818,
+      "sha256": "2fbb3b678e98d76e63b9b0128383360cff867f3b181b9a41cd7ff11c53d587d2",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5080.json",
+      "bytes": 17853,
+      "sha256": "f9a91a1985d04f91063ceb3a4eb9e6253b592b8bbca9c3b64b9dd17332d31387",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5083.json",
+      "bytes": 16532,
+      "sha256": "d9ffdd5ddc4db651df6b8ac6d68e6660f976cd94c294f516d898119e02768ee1",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5085.json",
+      "bytes": 16047,
+      "sha256": "06b4160ea408c7a5da078b20e187f67ea09623c164aec4a78f3a3b894c12e565",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5086.json",
+      "bytes": 19095,
+      "sha256": "4ac3df2b25fab16d0a7a00c4db6f4d3cc10d41fb0632cf44272bddafe4eace55",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5087.json",
+      "bytes": 18659,
+      "sha256": "f7da010837511e3922813081f9270b0c2060185c90c3826b60b5cb3f58fc53b5",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5088.json",
+      "bytes": 22164,
+      "sha256": "7d52932da372195d131af69e5cc514251365af41d39b32586538acacc754c582",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5089.json",
+      "bytes": 17608,
+      "sha256": "770fcbfd005d01c735770854a3a41730a9aa05c8c4670ff0e22931d746904c88",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5091.json",
+      "bytes": 38385,
+      "sha256": "1095f7f7763eab9ac164f11b818b26bf9efdc81cd8491e5f830d2c74d8a9ceb4",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5093.json",
+      "bytes": 29270,
+      "sha256": "fa1c7e26dfca4c81bd26b3984a2c383ca7a19631e765a13f2ffd6dd873883ecc",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/lvbench-5094.json",
+      "bytes": 40533,
+      "sha256": "38c30c48beed594fb391edd4eab97de19f176ba2a4da5b04b6a9996f414fd1e1",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/question_sources.json",
+      "bytes": 296,
+      "sha256": "72afc7f8c7c96d358861a612896f390d5981a96be148950c4b5b996222bc2339",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/qa/scores_canonical.json",
+      "bytes": 495535,
+      "sha256": "317ab49d4558356acfd74ded3d23aac2aa0e8b87e39996fe9a29f9e6da64baad",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/retrieval_quality.json",
+      "bytes": 28832,
+      "sha256": "b28dbf082805a2de6ef7fb1077c8abc173fad5cc87d173ec136990766a5c3f4f",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/summary.json",
+      "bytes": 62941,
+      "sha256": "3812deef6bdbbf12fc67aea201da9973ef1ebb6114a3162535102d54bd6e36bf",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/config.json",
+      "bytes": 24713,
+      "sha256": "beded16b47abdaa54b137f70c4fe12adb4ee7616d7875c6043f528bd7a1ad109",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/generation_attempts.json",
+      "bytes": 157423,
+      "sha256": "62f8409fbfc08c2b594155948386b7d4621e28df60b21779f5d1a47a26aead84",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/graph_extended.json",
+      "bytes": 2304,
+      "sha256": "29ef65c39344e8083155acd78847d8ca7633d16b514d864195f65735864dcaa5",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/graph_inspection.json",
+      "bytes": 71279,
+      "sha256": "2c4df3f8e8205f0664a586eefe19ab12f98b945ee074298d3af6a8de5a632277",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/MCQ01.json",
+      "bytes": 20874,
+      "sha256": "9c0ca661a53f65b182ae5a9762636c1f6d7184c8d6e6269a977a4a8afb95e503",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/MCQ02.json",
+      "bytes": 19486,
+      "sha256": "d97265f9ea11b856a356572d0b8e3fbf1f99308aa5ce4854c2314ffbec835ef5",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/MCQ03.json",
+      "bytes": 37304,
+      "sha256": "fbc56d5c91751be81acabb59b0410a3cbd0cccb25132fe1f6321c2e14f7d5b0f",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/MCQ04.json",
+      "bytes": 31343,
+      "sha256": "5cdedb2c5bcfdd21d3b3d79ed87e614df0f70b6998d790103b6fa670fabeeff0",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/MCQ05.json",
+      "bytes": 4078,
+      "sha256": "54fd8189adce37962ff4f11992d6249a400867832ec1de201bf44592cbee4594",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/MCQ06.json",
+      "bytes": 36786,
+      "sha256": "a346839d1c54548cdfbbb62210f8eabd52eb3ea219786576971f2c37a27f7566",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/MCQ07.json",
+      "bytes": 27196,
+      "sha256": "1cedf23835e18d896262f1ba1b1b467e0e952779d925c761823e38be04d41976",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/MCQ08.json",
+      "bytes": 3543,
+      "sha256": "9e5a49cf8081636ccef7faa94cd98f900426506e5e5fdd8007de6ce0e0465794",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/MCQ09.json",
+      "bytes": 24489,
+      "sha256": "9d2fe21ab3651295e0a8637e937138ab097ed12d35027531d9b402bc3801e004",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/MCQ10.json",
+      "bytes": 28926,
+      "sha256": "b8203063d2371f762c4e15404283814482836512aa7c2fb275bf9e0866e00840",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/SA01.json",
+      "bytes": 33622,
+      "sha256": "0b586a2609fae0a5169dd35f6507b44f59226645f45a672fb17758f4484be66c",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/SA02.json",
+      "bytes": 49426,
+      "sha256": "1a9ffec231502a7c46e99ef6c7d980c44e3b00ca428d15f48c4a164ccd26467c",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/SA03.json",
+      "bytes": 44771,
+      "sha256": "c89cfea256e2d9256cd6c25cdad778f19d2c8ac6f75e2ab5b713d2abba633d32",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/SA04.json",
+      "bytes": 31508,
+      "sha256": "8a0241d95a55bc676cedc282fd1a64ec11c8ff7096c9456443ba426478bcafbd",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/SA05.json",
+      "bytes": 43397,
+      "sha256": "8008654cbdd8003ef3f19e562ad9b6618aaf0bab8492443a85fccc6aaaa8e6dc",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/SA06.json",
+      "bytes": 50794,
+      "sha256": "3961cbb69cce3b96079c6ff3bd0814ea038fc7b28f8ed4507a66fb5f3ed260de",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/SA07.json",
+      "bytes": 28519,
+      "sha256": "e3789ce0d274eb94d28809745d1b2b016ace3f5b1af476e0d7d54d7d0c11124e",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/SA08.json",
+      "bytes": 44582,
+      "sha256": "204988dc1cb0377967caabeb5e0026f62806cd063855b5ca832184e191199e34",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/SA09.json",
+      "bytes": 32363,
+      "sha256": "1eabe87df5c9de2cca502380369656a7817a4406aa5979b3bdc1ec8e53746763",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/SA10.json",
+      "bytes": 57707,
+      "sha256": "f6fd46068f4674bc00856a8ce781f4aa307a3e4ed6e42bf8c90d238ce81bdbf1",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/question_sources.json",
+      "bytes": 524,
+      "sha256": "7fc065f94bea2ff4285c608f35d4c248bade04851ee6640cdcf9825e521e4cdf",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa/scores_canonical.json",
+      "bytes": 669553,
+      "sha256": "6bcc2ed00f4ea6fb046ef037c9668cfdd8af7e7973547043a842c0d77163eb4f",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa_nomemory/MCQ01.json",
+      "bytes": 4721,
+      "sha256": "010f146bde80d88f0f04036875e388b7666dacaf794a430773ebec8dcf62ebbf",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa_nomemory/MCQ02.json",
+      "bytes": 4642,
+      "sha256": "bb4969ef6fb82b2d8bfa2743cf8f938b0ca84f1087aad4430a2fb90f4cd3ad99",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa_nomemory/MCQ03.json",
+      "bytes": 5350,
+      "sha256": "70d84eeb973050b1d115ba5c7ddaa506416d5a5934639747717654fcc8e4393f",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa_nomemory/MCQ04.json",
+      "bytes": 6787,
+      "sha256": "0f1fdda7bb0d2d140bee0f0a4c1cd817a6ddf6723a5822cc7d5c6b8c9a2a2a11",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa_nomemory/MCQ05.json",
+      "bytes": 6583,
+      "sha256": "d4362ba73d54a928eb849a83b5a3e3c61bccca195ba98a4382f55ae8bc011c95",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa_nomemory/MCQ06.json",
+      "bytes": 5968,
+      "sha256": "0221fd5a2e32b1014bb954e52adcca97d25909da51b9e50811ead0284f539c28",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa_nomemory/MCQ07.json",
+      "bytes": 3602,
+      "sha256": "c5a735dd63d68ca917e73b2a7377114898a5814975bf56d3104877b6b794d759",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa_nomemory/MCQ08.json",
+      "bytes": 4907,
+      "sha256": "d2585503c9cf9942fd52c65206c615988bf4c123dfcebd66bd0f94dc1d026c97",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa_nomemory/MCQ09.json",
+      "bytes": 3714,
+      "sha256": "30c6ee827ec4e951056bf8a3eca97197f1561973fab815a67c106c7c0fcbe625",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa_nomemory/MCQ10.json",
+      "bytes": 7029,
+      "sha256": "2a256b39005d6eb3abf70e9fdf56c75ea610a85db16908889adf7af2c816d827",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa_nomemory/question_sources.json",
+      "bytes": 524,
+      "sha256": "d389b74796f61f63ffb57498aee912dbd80868f097ec869141d35beaa2772af0",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/qa_nomemory/scores_canonical.json",
+      "bytes": 57298,
+      "sha256": "48ae85a9eb1aef052a3caa87d7b9fbb43041a7461e320b744464cf0428e4dda5",
+      "reason": "逐题实际回答、检索轨迹与规范评分；排除旧评分重复文件"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/retrieval_quality.json",
+      "bytes": 2852,
+      "sha256": "a3923e7c9c4baa3b3e80391611c2374f4fb137d9a447b073f590d331c69301e2",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/summary.json",
+      "bytes": 110487,
+      "sha256": "0239d46ee57a8ba9d83ad1d7a06aeb2a463218673ad8ac98f599327a8ef90149",
+      "reason": "逐视频统计、配置、结构与逐次生成/检索结果"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/runs/m3-rebench-20261206-796/input_manifest.json",
+      "bytes": 478,
+      "sha256": "499e92da9be0860dc83f2e2ad80a1e489f3525841fbec277ee7525b81df294ba",
+      "reason": "素材来源与全片覆盖证明"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/runs/m3-rebench-20261206-796/intermediate_outputs/clip_0_memories.json",
+      "bytes": 4292,
+      "sha256": "e0009d5f3d85262564b8ba9a007b348b22916ae730d753ae5d733c5de03b264c",
+      "reason": "每视频首片段可读样例；不包含大体积图像/音频Base64缓存"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/runs/m3-rebench-20261206-796/intermediate_outputs/clip_0_voices_asr.json",
+      "bytes": 1914,
+      "sha256": "700c8a27378abc262390dc17fa927759b63ccfa43c1e2acfbee64bd8e245770f",
+      "reason": "每视频首片段可读样例；不包含大体积图像/音频Base64缓存"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/runs/m3-rebench-20261206-796/intermediate_outputs/clip_0_voices_asr_diagnostics.json",
+      "bytes": 58937,
+      "sha256": "f73c1065c4c359b4808131eec9d7a6dead634bb751191a39a00602fafeb471b4",
+      "reason": "每视频首片段可读样例；不包含大体积图像/音频Base64缓存"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/runs/m3-rebench-20261206-830/input_manifest.json",
+      "bytes": 478,
+      "sha256": "e83a50aa01554ccacc0e6d31be420e32f57d172aaf7b95bf2d8d5fb69ac73c98",
+      "reason": "素材来源与全片覆盖证明"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/runs/m3-rebench-20261206-830/intermediate_outputs/clip_0_memories.json",
+      "bytes": 2443,
+      "sha256": "b5cd003222d1cb9988116af09fb67bde01522b89de110dc8ae9dc9ffe91a314a",
+      "reason": "每视频首片段可读样例；不包含大体积图像/音频Base64缓存"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/runs/m3-rebench-20261206-830/intermediate_outputs/clip_0_voices_asr.json",
+      "bytes": 449,
+      "sha256": "3132fece45d610514d7819eca8d43df4932873edaa73f4c456353c743fd82291",
+      "reason": "每视频首片段可读样例；不包含大体积图像/音频Base64缓存"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/runs/m3-rebench-20261206-830/intermediate_outputs/clip_0_voices_asr_diagnostics.json",
+      "bytes": 393,
+      "sha256": "cdee1227cf65f13acb13ca7d03de9de4252e9e252dfd5b57d5e2a77f1cf72586",
+      "reason": "每视频首片段可读样例；不包含大体积图像/音频Base64缓存"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/runs/m3-rebench-20261206-lvbench/input_manifest.json",
+      "bytes": 476,
+      "sha256": "6d67f8c4681811d993ebca34d79a09185828cc39c2ace208c654c0b4dad8ddcf",
+      "reason": "素材来源与全片覆盖证明"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/runs/m3-rebench-20261206-lvbench/intermediate_outputs/clip_0_memories.json",
+      "bytes": 3528,
+      "sha256": "e6299e71f17605a7a423f2a7cca0aa84924fc474ccfef981760840dc219a64c5",
+      "reason": "每视频首片段可读样例；不包含大体积图像/音频Base64缓存"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/runs/m3-rebench-20261206-lvbench/intermediate_outputs/clip_0_voices_asr.json",
+      "bytes": 3087,
+      "sha256": "398fc7e8b195372796e033fc2dfffe546a4bd9dd047e7f332d59b43cc751269a",
+      "reason": "每视频首片段可读样例；不包含大体积图像/音频Base64缓存"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/runs/m3-rebench-20261206-lvbench/intermediate_outputs/clip_0_voices_asr_diagnostics.json",
+      "bytes": 58977,
+      "sha256": "0fa0ad8078aff907b1a5469d4d81335865a08e394b86ee9b5fa429a1611d7301",
+      "reason": "每视频首片段可读样例；不包含大体积图像/音频Base64缓存"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/runs/m3-rebench-20261206-shawshank/input_manifest.json",
+      "bytes": 542,
+      "sha256": "2a946815c379cc000728736836382a03d1d4f3fa4853830f1f187047925217db",
+      "reason": "素材来源与全片覆盖证明"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/runs/m3-rebench-20261206-shawshank/intermediate_outputs/clip_0_memories.json",
+      "bytes": 2684,
+      "sha256": "f8fb4c6f61aa67a491962aa8215b115ab8d031edfd0ca12103542a8688c3891c",
+      "reason": "每视频首片段可读样例；不包含大体积图像/音频Base64缓存"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/runs/m3-rebench-20261206-shawshank/intermediate_outputs/clip_0_voices_asr.json",
+      "bytes": 651,
+      "sha256": "d0c688eb9f20bf608c90a8d0c02c72329289d10c9611d30de3ec618cf8e8045a",
+      "reason": "每视频首片段可读样例；不包含大体积图像/音频Base64缓存"
+    },
+    {
+      "path": "rebench/20261206/sources/server_snapshot/output/runs/m3-rebench-20261206-shawshank/intermediate_outputs/clip_0_voices_asr_diagnostics.json",
+      "bytes": 5960,
+      "sha256": "99a35c5e3ce31c451869477af5c544f77ccd085f176dd16873a52acd4edd569e",
+      "reason": "每视频首片段可读样例；不包含大体积图像/音频Base64缓存"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/asset_audit.json",
+      "bytes": 15607,
+      "sha256": "94c1ebab7c57308b2c2388d24d978312ae43416307ec843fd27147b860d6860d",
+      "reason": "执行来源与服务器大型产物校验索引"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/configs/memory_config.json",
+      "bytes": 136,
+      "sha256": "51ff06eb6e8fa9a2670fec2eacfcdd8cc20b121ce8b172563c919161c9720a4e",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/configs/processing_config.json",
+      "bytes": 762,
+      "sha256": "123ba6893baf3095566f69c08c4653d44fd98608b6ec896d0b04117b01531dea",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/deployment/assess_shawshank.py",
+      "bytes": 16856,
+      "sha256": "b54d8b7ede8f58fc614bbfd3ae771f335090c3361a52265755dcce08f127fc2d",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/deployment/memory_repetition_guard.py",
+      "bytes": 7524,
+      "sha256": "0e5d9240968cc9e7f09f6ee2472180652e2c39207f8883e62062dd5257d8d2b1",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_agent/control.py",
+      "bytes": 9147,
+      "sha256": "b8cd5884b1617ba64724367aebdc3e77b9cb3f8676006b37a94508d20a6ce03f",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_agent/memorization_intermediate_outputs.py",
+      "bytes": 4095,
+      "sha256": "e594df4d81366239ffdef729310c3822f6bfe4a90631c5cc2a1ccd78d2dad8b7",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_agent/memorization_memory_graphs.py",
+      "bytes": 6147,
+      "sha256": "4eea18b468213c063658ae0208a9e3affeb9aca910be8aae37ede8ee3782781d",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_repro/__init__.py",
+      "bytes": 64,
+      "sha256": "e5267e86232d166b906e647b571e792ac53e097ad78fc9cfa8d4bbdf1ae34a15",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_repro/asr.py",
+      "bytes": 13410,
+      "sha256": "067c98043ae2761097c719f049e58593994102d1a51e8eff679413f5154c4fa7",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_repro/asr_boundaries.py",
+      "bytes": 3246,
+      "sha256": "0effbb64d459883ffd5145aef3ee7b1346088fa54e73680a9a7089d18a473419",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_repro/asr_speakers.py",
+      "bytes": 4127,
+      "sha256": "8dad4f6c5154b1d7ae1b3494f881f59676682f37de14a82cbbe2eafdf71e9d2d",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_repro/checkpoints.py",
+      "bytes": 4072,
+      "sha256": "427c536a2ca33d182abfae69bb80af9aa46ad7dd42f00505325cf77dd920359c",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_repro/cli.py",
+      "bytes": 15723,
+      "sha256": "60b1bd5daadbb98254c509ea4d95d1f2fa49409eec74b15106990cbd463ab265",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_repro/clients.py",
+      "bytes": 5463,
+      "sha256": "b12986bc30b31c7352be7bdd20942e952e692d5e6da381528904c58d6bb6bf8b",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_repro/config.py",
+      "bytes": 3587,
+      "sha256": "9b2e3e3f35a860c844c81139378ff4c682b907411ee620f5d287a6080309c3b3",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_repro/control.py",
+      "bytes": 4883,
+      "sha256": "0d76b409f213cc0c3da7dcb4e5f900a474a9aaf2db42fe4dc2bda7ecfdff9586",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_repro/embedding_worker.py",
+      "bytes": 2246,
+      "sha256": "0333ea15990001ac7ed50250c37f9576945e6d68bbd583bdfa62c6946fdcd4f9",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_repro/embeddings.py",
+      "bytes": 4506,
+      "sha256": "9d1d8c343757a99528b3c1c8058b04c03d6f5260a02bf49132c1ff153db6b9b8",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_repro/generation_memory.py",
+      "bytes": 1150,
+      "sha256": "204d727f8bd6bbf1e35a697ed55236e1a326fca1ce0f7bfc3833e603ff58016f",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_repro/local_rpc.py",
+      "bytes": 3383,
+      "sha256": "0361e6dc466b5bdd2c35d1feb66542de4427364063290a9ffc58c15e9b02f76e",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_repro/metrics.py",
+      "bytes": 925,
+      "sha256": "5f42d65c5ac89f2f4eaa743c5af86ff1294d4a1871b77220dab75bb8896bebe3",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_repro/reservation.py",
+      "bytes": 3795,
+      "sha256": "c201b8666880d48e9c4a365c82e60ceda90c4fdbe65047bbb05961643a4b1ffd",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_repro/schema.py",
+      "bytes": 719,
+      "sha256": "5efb0796d419583c513e8f6fc3e1238902dcb019be893182bb6828a242392135",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/m3_repro/whisper_worker.py",
+      "bytes": 6558,
+      "sha256": "272a35065e85979ad7ad0444e3fb3b6d5b1680e85a52d769cd704531c4b1b100",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/mmagent/__init__.py",
+      "bytes": 1042,
+      "sha256": "3545acd863f9cad429f5896b95c27902a3895441525fc6ba5bce42e4a6979423",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/mmagent/face_processing.py",
+      "bytes": 9736,
+      "sha256": "3d6ebd7684e3daf35ff76253dbfa4e78138956c2a2a568be9d23db9be6367122",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/mmagent/memory_processing.py",
+      "bytes": 10834,
+      "sha256": "db74d3f96b4a3de0c68e8d8feb73fe9cf0f617f0924e124bf8334e038c83e7b4",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/mmagent/memory_processing_qwen.py",
+      "bytes": 9583,
+      "sha256": "b77ee6622d3283278ce83dfa560b1081105af79076826e8a0b5008b10e1cfb06",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/mmagent/prompts.py",
+      "bytes": 79777,
+      "sha256": "e9967c958b67481e5e0635dcaf3f16df52e1ead8d7433e32417f2c1932a93740",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/mmagent/retrieve.py",
+      "bytes": 18590,
+      "sha256": "aa0c74f34bdfc58a1885f3dba6be6ce400906ab0058e7b116530925ace447d30",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/mmagent/src/face_clustering.py",
+      "bytes": 2684,
+      "sha256": "0501546630ccf00217ae1570609e3939b1f90b1c8985d031c0f49df1c501979b",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/mmagent/src/face_extraction.py",
+      "bytes": 3273,
+      "sha256": "aa8f834621a1e72f95bf28c2e46dc88f501420d032ac2a69fe7eb4732f58c099",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/mmagent/utils/__init__.py",
+      "bytes": 988,
+      "sha256": "d3c3e5ba4b3f38c88664b058ab00665a7d5c15fafda0bf6c04121ff0dd10c729",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/mmagent/utils/chat_api.py",
+      "bytes": 5445,
+      "sha256": "c34a229a2fca9eaf1ea0a4e6e4b66e0ea9451e30569742fd4b1c8340a366e6b2",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/mmagent/utils/chat_qwen.py",
+      "bytes": 7521,
+      "sha256": "e70326e86746db3d6b2b643f74b9f41fbe76151208677736191408ecde5261a4",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/mmagent/utils/general.py",
+      "bytes": 13517,
+      "sha256": "e132a929bebdc633ad7801c4fc241298be1bb9274e6d3b988501a5a68a2a7685",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/mmagent/utils/video_processing.py",
+      "bytes": 8602,
+      "sha256": "fe70b386843c593992e437b11a34d7da5ed6ffa884bdccb6e7965114e7444dbf",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/mmagent/utils/video_verification.py",
+      "bytes": 2903,
+      "sha256": "1eb9c2c45d6e4bfcc47f2029d7ea2d78dc8fa9d6d1bfd7672acee256fa1fb58f",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/mmagent/videograph.py",
+      "bytes": 40463,
+      "sha256": "ce289bbb8b066b9fa64a9982ad5565854c334713628006039be295d4f8520a81",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/before/mmagent/voice_processing.py",
+      "bytes": 8166,
+      "sha256": "6156d11d335309dec8baf530c743378d6ee72324e7efdca06be6a04398acba85",
+      "reason": "原部署相关源码与配置快照；不包含git.diff"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/actual_profile_inputs.py",
+      "bytes": 2946,
+      "sha256": "d0eaa430736d35a4e526f0c054d2fc25d0208b495a4df2773eaf356fb1ffd69d",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/analyze_onnx.py",
+      "bytes": 5179,
+      "sha256": "1adf40e0b6ac282ed27a7cc59769409765a12e3d1c86e3f6aebb93984eb40aba",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/analyze_retrieval_flops.py",
+      "bytes": 2218,
+      "sha256": "7c45f517448717472567058b874b641d55ee68ba7eda26c0c40b9d22f43f1e8f",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/analyze_text_flops.py",
+      "bytes": 4573,
+      "sha256": "1bdefd8f011923b212c0ea201311979a77031944fa3a098de2c8fdd551e06789",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/audit_assets.py",
+      "bytes": 2843,
+      "sha256": "7e440875b46de38f8d9b0aa40fb2999a91f331065862ff74cd035b047ae6a200",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/audit_environment.py",
+      "bytes": 3080,
+      "sha256": "fb7156515e82ce2e4201725392e2bd2d5aacbed0a198f4b82299ee88864071a7",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/benchmark_memory.py",
+      "bytes": 5167,
+      "sha256": "011ba251a69d7e093b3d2fa0e72a009557f8a3b8b97fcc6b9a3421b12a2166b8",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/build_instrumentation.py",
+      "bytes": 14655,
+      "sha256": "ca937445e068088aa2356b1c864b3cbf66ded8482a69e2f8feadd47f60b770dd",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/build_reports.py",
+      "bytes": 24906,
+      "sha256": "3b00a6067824cf88657aaaa3df992281e54b4a0d427301563263e38aec6ca49e",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/compact_status.py",
+      "bytes": 1267,
+      "sha256": "b147b0d7b81a1c527acf4336a89f113fa49d88739dec80013b72198430b309b1",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/export_evidence.py",
+      "bytes": 4911,
+      "sha256": "3b4c8ebb836de07932db4ea68fa2d6377ab4eac81ea51b783fce671ac8c61065",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/final_verification.py",
+      "bytes": 9758,
+      "sha256": "5206d5ade93475de0c88feef9310e64d3daafe2c5525d949b6eef7eaee4165ca",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/finalize_quality_graphs.py",
+      "bytes": 5029,
+      "sha256": "3dae4a51fd2769c33357eef87abf63f5afec83f44ba66703a0e3579e9be85eb0",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/finish_when_ready.py",
+      "bytes": 2675,
+      "sha256": "8289a2bcd9867b47366f653b71ed92fbeefe717e322af941cb91d39aeff019ea",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/freeze_and_launch.py",
+      "bytes": 4044,
+      "sha256": "92d4cc3a4902ee9c6fafb1d171d0b155bb74136660a1f2e73fdd1bda40ee2afb",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/deployment/memory_repetition_guard.py",
+      "bytes": 7870,
+      "sha256": "73eec29f12394a1e2dd4b4c99f5e87729f322cd281e98aed83914d63728fa547",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/m3_agent/memorization_memory_graphs.py",
+      "bytes": 5305,
+      "sha256": "3943b7b2feab7b66cc144342e354d94d17da2678926b3290f16e1e3c8b354bd1",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/m3_repro/checkpoints.py",
+      "bytes": 4266,
+      "sha256": "967708e9f6f52ad9bd2a5c396c7ed7f692fb084506ab82f6de68c902b6663dab",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/m3_repro/cli.py",
+      "bytes": 15556,
+      "sha256": "1c1479239aea8dce457a40fd9c7b22934d68279a86688b486235c9fbc37d47b7",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/m3_repro/clients.py",
+      "bytes": 5825,
+      "sha256": "59577f6629276e036a711c2a2c8231b4015f50fe5c7bd88bcc8c7cd0e3156811",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/m3_repro/control.py",
+      "bytes": 5237,
+      "sha256": "a74c3dc9aacdbc49193b2133ffe279c0bcbcc0c6fb4ff3cb5e358839af712ba6",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/m3_repro/embedding_worker.py",
+      "bytes": 2623,
+      "sha256": "06346caffe7babd914f3c6923bdc811e73b5657a58eba0a6697ec53ecdcbe107",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/m3_repro/embeddings.py",
+      "bytes": 4573,
+      "sha256": "d3faa7e38f79f6a54a84fbbf5f54f4e79e7d84baabdc9e1d7b47055848977c14",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/m3_repro/local_rpc.py",
+      "bytes": 3716,
+      "sha256": "9e84096695d8abe891cc06c3cb54be2854c8a5d692e15a88297e6af5eda95d44",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/m3_repro/schema.py",
+      "bytes": 896,
+      "sha256": "73ef8363113d460d030c66ac5ff8828a549e97c700c43c6678c7654b4d1fc687",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/m3_repro/whisper_worker.py",
+      "bytes": 7060,
+      "sha256": "e1c54eccce43d33ae58e15790c376c30216975e68842fe466e230fbcc12d05da",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/mmagent/face_processing.py",
+      "bytes": 8723,
+      "sha256": "8763157bd3e644e548e32e295527a0dc92afbc2c717dc2d67ca9cd960d592c02",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/mmagent/memory_processing_qwen.py",
+      "bytes": 7082,
+      "sha256": "0c1b8c1ee9b1fab0d42996a46eaf90f6bc783480340f08b14faa39ae9fe94114",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/mmagent/retrieve.py",
+      "bytes": 18966,
+      "sha256": "d92e7f684957b19828b34b441b43a447c1b0fc9e3ed4e734ae91c8a47daa3a2f",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/mmagent/src/face_extraction.py",
+      "bytes": 3291,
+      "sha256": "5dbc2c1a545d3e00fa3548c474d6833e69b0b6e51a0d43a57cf341a14b0506cc",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/mmagent/utils/chat_qwen.py",
+      "bytes": 7480,
+      "sha256": "54ed677a37b3c2ca624a958ed5f20659a2bc67b06ec7958467c8fd78ce8f1201",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/mmagent/utils/general.py",
+      "bytes": 11120,
+      "sha256": "44715cc69bf9798869c9d75e63098b90b774b705f12bd962694399284f4dc115",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/mmagent/utils/video_processing.py",
+      "bytes": 7347,
+      "sha256": "f10e2094bb5c1ec56aa2edb56a6aa488cc717c7d69714890c36d8dda6d518871",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/mmagent/videograph.py",
+      "bytes": 31537,
+      "sha256": "3ab7b72bed44ece9bb2c391280436b2297f0349fa8323f21754f1037fc66d5f2",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/instrumented_sources/mmagent/voice_processing.py",
+      "bytes": 7515,
+      "sha256": "bcdd511a20709ca58193a6002f8dd2944e414456b31d3c154349e44e69bf8049",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/launch_module_validation.py",
+      "bytes": 538,
+      "sha256": "e2c4b0f813cad59566916745c2ceedf6943443d274f480acc78c3ca5f2a5abcf",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/launch_overhead.py",
+      "bytes": 527,
+      "sha256": "70e7da6549c8cc106bb18d29c4e2e0db2e05a751654bf5549f8019ac30dbef47",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/launch_profiler.py",
+      "bytes": 2325,
+      "sha256": "8c5471e60f67e6b1d4ca33966fd94fdf285de77a95338991e0d4cbbec70ed6a0",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/model_timings.py",
+      "bytes": 3323,
+      "sha256": "b5b8eda8673500cfaf9b2c690b4d0c90b8f4fe6f8286c6c54bd885f2811eae87",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/plot_results.py",
+      "bytes": 4440,
+      "sha256": "da1a91ff785a7128a0388633c1097a6127e5566e840911c8883702fc5a9a9be5",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/prepare_preflight.py",
+      "bytes": 1430,
+      "sha256": "b3811ce3ac035725ff68ab25c1dabfe87260fcd82ac4c59cf201a7d2c6b66c24",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/profile_asr.py",
+      "bytes": 2823,
+      "sha256": "eda88aa458625f4b74c3c9ed40d027951ab846cf5d17f76241e9eb7f9e1b3a4b",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/profile_operators.py",
+      "bytes": 14398,
+      "sha256": "53abfaedce768e0a7f867ee3e23d9cfa440d9237d0a0bb8351406b6871b6c3aa",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/rebench_common.py",
+      "bytes": 5911,
+      "sha256": "337151ff81c66574c121d679990733034df14d3f136117b93ae313dc740a42ef",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/rebench_telemetry.py",
+      "bytes": 11574,
+      "sha256": "f592776afd772f56437d9c3d0174d4c912b49e43dfe95870bbd42c182755a794",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/run_preflight.py",
+      "bytes": 4630,
+      "sha256": "5ddf11056e8869a48d63b4d4f8ff5fc32a7367b53172a2be788b819677ff9dc7",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/run_suite.py",
+      "bytes": 17245,
+      "sha256": "637561b615e5506a2bf47c6b4512146b22aad06bc7282a8ca335b4248f75776f",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/runtime_modules.py",
+      "bytes": 3487,
+      "sha256": "537ced0b777942c6f64d059da62774aaa9164409137551285ea053781ae06614",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/sitecustomize.py",
+      "bytes": 933,
+      "sha256": "3251844f6c7e126c605e32efbce62f7c5e015dce644b7b250eb0a50407d87c88",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/status_line.py",
+      "bytes": 1088,
+      "sha256": "f0a803ce9832d3c40b21b49238373222721f3bf470e71c099d92c51e4916572b",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/summarize_suite.py",
+      "bytes": 19207,
+      "sha256": "cfc2558604c8dece80f99570749e10986ee9a0d46bb6417015af04281354f8a4",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/test_rebench_telemetry.py",
+      "bytes": 6428,
+      "sha256": "5fc125eeda7a77ee8d18fd2bf293769db2f7ceb09877f5692641eea2c4e3c48e",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/validate_aggregation.py",
+      "bytes": 1590,
+      "sha256": "04886f88a0c9db640c43e99ef5c56fd6340aa8d5d68ca4d2a01e09fe8f5af22f",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/validate_modules.py",
+      "bytes": 2639,
+      "sha256": "21ef1f66566a0f4cf2d84e0f2aec24c1b16cc85a529dd33517d340fbe1143f16",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/validate_preflight.py",
+      "bytes": 2710,
+      "sha256": "8c3cfba9a98ab5d08e8a892badffa18412e3d103a706105181cb94e19e59f02c",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/watch_secondary.py",
+      "bytes": 2796,
+      "sha256": "55d112428acd1d2b08ba92cf21b7bfaf9428141bd5dc62f345ba08f73948d7f7",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/code/watch_suite.py",
+      "bytes": 1978,
+      "sha256": "a81316ae5fa7e92d6013186254fd565a8911470be15ecccc79596cc156b7bd10",
+      "reason": "正式测量、聚合与独立分析执行代码"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/frozen.json",
+      "bytes": 22640,
+      "sha256": "1876212d0587af1fa43aca404b103acc493148cf34f1d68eeaeaa0855e9f314b",
+      "reason": "执行来源与服务器大型产物校验索引"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/large_server_artifacts.json",
+      "bytes": 755021,
+      "sha256": "d5ffe5e5103f0e783a879e39635cec3452e1eb92a6afa1bb54e4baef57c56f50",
+      "reason": "执行来源与服务器大型产物校验索引"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/actual_input_provenance.json",
+      "bytes": 559,
+      "sha256": "af2297a14ee2b24a22c6d88c383e3a534a0c95c526916d78c0fc3ef0449c0a42",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/asr.terminal.json",
+      "bytes": 764,
+      "sha256": "297ef9c62127c8fad4aa89e7cc4b3a6db02c1138285fda41008a3ded1544cb9a",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/asr/attention_shape_estimates.json",
+      "bytes": 1005,
+      "sha256": "3d24a382c19cfd579d09e5d0f4fddb460388d47e37765672e05192f9338da596",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/asr/environment.json",
+      "bytes": 501,
+      "sha256": "361ed0c29d77b8428b96d48181d706a8dfd102933d0663abdb8cbd7bd3cc56aa",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/asr/input_provenance.json",
+      "bytes": 310,
+      "sha256": "b2f1aeb12e7d0de1f690db94b4ee48d61548da98084416616d74ea60211aa164",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/asr/module_inventory.json",
+      "bytes": 1293,
+      "sha256": "220e2544e5fbb6951d5ffb0c930fd9ee83b083c9fa36782c0cd537d44e8c4533",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/asr/output.json",
+      "bytes": 17930,
+      "sha256": "7ac0581accbe4dcb9bd2b88b658cdb4372e5bd0e5fe249c5edab098f8948f478",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/asr/profiled_diagnostic.json",
+      "bytes": 58971,
+      "sha256": "3888130e1f6d37bcab5d1274313956a04073c54ef22f1f5fcd9120dccf372058",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/asr/pyannote_embedding.operators.json",
+      "bytes": 100656,
+      "sha256": "26085dfbd9502ffb458ca11fa7ac3b0e3eb07ed258ad6715f972f03c771f3f8c",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/asr/pyannote_segmentation.operators.json",
+      "bytes": 75813,
+      "sha256": "3f3cd8888cda5afb2e2211ed60bf9ff3a37c89037b577c6e0062fd5df9f0e92f",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/asr/warmup_diagnostic.json",
+      "bytes": 58977,
+      "sha256": "94b6e8f26f0e86d956f7fb298056a2b8752aa78d0314134cd67628f53de9fd6f",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/asr/wav2vec2_alignment.operators.json",
+      "bytes": 63843,
+      "sha256": "5b65a3f7dac78fbbc06b003df7cfebb08c2aeb2c0b71ec18171044470ce09972",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/embedding.terminal.json",
+      "bytes": 782,
+      "sha256": "86a67ec821ed0d198a2c6d7f0e5b5bf4a142ab6eda55db48192473c46fbee53a",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/embedding/document/attention_shape_estimates.json",
+      "bytes": 1170,
+      "sha256": "92911ace4e65a55993fa57ba3009e8cf0dbffc6b1a6d4c46a093c3623770e000",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/embedding/document/embedding_document.operators.json",
+      "bytes": 58425,
+      "sha256": "b54a70ecc38e73e0000391d7829882a2c1c5939d01fe0e4e58319145c2b7f755",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/embedding/document/environment.json",
+      "bytes": 465,
+      "sha256": "bf2992f80e8665041f624612c5f2e9f3836925ee257bda0bfe8154a78d82e7d8",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/embedding/document/module_inventory.json",
+      "bytes": 427,
+      "sha256": "b46d188b3573e9d7d034693003e2956d2363130ab03b00d4bf7d7e1533e54aa3",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/embedding/document/output.json",
+      "bytes": 445,
+      "sha256": "42d489c686ab4681a2570b884c890f7488a9fec5d89a7356a51cb5977bb1db51",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/embedding/query/attention_shape_estimates.json",
+      "bytes": 933,
+      "sha256": "e310f57e01d8ec98d68e4f403e5093c2948b897ffaa9561917f91e76da778865",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/embedding/query/embedding_query.operators.json",
+      "bytes": 61184,
+      "sha256": "345137ce05188def111ef96a775bc6d812b0edc388f354a088120b8927d00b1c",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/embedding/query/environment.json",
+      "bytes": 465,
+      "sha256": "bf2992f80e8665041f624612c5f2e9f3836925ee257bda0bfe8154a78d82e7d8",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/embedding/query/module_inventory.json",
+      "bytes": 424,
+      "sha256": "7c837d4bc6598fbc9129a48c17ddd301be38c713ff1606a023b8c2002b22a667",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/embedding/query/output.json",
+      "bytes": 288,
+      "sha256": "35501523cbd3197470a10d7f42947a9d1079c8ab7a8450754ab8cc7a52d678c2",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/memory.terminal.json",
+      "bytes": 773,
+      "sha256": "e0ef1050fb9aaffe9d93e99d83a68df80d37d71bdff428c66915bc28b017c998",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/memory/attention_shape_estimates.json",
+      "bytes": 69782,
+      "sha256": "52cdbd30376b62106d86e44bba44e35183b914965f28e763c774955a6bbcd130",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/memory/audio.operators.json",
+      "bytes": 86164,
+      "sha256": "a0efdb1cf7562b5825467397f04e1b51ed27604808af663eb767ce5f3cb0759d",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/memory/environment.json",
+      "bytes": 479,
+      "sha256": "29e2210941b7affc84c39689cf9dfca5e6e0b8100ecc3bc44c730ea4adc4b0b7",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/memory/lm_head.operators.json",
+      "bytes": 3986,
+      "sha256": "03e529e77a3547226c7981a98dc0d8aae8af435c7c6bd0902e92470b012f129a",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/memory/module_inventory.json",
+      "bytes": 1754,
+      "sha256": "ae7816f9b38ca650d69cf8850508db06f06e2d705f842a32b41712151f087e6c",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/memory/output.json",
+      "bytes": 3546,
+      "sha256": "e130764a2d5c36b2ee47010e177699a74856e86e4858e43f230e336d8bc20f78",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/memory/text_decode.operators.json",
+      "bytes": 65397,
+      "sha256": "8c2fe83163707e027436e4872a04a827f449a0758b30483792f79e6e6c70bd60",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/memory/text_prefill.operators.json",
+      "bytes": 63916,
+      "sha256": "e4270bc2cb8cd26e3fae2ba2dfeed35e5890091e97093cbbf4e62b8ff74c3b98",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/memory/visual_image.operators.json",
+      "bytes": 126928,
+      "sha256": "9ca3f93222b2232df9951ad7064366b344e371553b44ab66b845875f18cfd0d2",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/memory/visual_video.operators.json",
+      "bytes": 105644,
+      "sha256": "56947aa657a103291bd909f9a04e2ef49dd55e8ba1ab0cb85260a2d5104f77fa",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/onnx.terminal.json",
+      "bytes": 768,
+      "sha256": "043c3bbd832d14119f2dc98b8f7b88e32b30cd87f928a3c97079a4fbf331e27a",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/onnx/operator_analysis.json",
+      "bytes": 130296,
+      "sha256": "fb73b7c72f83bbf5bc5dee73497afcf451b7384a9ec2cbbbef3a30c9fc8b3078",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/prepare-inputs.terminal.json",
+      "bytes": 796,
+      "sha256": "88bffa5975886d1f324a5a31cf35e0207776723c03142874ba7ec2af818d620c",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/retrieval-dot-products.terminal.json",
+      "bytes": 820,
+      "sha256": "56cdf5cefcebf1d85dc7419ea1e9c03becaa9fd2bf1dde708500b17ec54316c5",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/retrieval_dot_products.json",
+      "bytes": 58160,
+      "sha256": "180a9e48a4374b468066dbcd5cff70919acdda0d442de710269168ba5452468e",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/terminal.json",
+      "bytes": 7096,
+      "sha256": "226426e90407313bccfc846dabda258e7a5c7aeaedb29a642461414aadca21e5",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/text-major-ops.terminal.json",
+      "bytes": 796,
+      "sha256": "6b153ba9bf90b54f622e1ead6a98dcfe75d30c6afa9a70ddb7f01f824b449b41",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/text_major_ops.json",
+      "bytes": 572432,
+      "sha256": "b0b79b2cbff286d78ab48dd6ceff2d2880608ed6994914444dd87c17850e9c64",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/voice.terminal.json",
+      "bytes": 770,
+      "sha256": "c47aab7ac3860c33722da33ef4a992429bbbf740742a8458194ab65d8030a007",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/voice/attention_shape_estimates.json",
+      "bytes": 344,
+      "sha256": "5da5dd971dadf97a01216ac0c25364e6a1acd89c8382147e582abb7ce32cbdf8",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/voice/environment.json",
+      "bytes": 479,
+      "sha256": "29e2210941b7affc84c39689cf9dfca5e6e0b8100ecc3bc44c730ea4adc4b0b7",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/voice/eres2netv2.operators.json",
+      "bytes": 142842,
+      "sha256": "91813ba8fd7b9afa6ecf59c05966db9e40e9deda4b2f8b8356c030e71b350034",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/voice/module_inventory.json",
+      "bytes": 419,
+      "sha256": "ac1bfbba2413fe1c22cf5f3e6afddf04dafabae29334dd22a78265c2ab300e69",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/suite/profiler/voice/output.json",
+      "bytes": 258,
+      "sha256": "9d277cfb8c6c7a73e470a514f38c247cd943148a4fd7353c47b24b0fd65ec40c",
+      "reason": "独立算子/形状分析及覆盖证据；排除日志和JSONL"
+    },
+    {
+      "path": "rebench/20261206/sources/tests-final-preflight.log",
+      "bytes": 719,
+      "sha256": "e3bf4eb57718d24776f8228ff8b8bfc62157ef69d60095e97a3b6bd7f832423d",
+      "reason": "环境、预检或后续独立补测证据"
+    },
+    {
+      "path": "rebench/20261206/sources/videomme796_io_extract.json",
+      "bytes": 142709,
+      "sha256": "e37d4b91eabbcf03cf9d302c78e3ae2f8f5bed041cdfd6f80b3a1d29af5b0d3a",
+      "reason": "环境、预检或后续独立补测证据"
+    },
+    {
+      "path": "rebench/20261206/sources/whisper-parameter-audit-20261208/tensor_inventory.json",
+      "bytes": 249762,
+      "sha256": "5a08553a70d09c0badb56059a11bb683605769f9c55636b593dd8bcea797ced5",
+      "reason": "Whisper精确参数核验"
+    },
+    {
+      "path": "rebench/20261206/sources/whisper796_encoder_compute_estimate.json",
+      "bytes": 1107,
+      "sha256": "74e302614ae630fdaf06fc696560437c751344c5278d23e125cbcd3a96182686",
+      "reason": "环境、预检或后续独立补测证据"
+    },
+    {
+      "path": "rebench/20261206/verification.json",
+      "bytes": 10697,
+      "sha256": "dd8c19948337a8cc0a5d28887fc1647b1642639e0b516830076dce957d55f8d8",
+      "reason": "正式结果与后续补核验索引"
+    }
+  ]
+}

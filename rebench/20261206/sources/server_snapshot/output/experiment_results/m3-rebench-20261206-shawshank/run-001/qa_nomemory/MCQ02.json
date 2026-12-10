@@ -1,0 +1,76 @@
+{
+  "id": "MCQ02",
+  "type": "mcq",
+  "prompt": "Andy Dufresne 入狱之前从事什么职业？\nA. 律师。\nB. 银行家。\nC. 警察。\nD. 教师。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+  "options": {
+    "A": "律师。",
+    "B": "银行家。",
+    "C": "警察。",
+    "D": "教师。"
+  },
+  "reference": {
+    "id": "MCQ02",
+    "answer": "B",
+    "evidence": "电影开头的人物介绍，以及 Andy 后续处理财务的情节。",
+    "dimensions": [
+      "人物属性"
+    ],
+    "original_question": null
+  },
+  "time_reference": null,
+  "answer": "B",
+  "predicted": "B",
+  "result_valid": true,
+  "correct": true,
+  "grade_status": "automatic_option_comparison",
+  "trace": {
+    "status": "answered",
+    "question": "Andy Dufresne 入狱之前从事什么职业？\nA. 律师。\nB. 银行家。\nC. 警察。\nD. 教师。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+    "answer": "B",
+    "trace": [
+      {
+        "round": 1,
+        "action": "Search",
+        "content": "What was Andy Dufresne's occupation before he was sent to prison in The Shawshank Redemption?",
+        "retrieved_memories": {}
+      },
+      {
+        "round": 2,
+        "action": "Answer",
+        "content": "B"
+      }
+    ],
+    "conversations": [
+      {
+        "role": "system",
+        "content": "You are given a question and some relevant knowledge. Your task is to reason about whether the provided knowledge is sufficient to answer the question. If it is sufficient, output [Answer] followed by the answer. If it is not sufficient, output [Search] and generate a query that will be encoded into embeddings for a vector similarity search. The query will help retrieve additional information from a memory bank.\n\nQuestion: Andy Dufresne 入狱之前从事什么职业？\nA. 律师。\nB. 银行家。\nC. 警察。\nD. 教师。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: What was Andy Dufresne's occupation before he was sent to prison in The Shawshank Redemption?"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n(The search result is empty. Please try searching from another perspective.)\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Answer]\nContent: B"
+      }
+    ]
+  },
+  "error_type": null,
+  "seconds": 2.7418970779981464,
+  "condition": "no-memory-empty-search",
+  "tools": {
+    "Search": 1,
+    "Answer": 1,
+    "other": 0,
+    "retrieved_unique_clips": [],
+    "empty_searches": 1
+  }
+}

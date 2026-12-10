@@ -1,0 +1,352 @@
+{
+  "schema_version": 2,
+  "suite_id": "m3-rebench-20261206",
+  "utc": "2026-12-06T15:11:04.159767+00:00",
+  "code_commit": "0e3e41939bd8a0b66d756e7b7eb8d5fe9992da5c",
+  "files": {
+    "/NVME2/liangh/datasets/zyy/LVBench/annotations/vHlSoxg8WHo.json": "5aa583c5855f0b2b19ea65b04d766d2b64848519f93581aa602d4d856e191800",
+    "/NVME2/liangh/datasets/zyy/Video-MME/annotations/_eJsOYC8SVU.json": "3383981e6f0d692c17da1d70eaa0b7a531c9bb193d7d3d511588efa8e874cc6d",
+    "/NVME2/liangh/datasets/zyy/Video-MME/annotations/yG0W82PGAcQ.json": "02b1ee171676d1cf7e70484f158c28eb816b8151401595ca5bbf81617bba5b65",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/configs/memory_config.json": "51ff06eb6e8fa9a2670fec2eacfcdd8cc20b121ce8b172563c919161c9720a4e",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/configs/processing_config.json": "123ba6893baf3095566f69c08c4653d44fd98608b6ec896d0b04117b01531dea",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/configs/repro.json": "8c385eeb7f6dc1f110edc54ba6653a08070d2163b068710de269339077caf000",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/data/assessments/shawshank_custom_v1/questions.json": "3e66c95f8ba4e6a159dcd36c0e957f706c790d037014aa094469078479c4a4a9",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/data/assessments/shawshank_custom_v1/references.private.json": "a46f9b949e7cc3f6ae5ed055b5dde9ad7f7c45c6f36de7b6b2bd464e9ad7f789",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/deployment/assess_shawshank.py": "b54d8b7ede8f58fc614bbfd3ae771f335090c3361a52265755dcce08f127fc2d",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/deployment/memory_repetition_guard.py": "0e5d9240968cc9e7f09f6ee2472180652e2c39207f8883e62062dd5257d8d2b1",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_agent/control.py": "b8cd5884b1617ba64724367aebdc3e77b9cb3f8676006b37a94508d20a6ce03f",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_agent/memorization_intermediate_outputs.py": "e594df4d81366239ffdef729310c3822f6bfe4a90631c5cc2a1ccd78d2dad8b7",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_agent/memorization_memory_graphs.py": "4eea18b468213c063658ae0208a9e3affeb9aca910be8aae37ede8ee3782781d",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_repro/__init__.py": "e5267e86232d166b906e647b571e792ac53e097ad78fc9cfa8d4bbdf1ae34a15",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_repro/asr.py": "067c98043ae2761097c719f049e58593994102d1a51e8eff679413f5154c4fa7",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_repro/asr_boundaries.py": "0effbb64d459883ffd5145aef3ee7b1346088fa54e73680a9a7089d18a473419",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_repro/asr_speakers.py": "8dad4f6c5154b1d7ae1b3494f881f59676682f37de14a82cbbe2eafdf71e9d2d",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_repro/checkpoints.py": "427c536a2ca33d182abfae69bb80af9aa46ad7dd42f00505325cf77dd920359c",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_repro/cli.py": "60b1bd5daadbb98254c509ea4d95d1f2fa49409eec74b15106990cbd463ab265",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_repro/clients.py": "b12986bc30b31c7352be7bdd20942e952e692d5e6da381528904c58d6bb6bf8b",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_repro/config.py": "9b2e3e3f35a860c844c81139378ff4c682b907411ee620f5d287a6080309c3b3",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_repro/control.py": "0d76b409f213cc0c3da7dcb4e5f900a474a9aaf2db42fe4dc2bda7ecfdff9586",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_repro/embedding_worker.py": "0333ea15990001ac7ed50250c37f9576945e6d68bbd583bdfa62c6946fdcd4f9",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_repro/embeddings.py": "9d1d8c343757a99528b3c1c8058b04c03d6f5260a02bf49132c1ff153db6b9b8",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_repro/generation_memory.py": "204d727f8bd6bbf1e35a697ed55236e1a326fca1ce0f7bfc3833e603ff58016f",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_repro/local_rpc.py": "0361e6dc466b5bdd2c35d1feb66542de4427364063290a9ffc58c15e9b02f76e",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_repro/metrics.py": "5f42d65c5ac89f2f4eaa743c5af86ff1294d4a1871b77220dab75bb8896bebe3",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_repro/reservation.py": "c201b8666880d48e9c4a365c82e60ceda90c4fdbe65047bbb05961643a4b1ffd",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_repro/schema.py": "5efb0796d419583c513e8f6fc3e1238902dcb019be893182bb6828a242392135",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/m3_repro/whisper_worker.py": "272a35065e85979ad7ad0444e3fb3b6d5b1680e85a52d769cd704531c4b1b100",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/mmagent/__init__.py": "3545acd863f9cad429f5896b95c27902a3895441525fc6ba5bce42e4a6979423",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/mmagent/face_processing.py": "3d6ebd7684e3daf35ff76253dbfa4e78138956c2a2a568be9d23db9be6367122",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/mmagent/memory_processing.py": "db74d3f96b4a3de0c68e8d8feb73fe9cf0f617f0924e124bf8334e038c83e7b4",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/mmagent/memory_processing_qwen.py": "b77ee6622d3283278ce83dfa560b1081105af79076826e8a0b5008b10e1cfb06",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/mmagent/prompts.py": "e9967c958b67481e5e0635dcaf3f16df52e1ead8d7433e32417f2c1932a93740",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/mmagent/retrieve.py": "aa0c74f34bdfc58a1885f3dba6be6ce400906ab0058e7b116530925ace447d30",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/mmagent/src/face_clustering.py": "0501546630ccf00217ae1570609e3939b1f90b1c8985d031c0f49df1c501979b",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/mmagent/src/face_extraction.py": "aa8f834621a1e72f95bf28c2e46dc88f501420d032ac2a69fe7eb4732f58c099",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/mmagent/utils/__init__.py": "d3c3e5ba4b3f38c88664b058ab00665a7d5c15fafda0bf6c04121ff0dd10c729",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/mmagent/utils/chat_api.py": "c34a229a2fca9eaf1ea0a4e6e4b66e0ea9451e30569742fd4b1c8340a366e6b2",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/mmagent/utils/chat_qwen.py": "e70326e86746db3d6b2b643f74b9f41fbe76151208677736191408ecde5261a4",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/mmagent/utils/general.py": "e132a929bebdc633ad7801c4fc241298be1bb9274e6d3b988501a5a68a2a7685",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/mmagent/utils/video_processing.py": "fe70b386843c593992e437b11a34d7da5ed6ffa884bdccb6e7965114e7444dbf",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/mmagent/utils/video_verification.py": "1eb9c2c45d6e4bfcc47f2029d7ea2d78dc8fa9d6d1bfd7672acee256fa1fb58f",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/mmagent/videograph.py": "ce289bbb8b066b9fa64a9982ad5565854c334713628006039be295d4f8520a81",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/mmagent/voice_processing.py": "6156d11d335309dec8baf530c743378d6ee72324e7efdca06be6a04398acba85",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/build_instrumentation.py": "ca937445e068088aa2356b1c864b3cbf66ded8482a69e2f8feadd47f60b770dd",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/deployment/memory_repetition_guard.py": "73eec29f12394a1e2dd4b4c99f5e87729f322cd281e98aed83914d63728fa547",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/m3_agent/memorization_memory_graphs.py": "3943b7b2feab7b66cc144342e354d94d17da2678926b3290f16e1e3c8b354bd1",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/m3_repro/checkpoints.py": "967708e9f6f52ad9bd2a5c396c7ed7f692fb084506ab82f6de68c902b6663dab",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/m3_repro/cli.py": "1c1479239aea8dce457a40fd9c7b22934d68279a86688b486235c9fbc37d47b7",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/m3_repro/clients.py": "59577f6629276e036a711c2a2c8231b4015f50fe5c7bd88bcc8c7cd0e3156811",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/m3_repro/control.py": "a74c3dc9aacdbc49193b2133ffe279c0bcbcc0c6fb4ff3cb5e358839af712ba6",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/m3_repro/embedding_worker.py": "06346caffe7babd914f3c6923bdc811e73b5657a58eba0a6697ec53ecdcbe107",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/m3_repro/embeddings.py": "d3faa7e38f79f6a54a84fbbf5f54f4e79e7d84baabdc9e1d7b47055848977c14",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/m3_repro/local_rpc.py": "9e84096695d8abe891cc06c3cb54be2854c8a5d692e15a88297e6af5eda95d44",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/m3_repro/schema.py": "73ef8363113d460d030c66ac5ff8828a549e97c700c43c6678c7654b4d1fc687",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/m3_repro/whisper_worker.py": "e1c54eccce43d33ae58e15790c376c30216975e68842fe466e230fbcc12d05da",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/mmagent/face_processing.py": "8763157bd3e644e548e32e295527a0dc92afbc2c717dc2d67ca9cd960d592c02",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/mmagent/memory_processing_qwen.py": "0c1b8c1ee9b1fab0d42996a46eaf90f6bc783480340f08b14faa39ae9fe94114",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/mmagent/retrieve.py": "d92e7f684957b19828b34b441b43a447c1b0fc9e3ed4e734ae91c8a47daa3a2f",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/mmagent/src/face_extraction.py": "5dbc2c1a545d3e00fa3548c474d6833e69b0b6e51a0d43a57cf341a14b0506cc",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/mmagent/utils/chat_qwen.py": "54ed677a37b3c2ca624a958ed5f20659a2bc67b06ec7958467c8fd78ce8f1201",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/mmagent/utils/general.py": "44715cc69bf9798869c9d75e63098b90b774b705f12bd962694399284f4dc115",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/mmagent/utils/video_processing.py": "f10e2094bb5c1ec56aa2edb56a6aa488cc717c7d69714890c36d8dda6d518871",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/mmagent/videograph.py": "3ab7b72bed44ece9bb2c391280436b2297f0349fa8323f21754f1037fc66d5f2",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/instrumented_sources/mmagent/voice_processing.py": "bcdd511a20709ca58193a6002f8dd2944e414456b31d3c154349e44e69bf8049",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/model_timings.py": "b5b8eda8673500cfaf9b2c690b4d0c90b8f4fe6f8286c6c54bd885f2811eae87",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/overlay_manifest.json": "38e42662c5e497249081cbf9eb498393f40f76bc0acb575f3671331f64dd8887",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/rebench_common.py": "337151ff81c66574c121d679990733034df14d3f136117b93ae313dc740a42ef",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/rebench_telemetry.py": "f592776afd772f56437d9c3d0174d4c912b49e43dfe95870bbd42c182755a794",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/run_suite.py": "637561b615e5506a2bf47c6b4512146b22aad06bc7282a8ca335b4248f75776f",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/runtime_modules.py": "537ced0b777942c6f64d059da62774aaa9164409137551285ea053781ae06614",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/sitecustomize.py": "3251844f6c7e126c605e32efbce62f7c5e015dce644b7b250eb0a50407d87c88",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/code/watch_secondary.py": "55d112428acd1d2b08ba92cf21b7bfaf9428141bd5dc62f345ba08f73948d7f7"
+  },
+  "asset_audit_sha256": "94c1ebab7c57308b2c2388d24d978312ae43416307ec843fd27147b860d6860d",
+  "asset_file_stat_guard": [
+    {
+      "path": "/NVME2/liangh/models/ERes2NetV2/pretrained_eres2netv2.ckpt",
+      "bytes": 71768231,
+      "mtime_ns": 1796360338126264081
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/added_tokens.json",
+      "bytes": 579,
+      "mtime_ns": 1796360396122261932
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/chat_template.json",
+      "bytes": 1434,
+      "mtime_ns": 1796360396126261932
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/config.json",
+      "bytes": 2605,
+      "mtime_ns": 1796360396118261932
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/generation_config.json",
+      "bytes": 74,
+      "mtime_ns": 1796360395958261938
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/model-00001-of-00004.safetensors",
+      "bytes": 4985047208,
+      "mtime_ns": 1796364302882117153
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/model-00002-of-00004.safetensors",
+      "bytes": 4991495784,
+      "mtime_ns": 1796364308038116962
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/model-00003-of-00004.safetensors",
+      "bytes": 4991495888,
+      "mtime_ns": 1796364306970117002
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/model-00004-of-00004.safetensors",
+      "bytes": 2895739720,
+      "mtime_ns": 1796363224126157130
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/model.safetensors.index.json",
+      "bytes": 108257,
+      "mtime_ns": 1796360397366261886
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/preprocessor_config.json",
+      "bytes": 667,
+      "mtime_ns": 1796360397146261894
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/special_tokens_map.json",
+      "bytes": 833,
+      "mtime_ns": 1796360397146261894
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/tokenizer.json",
+      "bytes": 11421870,
+      "mtime_ns": 1796360418142261116
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/tokenizer_config.json",
+      "bytes": 6470,
+      "mtime_ns": 1796360398134261857
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/trainer_state.json",
+      "bytes": 512878,
+      "mtime_ns": 1796360398474261845
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/vocab.json",
+      "bytes": 2776833,
+      "mtime_ns": 1796360399414261810
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/1_Pooling/config.json",
+      "bytes": 313,
+      "mtime_ns": 1796371991293832232
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/config.json",
+      "bytes": 727,
+      "mtime_ns": 1796371992745832178
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/config_sentence_transformers.json",
+      "bytes": 215,
+      "mtime_ns": 1796371994021832131
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/generation_config.json",
+      "bytes": 117,
+      "mtime_ns": 1796371995313832083
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/m3-model-manifest.json",
+      "bytes": 2093,
+      "mtime_ns": 1796372290737821135
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/model.safetensors",
+      "bytes": 1191586416,
+      "mtime_ns": 1796372278497821589
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/modules.json",
+      "bytes": 349,
+      "mtime_ns": 1796372282793821429
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/tokenizer.json",
+      "bytes": 11423705,
+      "mtime_ns": 1796372287013821273
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/tokenizer_config.json",
+      "bytes": 9706,
+      "mtime_ns": 1796372288345821224
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/vocab.json",
+      "bytes": 2776833,
+      "mtime_ns": 1796372290721821136
+    },
+    {
+      "path": "/NVME2/liangh/models/faster-whisper-large-v3/config.json",
+      "bytes": 2394,
+      "mtime_ns": 1796372292825821058
+    },
+    {
+      "path": "/NVME2/liangh/models/faster-whisper-large-v3/m3-model-manifest.json",
+      "bytes": 1122,
+      "mtime_ns": 1796373004157794697
+    },
+    {
+      "path": "/NVME2/liangh/models/faster-whisper-large-v3/model.bin",
+      "bytes": 3087284237,
+      "mtime_ns": 1796372991821795154
+    },
+    {
+      "path": "/NVME2/liangh/models/faster-whisper-large-v3/preprocessor_config.json",
+      "bytes": 340,
+      "mtime_ns": 1796373000217794843
+    },
+    {
+      "path": "/NVME2/liangh/models/faster-whisper-large-v3/tokenizer.json",
+      "bytes": 2480617,
+      "mtime_ns": 1796373002237794768
+    },
+    {
+      "path": "/NVME2/liangh/models/faster-whisper-large-v3/vocabulary.json",
+      "bytes": 1068114,
+      "mtime_ns": 1796373004153794697
+    },
+    {
+      "path": "/NVME2/liangh/models/insightface/models/buffalo_l/1k3d68.onnx",
+      "bytes": 143607619,
+      "mtime_ns": 1796360492394258364
+    },
+    {
+      "path": "/NVME2/liangh/models/insightface/models/buffalo_l/2d106det.onnx",
+      "bytes": 5030888,
+      "mtime_ns": 1796360491298258405
+    },
+    {
+      "path": "/NVME2/liangh/models/insightface/models/buffalo_l/det_10g.onnx",
+      "bytes": 16923827,
+      "mtime_ns": 1796360491438258400
+    },
+    {
+      "path": "/NVME2/liangh/models/insightface/models/buffalo_l/genderage.onnx",
+      "bytes": 1322532,
+      "mtime_ns": 1796360491258258406
+    },
+    {
+      "path": "/NVME2/liangh/models/insightface/models/buffalo_l/w600k_r50.onnx",
+      "bytes": 174383860,
+      "mtime_ns": 1796360493562258321
+    },
+    {
+      "path": "/NVME2/liangh/models/speaker-diarization-community-1/config.yaml",
+      "bytes": 444,
+      "mtime_ns": 1796372730945804821
+    },
+    {
+      "path": "/NVME2/liangh/models/speaker-diarization-community-1/embedding/pytorch_model.bin",
+      "bytes": 26646242,
+      "mtime_ns": 1796372731177804813
+    },
+    {
+      "path": "/NVME2/liangh/models/speaker-diarization-community-1/m3-model-manifest.json",
+      "bytes": 1195,
+      "mtime_ns": 1796372730945804821
+    },
+    {
+      "path": "/NVME2/liangh/models/speaker-diarization-community-1/segmentation/pytorch_model.bin",
+      "bytes": 5906507,
+      "mtime_ns": 1796372731225804811
+    },
+    {
+      "path": "/NVME2/liangh/models/wav2vec2-base-960h/config.json",
+      "bytes": 1596,
+      "mtime_ns": 1796373006285794618
+    },
+    {
+      "path": "/NVME2/liangh/models/wav2vec2-base-960h/feature_extractor_config.json",
+      "bytes": 158,
+      "mtime_ns": 1796373007365794578
+    },
+    {
+      "path": "/NVME2/liangh/models/wav2vec2-base-960h/m3-model-manifest.json",
+      "bytes": 1520,
+      "mtime_ns": 1796373093873791372
+    },
+    {
+      "path": "/NVME2/liangh/models/wav2vec2-base-960h/model.safetensors",
+      "bytes": 377607901,
+      "mtime_ns": 1796373088789791560
+    },
+    {
+      "path": "/NVME2/liangh/models/wav2vec2-base-960h/preprocessor_config.json",
+      "bytes": 159,
+      "mtime_ns": 1796373090741791488
+    },
+    {
+      "path": "/NVME2/liangh/models/wav2vec2-base-960h/special_tokens_map.json",
+      "bytes": 85,
+      "mtime_ns": 1796373091673791453
+    },
+    {
+      "path": "/NVME2/liangh/models/wav2vec2-base-960h/tokenizer_config.json",
+      "bytes": 163,
+      "mtime_ns": 1796373092745791414
+    },
+    {
+      "path": "/NVME2/liangh/models/wav2vec2-base-960h/vocab.json",
+      "bytes": 291,
+      "mtime_ns": 1796373093873791372
+    }
+  ],
+  "question_files": {
+    "/NVME2/liangh/datasets/zyy/Video-MME/annotations/_eJsOYC8SVU.json": "3383981e6f0d692c17da1d70eaa0b7a531c9bb193d7d3d511588efa8e874cc6d",
+    "/NVME2/liangh/datasets/zyy/Video-MME/annotations/yG0W82PGAcQ.json": "02b1ee171676d1cf7e70484f158c28eb816b8151401595ca5bbf81617bba5b65",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/data/assessments/shawshank_custom_v1/references.private.json": "a46f9b949e7cc3f6ae5ed055b5dde9ad7f7c45c6f36de7b6b2bd464e9ad7f789",
+    "/NVME2/liangh/datasets/zyy/LVBench/annotations/vHlSoxg8WHo.json": "5aa583c5855f0b2b19ea65b04d766d2b64848519f93581aa602d4d856e191800",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/data/assessments/shawshank_custom_v1/questions.json": "3e66c95f8ba4e6a159dcd36c0e957f706c790d037014aa094469078479c4a4a9"
+  },
+  "memory_revision": "01480de764d07144bc4716c5610ef97684a27b58",
+  "random_seed": 42,
+  "planned_video_order": [
+    "796",
+    "830",
+    "lvbench",
+    "shawshank"
+  ],
+  "planned_full_runs_per_video": 1,
+  "user_amendment": "Additional GPU pair 0/1 may join when idle; one video at a time within each pair. No existing jobs stopped.",
+  "preflight_graph_validation_sha256": "16601da109337b7a2f8dad4f441a394388ccb48ad1087637f6cdd9ed8be4b2f3",
+  "overhead_comparison_sha256": "0afe21b431dbd6e1b442ceff2bfcb06acf18a2f0ffd16d1c7144ff957eaa30ca",
+  "post_comparison_diagnostics": "Following successful ABBA comparison, fail-open callback error handling, stable logical IDs, context metadata and extra ASR/voice submodule timers were finalized and tested; generation algorithms/prompts/weights/decoding were unchanged.",
+  "tests_log_sha256": "e3bf4eb57718d24776f8228ff8b8bfc62157ef69d60095e97a3b6bd7f832423d"
+}

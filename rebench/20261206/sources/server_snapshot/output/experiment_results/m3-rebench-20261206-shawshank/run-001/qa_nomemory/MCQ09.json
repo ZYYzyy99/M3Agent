@@ -1,0 +1,63 @@
+{
+  "id": "MCQ09",
+  "type": "mcq",
+  "prompt": "Red 在 Buxton 的橡树下找到了什么？\nA. Andy 留下的一把石锤。\nB. 一张监狱的建筑图纸。\nC. 一个装有信件和钱的盒子。\nD. 一份监狱长的财务账本。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+  "options": {
+    "A": "Andy 留下的一把石锤。",
+    "B": "一张监狱的建筑图纸。",
+    "C": "一个装有信件和钱的盒子。",
+    "D": "一份监狱长的财务账本。"
+  },
+  "reference": {
+    "id": "MCQ09",
+    "answer": "C",
+    "evidence": "Red 根据 Andy 的提示前往 Buxton，在橡树下找到盒子、信件和钱。",
+    "dimensions": [
+      "场景记忆",
+      "物体检索"
+    ],
+    "original_question": null
+  },
+  "time_reference": null,
+  "answer": "C",
+  "predicted": "C",
+  "result_valid": true,
+  "correct": true,
+  "grade_status": "automatic_option_comparison",
+  "trace": {
+    "status": "answered",
+    "question": "Red 在 Buxton 的橡树下找到了什么？\nA. Andy 留下的一把石锤。\nB. 一张监狱的建筑图纸。\nC. 一个装有信件和钱的盒子。\nD. 一份监狱长的财务账本。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+    "answer": "C",
+    "trace": [
+      {
+        "round": 1,
+        "action": "Answer",
+        "content": "C"
+      }
+    ],
+    "conversations": [
+      {
+        "role": "system",
+        "content": "You are given a question and some relevant knowledge. Your task is to reason about whether the provided knowledge is sufficient to answer the question. If it is sufficient, output [Answer] followed by the answer. If it is not sufficient, output [Search] and generate a query that will be encoded into embeddings for a vector similarity search. The query will help retrieve additional information from a memory bank.\n\nQuestion: Red 在 Buxton 的橡树下找到了什么？\nA. Andy 留下的一把石锤。\nB. 一张监狱的建筑图纸。\nC. 一个装有信件和钱的盒子。\nD. 一份监狱长的财务账本。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Answer]\nContent: C"
+      }
+    ]
+  },
+  "error_type": null,
+  "seconds": 2.0948227219923865,
+  "condition": "no-memory-empty-search",
+  "tools": {
+    "Search": 0,
+    "Answer": 1,
+    "other": 0,
+    "retrieved_unique_clips": [],
+    "empty_searches": 0
+  }
+}

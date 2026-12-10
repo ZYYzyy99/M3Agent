@@ -1,0 +1,7 @@
+{
+  "path": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/profiler/asr/input_actual.wav",
+  "bytes": 961004,
+  "sha256": "897d64a2ccd6a28f410285fa2880b9e29d95dc302bf313b713984bf3908a53e2",
+  "matched_formal_normalized_audio_sha256": true,
+  "duration_seconds": 30.03
+}

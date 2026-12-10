@@ -1,0 +1,8 @@
+{
+  "forward_calls": {
+    "eres2netv2": 1
+  },
+  "attention": {},
+  "examples": {},
+  "scope": "Theoretical QK and AV arithmetic from actual forward shapes. Softmax, masking, rotary, dropout and tile padding excluded. Explicit/window masks are flagged; dense count is an upper shape bound there, not an assertion of hardware-executed FLOPs."
+}

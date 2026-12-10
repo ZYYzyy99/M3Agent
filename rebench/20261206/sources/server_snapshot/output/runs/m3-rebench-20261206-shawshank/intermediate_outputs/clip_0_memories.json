@@ -1,0 +1,32 @@
+{
+  "episodic": [
+    "The video begins with a black screen.",
+    "A sepia-toned view of a city at night is shown, with buildings and streets visible.",
+    "The camera zooms in on a section of the city, showing more detail of the buildings and a street.",
+    "The scene transitions to a dark blue background with a stylized, animated Warner Bros. Pictures logo.",
+    "The logo features gold and blue colors with a shield shape and the letters 'WB' prominently displayed.",
+    "The text 'A TimeWarner Company' appears below the logo.",
+    "The scene transitions to a dark scene with a lighthouse on a small island.",
+    "The lighthouse shines a beam of light across the water.",
+    "The sky is a mix of dark blue and purple hues.",
+    "The sun begins to rise, casting orange and pink light on the sky and water.",
+    "The water reflects the colors of the sky.",
+    "The text 'CASTLE ROCK ENTERTAINMENT' appears in large, stylized letters across the water.",
+    "The text 'A TimeWarner Company' appears below the logo.",
+    "<voice_0> sings, 'If I didn't care more than words care.'"
+  ],
+  "semantic": [
+    "<voice_0> expresses a deep emotional connection through their singing.",
+    "The video presents a narrative of transition, starting with a generic studio introduction and moving towards a specific production company's branding.",
+    "The visual narrative juxtaposes the urban sprawl of a city at night with the serene isolation of a lighthouse, symbolizing a shift from the general to the specific.",
+    "The rising sun and the lighthouse's beam create a sense of anticipation and new beginnings, suggesting a hopeful outlook.",
+    "The inclusion of the song lyrics 'If I didn't care more than words care' adds a layer of emotional depth, hinting at a theme of unspoken feelings or hidden emotions.",
+    "The video follows the standard format of a film or television production credit sequence.",
+    "The video showcases common visual tropes associated with the entertainment industry, such as stylized logos and scenic imagery.",
+    "The use of a lighthouse suggests themes of guidance, navigation, or a sense of place, often associated with coastal settings in film and literature.",
+    "The rising sun symbolizes new beginnings, hope, or a fresh start, a common motif in storytelling.",
+    "The song lyrics suggest a nuanced emotional state, where words fall short of conveying the depth of feeling.",
+    "The video implies a connection between the Warner Bros. Pictures studio and Castle Rock Entertainment, likely through a parent company relationship."
+  ],
+  "input_signature": "e33eeb87d7359c4cb09d2875278a70719b1a0679ae0730e819c51e5eb2cc7e96"
+}

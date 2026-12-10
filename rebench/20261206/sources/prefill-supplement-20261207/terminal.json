@@ -1,0 +1,19 @@
+{
+  "event_id": "9bf5ac96fe0344bba4851dbd1f91800f",
+  "request_id": "e0202d45c83844f19c9b9c2f8fafed7a",
+  "span_id": "e0202d45c83844f19c9b9c2f8fafed7a",
+  "parent_span_id": null,
+  "event_type": "pipeline_stage_end",
+  "experiment_id": "m3-prefill-supplement-20261207",
+  "run_id": "run-001",
+  "session_id": "953db9de796a4c1aa5e1fc58ec7dc5a1",
+  "stage": "prefill",
+  "start_time_utc": "2026-12-07T05:26:16.509908+00:00",
+  "monotonic_start_s": 159606.096261332,
+  "status": "success",
+  "log": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/prefill-supplement-20261207/prefill.953db9de796a4c1aa5e1fc58ec7dc5a1.log",
+  "pid": 242780,
+  "end_time_utc": "2026-12-07T05:28:05.843701+00:00",
+  "seconds": 109.33381691502291,
+  "exit_code": 0
+}

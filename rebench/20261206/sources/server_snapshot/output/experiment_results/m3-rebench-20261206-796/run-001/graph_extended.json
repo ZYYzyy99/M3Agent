@@ -1,0 +1,80 @@
+{
+  "directional_edge_entries": 5342,
+  "unique_undirected_relationships_all_weights": 2671,
+  "unique_undirected_positive_relationships": 2671,
+  "isolated_positive_edge_nodes": 1604,
+  "isolated_node_ratio": 0.4142561983471074,
+  "isolated_by_type": {
+    "episodic": 411,
+    "semantic": 1193
+  },
+  "nodes_by_type": {
+    "voice": 37,
+    "img": 2,
+    "episodic": 2043,
+    "semantic": 1790
+  },
+  "isolated_ratio_by_type": {
+    "voice": 0.0,
+    "img": 0.0,
+    "episodic": 0.2011747430249633,
+    "semantic": 0.6664804469273743
+  },
+  "effective_edge_definition": "positive numeric weight and both endpoints present; directions deduplicated by unordered endpoint pair",
+  "vector_counts_by_type_dimension": [
+    {
+      "node_type": "voice",
+      "dimension": 192,
+      "vector_count": 190
+    },
+    {
+      "node_type": "img",
+      "dimension": 512,
+      "vector_count": 20
+    },
+    {
+      "node_type": "episodic",
+      "dimension": 1024,
+      "vector_count": 2043
+    },
+    {
+      "node_type": "semantic",
+      "dimension": 1024,
+      "vector_count": 1790
+    }
+  ],
+  "vector_storage_containers": [
+    {
+      "node_type": "voice",
+      "container": "list",
+      "explicit_dtype": null,
+      "dtype_reason": "not_applicable; Python container has no explicit array dtype",
+      "count": 190
+    },
+    {
+      "node_type": "img",
+      "container": "list",
+      "explicit_dtype": null,
+      "dtype_reason": "not_applicable; Python container has no explicit array dtype",
+      "count": 20
+    },
+    {
+      "node_type": "episodic",
+      "container": "list",
+      "explicit_dtype": null,
+      "dtype_reason": "not_applicable; Python container has no explicit array dtype",
+      "count": 2043
+    },
+    {
+      "node_type": "semantic",
+      "container": "list",
+      "explicit_dtype": null,
+      "dtype_reason": "not_applicable; Python container has no explicit array dtype",
+      "count": 1790
+    }
+  ],
+  "source_graph_path": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/runs/m3-rebench-20261206-796/memory.pkl",
+  "source_graph_sha256": "2aebf3b54794947c05b21e8285ccec9e5f3049c721814bc7dda039a97ae701ad",
+  "automatic_character_count": 3,
+  "automatic_character_count_is_not_person_ground_truth": true
+}

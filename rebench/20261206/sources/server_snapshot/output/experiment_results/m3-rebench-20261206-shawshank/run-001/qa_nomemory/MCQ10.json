@@ -1,0 +1,91 @@
+{
+  "id": "MCQ10",
+  "type": "mcq",
+  "prompt": "Andy 入狱初期向 Red 购买石锤的行为，与电影后期的越狱行动有什么联系？\nA. 石锤最终被 Andy 用来修理监狱中的设备。\nB. 石锤既是 Andy 表面上用于石雕的工具，也是他长期挖掘逃生通道的工具。\nC. 石锤被 Andy 送给了 Tommy，帮助 Tommy 离开监狱。\nD. 石锤是 Andy 用来破坏监狱大门的工具。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+  "options": {
+    "A": "石锤最终被 Andy 用来修理监狱中的设备。",
+    "B": "石锤既是 Andy 表面上用于石雕的工具，也是他长期挖掘逃生通道的工具。",
+    "C": "石锤被 Andy 送给了 Tommy，帮助 Tommy 离开监狱。",
+    "D": "石锤是 Andy 用来破坏监狱大门的工具。"
+  },
+  "reference": {
+    "id": "MCQ10",
+    "answer": "B",
+    "evidence": "前期购买石锤与后期揭示长期挖掘墙壁的情节对应。",
+    "dimensions": [
+      "跨片段比较",
+      "长时序关联"
+    ],
+    "original_question": null
+  },
+  "time_reference": null,
+  "answer": "B",
+  "predicted": "B",
+  "result_valid": true,
+  "correct": true,
+  "grade_status": "automatic_option_comparison",
+  "trace": {
+    "status": "answered",
+    "question": "Andy 入狱初期向 Red 购买石锤的行为，与电影后期的越狱行动有什么联系？\nA. 石锤最终被 Andy 用来修理监狱中的设备。\nB. 石锤既是 Andy 表面上用于石雕的工具，也是他长期挖掘逃生通道的工具。\nC. 石锤被 Andy 送给了 Tommy，帮助 Tommy 离开监狱。\nD. 石锤是 Andy 用来破坏监狱大门的工具。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+    "answer": "B",
+    "trace": [
+      {
+        "round": 1,
+        "action": "Search",
+        "content": "Andy Red rock hammer purchase early in Shawshank Redemption connection to escape tunnel and stone carving",
+        "retrieved_memories": {}
+      },
+      {
+        "round": 2,
+        "action": "Search",
+        "content": "Shawshank Redemption Andy rock hammer used for stone carving and digging escape tunnel",
+        "retrieved_memories": {}
+      },
+      {
+        "round": 3,
+        "action": "Answer",
+        "content": "B"
+      }
+    ],
+    "conversations": [
+      {
+        "role": "system",
+        "content": "You are given a question and some relevant knowledge. Your task is to reason about whether the provided knowledge is sufficient to answer the question. If it is sufficient, output [Answer] followed by the answer. If it is not sufficient, output [Search] and generate a query that will be encoded into embeddings for a vector similarity search. The query will help retrieve additional information from a memory bank.\n\nQuestion: Andy 入狱初期向 Red 购买石锤的行为，与电影后期的越狱行动有什么联系？\nA. 石锤最终被 Andy 用来修理监狱中的设备。\nB. 石锤既是 Andy 表面上用于石雕的工具，也是他长期挖掘逃生通道的工具。\nC. 石锤被 Andy 送给了 Tommy，帮助 Tommy 离开监狱。\nD. 石锤是 Andy 用来破坏监狱大门的工具。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: Andy Red rock hammer purchase early in Shawshank Redemption connection to escape tunnel and stone carving"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n(The search result is empty. Please try searching from another perspective.)\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: Shawshank Redemption Andy rock hammer used for stone carving and digging escape tunnel"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n(The search result is empty. Please try searching from another perspective.)\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Answer]\nContent: B"
+      }
+    ]
+  },
+  "error_type": null,
+  "seconds": 4.823091333993943,
+  "condition": "no-memory-empty-search",
+  "tools": {
+    "Search": 2,
+    "Answer": 1,
+    "other": 0,
+    "retrieved_unique_clips": [],
+    "empty_searches": 2
+  }
+}

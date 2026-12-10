@@ -1,0 +1,6936 @@
+{
+  "analyses": {
+    "det_10g.onnx|{\"input.1\": [1, 3, 640, 640]}": {
+      "status": "partial_shape_analysis",
+      "convention": "1 MAC=2 FLOPs; theoretical arithmetic from actual input shapes, not ORT hardware counters",
+      "supported_ops_flops": 23028377600,
+      "by_operator": {
+        "Conv": 23028377600
+      },
+      "covered_nodes": [
+        {
+          "node": "Conv_0",
+          "operator": "Conv",
+          "flops": 154828800,
+          "input_shapes": [
+            [
+              1,
+              3,
+              640,
+              640
+            ],
+            [
+              28,
+              3,
+              3,
+              3
+            ],
+            [
+              28
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              28,
+              320,
+              320
+            ]
+          ]
+        },
+        {
+          "node": "Conv_3",
+          "operator": "Conv",
+          "flops": 1445068800,
+          "input_shapes": [
+            [
+              1,
+              28,
+              320,
+              320
+            ],
+            [
+              28,
+              28,
+              3,
+              3
+            ],
+            [
+              28
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              28,
+              320,
+              320
+            ]
+          ]
+        },
+        {
+          "node": "Conv_6",
+          "operator": "Conv",
+          "flops": 2890137600,
+          "input_shapes": [
+            [
+              1,
+              28,
+              320,
+              320
+            ],
+            [
+              56,
+              28,
+              3,
+              3
+            ],
+            [
+              56
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              56,
+              320,
+              320
+            ]
+          ]
+        },
+        {
+          "node": "Conv_10",
+          "operator": "Conv",
+          "flops": 1445068800,
+          "input_shapes": [
+            [
+              1,
+              56,
+              160,
+              160
+            ],
+            [
+              56,
+              56,
+              3,
+              3
+            ],
+            [
+              56
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              56,
+              160,
+              160
+            ]
+          ]
+        },
+        {
+          "node": "Conv_13",
+          "operator": "Conv",
+          "flops": 1445068800,
+          "input_shapes": [
+            [
+              1,
+              56,
+              160,
+              160
+            ],
+            [
+              56,
+              56,
+              3,
+              3
+            ],
+            [
+              56
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              56,
+              160,
+              160
+            ]
+          ]
+        },
+        {
+          "node": "Conv_17",
+          "operator": "Conv",
+          "flops": 1445068800,
+          "input_shapes": [
+            [
+              1,
+              56,
+              160,
+              160
+            ],
+            [
+              56,
+              56,
+              3,
+              3
+            ],
+            [
+              56
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              56,
+              160,
+              160
+            ]
+          ]
+        },
+        {
+          "node": "Conv_20",
+          "operator": "Conv",
+          "flops": 1445068800,
+          "input_shapes": [
+            [
+              1,
+              56,
+              160,
+              160
+            ],
+            [
+              56,
+              56,
+              3,
+              3
+            ],
+            [
+              56
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              56,
+              160,
+              160
+            ]
+          ]
+        },
+        {
+          "node": "Conv_24",
+          "operator": "Conv",
+          "flops": 1445068800,
+          "input_shapes": [
+            [
+              1,
+              56,
+              160,
+              160
+            ],
+            [
+              56,
+              56,
+              3,
+              3
+            ],
+            [
+              56
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              56,
+              160,
+              160
+            ]
+          ]
+        },
+        {
+          "node": "Conv_27",
+          "operator": "Conv",
+          "flops": 1445068800,
+          "input_shapes": [
+            [
+              1,
+              56,
+              160,
+              160
+            ],
+            [
+              56,
+              56,
+              3,
+              3
+            ],
+            [
+              56
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              56,
+              160,
+              160
+            ]
+          ]
+        },
+        {
+          "node": "Conv_31",
+          "operator": "Conv",
+          "flops": 567705600,
+          "input_shapes": [
+            [
+              1,
+              56,
+              160,
+              160
+            ],
+            [
+              88,
+              56,
+              3,
+              3
+            ],
+            [
+              88
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              88,
+              80,
+              80
+            ]
+          ]
+        },
+        {
+          "node": "Conv_34",
+          "operator": "Conv",
+          "flops": 892108800,
+          "input_shapes": [
+            [
+              1,
+              88,
+              80,
+              80
+            ],
+            [
+              88,
+              88,
+              3,
+              3
+            ],
+            [
+              88
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              88,
+              80,
+              80
+            ]
+          ]
+        },
+        {
+          "node": "Conv_37",
+          "operator": "Conv",
+          "flops": 63078400,
+          "input_shapes": [
+            [
+              1,
+              56,
+              80,
+              80
+            ],
+            [
+              88,
+              56,
+              1,
+              1
+            ],
+            [
+              88
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              88,
+              80,
+              80
+            ]
+          ]
+        },
+        {
+          "node": "Conv_41",
+          "operator": "Conv",
+          "flops": 892108800,
+          "input_shapes": [
+            [
+              1,
+              88,
+              80,
+              80
+            ],
+            [
+              88,
+              88,
+              3,
+              3
+            ],
+            [
+              88
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              88,
+              80,
+              80
+            ]
+          ]
+        },
+        {
+          "node": "Conv_44",
+          "operator": "Conv",
+          "flops": 892108800,
+          "input_shapes": [
+            [
+              1,
+              88,
+              80,
+              80
+            ],
+            [
+              88,
+              88,
+              3,
+              3
+            ],
+            [
+              88
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              88,
+              80,
+              80
+            ]
+          ]
+        },
+        {
+          "node": "Conv_48",
+          "operator": "Conv",
+          "flops": 892108800,
+          "input_shapes": [
+            [
+              1,
+              88,
+              80,
+              80
+            ],
+            [
+              88,
+              88,
+              3,
+              3
+            ],
+            [
+              88
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              88,
+              80,
+              80
+            ]
+          ]
+        },
+        {
+          "node": "Conv_51",
+          "operator": "Conv",
+          "flops": 892108800,
+          "input_shapes": [
+            [
+              1,
+              88,
+              80,
+              80
+            ],
+            [
+              88,
+              88,
+              3,
+              3
+            ],
+            [
+              88
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              88,
+              80,
+              80
+            ]
+          ]
+        },
+        {
+          "node": "Conv_55",
+          "operator": "Conv",
+          "flops": 892108800,
+          "input_shapes": [
+            [
+              1,
+              88,
+              80,
+              80
+            ],
+            [
+              88,
+              88,
+              3,
+              3
+            ],
+            [
+              88
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              88,
+              80,
+              80
+            ]
+          ]
+        },
+        {
+          "node": "Conv_58",
+          "operator": "Conv",
+          "flops": 892108800,
+          "input_shapes": [
+            [
+              1,
+              88,
+              80,
+              80
+            ],
+            [
+              88,
+              88,
+              3,
+              3
+            ],
+            [
+              88
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              88,
+              80,
+              80
+            ]
+          ]
+        },
+        {
+          "node": "Conv_62",
+          "operator": "Conv",
+          "flops": 223027200,
+          "input_shapes": [
+            [
+              1,
+              88,
+              80,
+              80
+            ],
+            [
+              88,
+              88,
+              3,
+              3
+            ],
+            [
+              88
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              88,
+              40,
+              40
+            ]
+          ]
+        },
+        {
+          "node": "Conv_65",
+          "operator": "Conv",
+          "flops": 223027200,
+          "input_shapes": [
+            [
+              1,
+              88,
+              40,
+              40
+            ],
+            [
+              88,
+              88,
+              3,
+              3
+            ],
+            [
+              88
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              88,
+              40,
+              40
+            ]
+          ]
+        },
+        {
+          "node": "Conv_68",
+          "operator": "Conv",
+          "flops": 24780800,
+          "input_shapes": [
+            [
+              1,
+              88,
+              40,
+              40
+            ],
+            [
+              88,
+              88,
+              1,
+              1
+            ],
+            [
+              88
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              88,
+              40,
+              40
+            ]
+          ]
+        },
+        {
+          "node": "Conv_72",
+          "operator": "Conv",
+          "flops": 223027200,
+          "input_shapes": [
+            [
+              1,
+              88,
+              40,
+              40
+            ],
+            [
+              88,
+              88,
+              3,
+              3
+            ],
+            [
+              88
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              88,
+              40,
+              40
+            ]
+          ]
+        },
+        {
+          "node": "Conv_75",
+          "operator": "Conv",
+          "flops": 223027200,
+          "input_shapes": [
+            [
+              1,
+              88,
+              40,
+              40
+            ],
+            [
+              88,
+              88,
+              3,
+              3
+            ],
+            [
+              88
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              88,
+              40,
+              40
+            ]
+          ]
+        },
+        {
+          "node": "Conv_79",
+          "operator": "Conv",
+          "flops": 141926400,
+          "input_shapes": [
+            [
+              1,
+              88,
+              40,
+              40
+            ],
+            [
+              224,
+              88,
+              3,
+              3
+            ],
+            [
+              224
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              224,
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "node": "Conv_82",
+          "operator": "Conv",
+          "flops": 361267200,
+          "input_shapes": [
+            [
+              1,
+              224,
+              20,
+              20
+            ],
+            [
+              224,
+              224,
+              3,
+              3
+            ],
+            [
+              224
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              224,
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "node": "Conv_85",
+          "operator": "Conv",
+          "flops": 15769600,
+          "input_shapes": [
+            [
+              1,
+              88,
+              20,
+              20
+            ],
+            [
+              224,
+              88,
+              1,
+              1
+            ],
+            [
+              224
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              224,
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "node": "Conv_89",
+          "operator": "Conv",
+          "flops": 361267200,
+          "input_shapes": [
+            [
+              1,
+              224,
+              20,
+              20
+            ],
+            [
+              224,
+              224,
+              3,
+              3
+            ],
+            [
+              224
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              224,
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "node": "Conv_92",
+          "operator": "Conv",
+          "flops": 361267200,
+          "input_shapes": [
+            [
+              1,
+              224,
+              20,
+              20
+            ],
+            [
+              224,
+              224,
+              3,
+              3
+            ],
+            [
+              224
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              224,
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "node": "Conv_96",
+          "operator": "Conv",
+          "flops": 361267200,
+          "input_shapes": [
+            [
+              1,
+              224,
+              20,
+              20
+            ],
+            [
+              224,
+              224,
+              3,
+              3
+            ],
+            [
+              224
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              224,
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "node": "Conv_99",
+          "operator": "Conv",
+          "flops": 361267200,
+          "input_shapes": [
+            [
+              1,
+              224,
+              20,
+              20
+            ],
+            [
+              224,
+              224,
+              3,
+              3
+            ],
+            [
+              224
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              224,
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "node": "Conv_103",
+          "operator": "Conv",
+          "flops": 63078400,
+          "input_shapes": [
+            [
+              1,
+              88,
+              80,
+              80
+            ],
+            [
+              56,
+              88,
+              1,
+              1
+            ],
+            [
+              56
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              56,
+              80,
+              80
+            ]
+          ]
+        },
+        {
+          "node": "Conv_104",
+          "operator": "Conv",
+          "flops": 15769600,
+          "input_shapes": [
+            [
+              1,
+              88,
+              40,
+              40
+            ],
+            [
+              56,
+              88,
+              1,
+              1
+            ],
+            [
+              56
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              56,
+              40,
+              40
+            ]
+          ]
+        },
+        {
+          "node": "Conv_105",
+          "operator": "Conv",
+          "flops": 10035200,
+          "input_shapes": [
+            [
+              1,
+              224,
+              20,
+              20
+            ],
+            [
+              56,
+              224,
+              1,
+              1
+            ],
+            [
+              56
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              56,
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "node": "Conv_148",
+          "operator": "Conv",
+          "flops": 22579200,
+          "input_shapes": [
+            [
+              1,
+              56,
+              20,
+              20
+            ],
+            [
+              56,
+              56,
+              3,
+              3
+            ],
+            [
+              56
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              56,
+              20,
+              20
+            ]
+          ]
+        }
+      ],
+      "uncovered_node_types": {
+        "Relu": 36,
+        "MaxPool": 1,
+        "Add": 16,
+        "AveragePool": 3,
+        "Shape": 6,
+        "Gather": 4,
+        "Unsqueeze": 4,
+        "Slice": 2,
+        "Concat": 2,
+        "Resize": 2,
+        "Conv": 24,
+        "Mul": 3,
+        "Transpose": 9,
+        "Reshape": 9,
+        "Sigmoid": 3
+      },
+      "unknown_supported_node_shapes": [
+        {
+          "node": "Conv_146",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              56,
+              80,
+              80
+            ],
+            [
+              56,
+              56,
+              3,
+              3
+            ],
+            [
+              56
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              56,
+              80,
+              80
+            ]
+          ]
+        },
+        {
+          "node": "Conv_147",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              56,
+              40,
+              40
+            ],
+            [
+              56,
+              56,
+              3,
+              3
+            ],
+            [
+              56
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              56,
+              40,
+              40
+            ]
+          ]
+        },
+        {
+          "node": "Conv_149",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              56,
+              80,
+              80
+            ],
+            [
+              56,
+              56,
+              3,
+              3
+            ],
+            [
+              56
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              56,
+              40,
+              40
+            ]
+          ]
+        },
+        {
+          "node": "Conv_151",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              56,
+              40,
+              40
+            ],
+            [
+              56,
+              56,
+              3,
+              3
+            ],
+            [
+              56
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              56,
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "node": "Conv_153",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              56,
+              40,
+              40
+            ],
+            [
+              56,
+              56,
+              3,
+              3
+            ],
+            [
+              56
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              56,
+              40,
+              40
+            ]
+          ]
+        },
+        {
+          "node": "Conv_154",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              56,
+              20,
+              20
+            ],
+            [
+              56,
+              56,
+              3,
+              3
+            ],
+            [
+              56
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              56,
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "node": "Conv_155",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              56,
+              80,
+              80
+            ],
+            [
+              80,
+              56,
+              3,
+              3
+            ],
+            [
+              80
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              80,
+              80,
+              80
+            ]
+          ]
+        },
+        {
+          "node": "Conv_158",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              80,
+              80,
+              80
+            ],
+            [
+              80,
+              80,
+              3,
+              3
+            ],
+            [
+              80
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              80,
+              80,
+              80
+            ]
+          ]
+        },
+        {
+          "node": "Conv_161",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              80,
+              80,
+              80
+            ],
+            [
+              80,
+              80,
+              3,
+              3
+            ],
+            [
+              80
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              80,
+              80,
+              80
+            ]
+          ]
+        },
+        {
+          "node": "Conv_164",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              80,
+              80,
+              80
+            ],
+            [
+              2,
+              80,
+              3,
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              2,
+              80,
+              80
+            ]
+          ]
+        },
+        {
+          "node": "Conv_165",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              80,
+              80,
+              80
+            ],
+            [
+              8,
+              80,
+              3,
+              3
+            ],
+            [
+              8
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              8,
+              80,
+              80
+            ]
+          ]
+        },
+        {
+          "node": "Conv_167",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              80,
+              80,
+              80
+            ],
+            [
+              20,
+              80,
+              3,
+              3
+            ],
+            [
+              20
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              20,
+              80,
+              80
+            ]
+          ]
+        },
+        {
+          "node": "Conv_178",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              56,
+              40,
+              40
+            ],
+            [
+              80,
+              56,
+              3,
+              3
+            ],
+            [
+              80
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              80,
+              40,
+              40
+            ]
+          ]
+        },
+        {
+          "node": "Conv_181",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              80,
+              40,
+              40
+            ],
+            [
+              80,
+              80,
+              3,
+              3
+            ],
+            [
+              80
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              80,
+              40,
+              40
+            ]
+          ]
+        },
+        {
+          "node": "Conv_184",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              80,
+              40,
+              40
+            ],
+            [
+              80,
+              80,
+              3,
+              3
+            ],
+            [
+              80
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              80,
+              40,
+              40
+            ]
+          ]
+        },
+        {
+          "node": "Conv_187",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              80,
+              40,
+              40
+            ],
+            [
+              2,
+              80,
+              3,
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              2,
+              40,
+              40
+            ]
+          ]
+        },
+        {
+          "node": "Conv_188",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              80,
+              40,
+              40
+            ],
+            [
+              8,
+              80,
+              3,
+              3
+            ],
+            [
+              8
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              8,
+              40,
+              40
+            ]
+          ]
+        },
+        {
+          "node": "Conv_190",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              80,
+              40,
+              40
+            ],
+            [
+              20,
+              80,
+              3,
+              3
+            ],
+            [
+              20
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              20,
+              40,
+              40
+            ]
+          ]
+        },
+        {
+          "node": "Conv_201",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              56,
+              20,
+              20
+            ],
+            [
+              80,
+              56,
+              3,
+              3
+            ],
+            [
+              80
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              80,
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "node": "Conv_204",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              80,
+              20,
+              20
+            ],
+            [
+              80,
+              80,
+              3,
+              3
+            ],
+            [
+              80
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              80,
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "node": "Conv_207",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              80,
+              20,
+              20
+            ],
+            [
+              80,
+              80,
+              3,
+              3
+            ],
+            [
+              80
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              80,
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "node": "Conv_210",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              80,
+              20,
+              20
+            ],
+            [
+              2,
+              80,
+              3,
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              2,
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "node": "Conv_211",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              80,
+              20,
+              20
+            ],
+            [
+              8,
+              80,
+              3,
+              3
+            ],
+            [
+              8
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              8,
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "node": "Conv_213",
+          "operator": "Conv",
+          "inputs": [
+            [
+              null,
+              80,
+              20,
+              20
+            ],
+            [
+              20,
+              80,
+              3,
+              3
+            ],
+            [
+              20
+            ]
+          ],
+          "outputs": [
+            [
+              null,
+              20,
+              20,
+              20
+            ]
+          ]
+        }
+      ],
+      "excluded": "Bias, activation, normalization, pooling/comparison, interpolation, decoding, NMS and other unlisted operators; initializer counts are not FLOPs"
+    },
+    "1k3d68.onnx|{\"data\": [1, 3, 192, 192]}": {
+      "status": "partial_shape_analysis",
+      "convention": "1 MAC=2 FLOPs; theoretical arithmetic from actual input shapes, not ORT hardware counters",
+      "supported_ops_flops": 6105770496,
+      "by_operator": {
+        "Conv": 6090522624,
+        "Gemm": 15247872
+      },
+      "covered_nodes": [
+        {
+          "node": "conv0",
+          "operator": "Conv",
+          "flops": 173408256,
+          "input_shapes": [
+            [
+              1,
+              3,
+              192,
+              192
+            ],
+            [
+              64,
+              3,
+              7,
+              7
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              96,
+              96
+            ]
+          ]
+        },
+        {
+          "node": "stage1_unit1_conv1",
+          "operator": "Conv",
+          "flops": 18874368,
+          "input_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ],
+            [
+              64,
+              64,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "node": "stage1_unit1_conv2",
+          "operator": "Conv",
+          "flops": 169869312,
+          "input_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ],
+            [
+              64,
+              64,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "node": "stage1_unit1_conv3",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ],
+            [
+              256,
+              64,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "node": "stage1_unit1_sc",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ],
+            [
+              256,
+              64,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "node": "stage1_unit2_conv1",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              256,
+              48,
+              48
+            ],
+            [
+              64,
+              256,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "node": "stage1_unit2_conv2",
+          "operator": "Conv",
+          "flops": 169869312,
+          "input_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ],
+            [
+              64,
+              64,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "node": "stage1_unit2_conv3",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ],
+            [
+              256,
+              64,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "node": "stage1_unit3_conv1",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              256,
+              48,
+              48
+            ],
+            [
+              64,
+              256,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "node": "stage1_unit3_conv2",
+          "operator": "Conv",
+          "flops": 169869312,
+          "input_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ],
+            [
+              64,
+              64,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "node": "stage1_unit3_conv3",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ],
+            [
+              256,
+              64,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "node": "stage2_unit1_conv1",
+          "operator": "Conv",
+          "flops": 150994944,
+          "input_shapes": [
+            [
+              1,
+              256,
+              48,
+              48
+            ],
+            [
+              128,
+              256,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "node": "stage2_unit1_conv2",
+          "operator": "Conv",
+          "flops": 169869312,
+          "input_shapes": [
+            [
+              1,
+              128,
+              48,
+              48
+            ],
+            [
+              128,
+              128,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "stage2_unit1_conv3",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ],
+            [
+              512,
+              128,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "stage2_unit1_sc",
+          "operator": "Conv",
+          "flops": 150994944,
+          "input_shapes": [
+            [
+              1,
+              256,
+              48,
+              48
+            ],
+            [
+              512,
+              256,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "stage2_unit2_conv1",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              512,
+              24,
+              24
+            ],
+            [
+              128,
+              512,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "stage2_unit2_conv2",
+          "operator": "Conv",
+          "flops": 169869312,
+          "input_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ],
+            [
+              128,
+              128,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "stage2_unit2_conv3",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ],
+            [
+              512,
+              128,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "stage2_unit3_conv1",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              512,
+              24,
+              24
+            ],
+            [
+              128,
+              512,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "stage2_unit3_conv2",
+          "operator": "Conv",
+          "flops": 169869312,
+          "input_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ],
+            [
+              128,
+              128,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "stage2_unit3_conv3",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ],
+            [
+              512,
+              128,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "stage2_unit4_conv1",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              512,
+              24,
+              24
+            ],
+            [
+              128,
+              512,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "stage2_unit4_conv2",
+          "operator": "Conv",
+          "flops": 169869312,
+          "input_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ],
+            [
+              128,
+              128,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "stage2_unit4_conv3",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ],
+            [
+              512,
+              128,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit1_conv1",
+          "operator": "Conv",
+          "flops": 150994944,
+          "input_shapes": [
+            [
+              1,
+              512,
+              24,
+              24
+            ],
+            [
+              256,
+              512,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit1_conv2",
+          "operator": "Conv",
+          "flops": 169869312,
+          "input_shapes": [
+            [
+              1,
+              256,
+              24,
+              24
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit1_conv3",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              1024,
+              256,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              1024,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit1_sc",
+          "operator": "Conv",
+          "flops": 150994944,
+          "input_shapes": [
+            [
+              1,
+              512,
+              24,
+              24
+            ],
+            [
+              1024,
+              512,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              1024,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit2_conv1",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              1024,
+              12,
+              12
+            ],
+            [
+              256,
+              1024,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit2_conv2",
+          "operator": "Conv",
+          "flops": 169869312,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit2_conv3",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              1024,
+              256,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              1024,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit3_conv1",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              1024,
+              12,
+              12
+            ],
+            [
+              256,
+              1024,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit3_conv2",
+          "operator": "Conv",
+          "flops": 169869312,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit3_conv3",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              1024,
+              256,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              1024,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit4_conv1",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              1024,
+              12,
+              12
+            ],
+            [
+              256,
+              1024,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit4_conv2",
+          "operator": "Conv",
+          "flops": 169869312,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit4_conv3",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              1024,
+              256,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              1024,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit5_conv1",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              1024,
+              12,
+              12
+            ],
+            [
+              256,
+              1024,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit5_conv2",
+          "operator": "Conv",
+          "flops": 169869312,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit5_conv3",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              1024,
+              256,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              1024,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit6_conv1",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              1024,
+              12,
+              12
+            ],
+            [
+              256,
+              1024,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit6_conv2",
+          "operator": "Conv",
+          "flops": 169869312,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage3_unit6_conv3",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              1024,
+              256,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              1024,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage4_unit1_conv1",
+          "operator": "Conv",
+          "flops": 150994944,
+          "input_shapes": [
+            [
+              1,
+              1024,
+              12,
+              12
+            ],
+            [
+              512,
+              1024,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "stage4_unit1_conv2",
+          "operator": "Conv",
+          "flops": 169869312,
+          "input_shapes": [
+            [
+              1,
+              512,
+              12,
+              12
+            ],
+            [
+              512,
+              512,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "stage4_unit1_conv3",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              512,
+              6,
+              6
+            ],
+            [
+              2048,
+              512,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              2048,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "stage4_unit1_sc",
+          "operator": "Conv",
+          "flops": 150994944,
+          "input_shapes": [
+            [
+              1,
+              1024,
+              12,
+              12
+            ],
+            [
+              2048,
+              1024,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              2048,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "stage4_unit2_conv1",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              2048,
+              6,
+              6
+            ],
+            [
+              512,
+              2048,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "stage4_unit2_conv2",
+          "operator": "Conv",
+          "flops": 169869312,
+          "input_shapes": [
+            [
+              1,
+              512,
+              6,
+              6
+            ],
+            [
+              512,
+              512,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "stage4_unit2_conv3",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              512,
+              6,
+              6
+            ],
+            [
+              2048,
+              512,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              2048,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "stage4_unit3_conv1",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              2048,
+              6,
+              6
+            ],
+            [
+              512,
+              2048,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "stage4_unit3_conv2",
+          "operator": "Conv",
+          "flops": 169869312,
+          "input_shapes": [
+            [
+              1,
+              512,
+              6,
+              6
+            ],
+            [
+              512,
+              512,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "stage4_unit3_conv3",
+          "operator": "Conv",
+          "flops": 75497472,
+          "input_shapes": [
+            [
+              1,
+              512,
+              6,
+              6
+            ],
+            [
+              2048,
+              512,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              2048,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "conv2",
+          "operator": "Conv",
+          "flops": 84934656,
+          "input_shapes": [
+            [
+              1,
+              2048,
+              6,
+              6
+            ],
+            [
+              256,
+              2048,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "node": "fc1",
+          "operator": "Gemm",
+          "flops": 15247872,
+          "input_shapes": [
+            [
+              1,
+              2304
+            ],
+            [
+              3309,
+              2304
+            ],
+            [
+              3309
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              3309
+            ]
+          ]
+        }
+      ],
+      "uncovered_node_types": {
+        "Identity": 1,
+        "BatchNormalization": 52,
+        "Relu": 51,
+        "MaxPool": 1,
+        "Add": 16,
+        "Flatten": 2
+      },
+      "unknown_supported_node_shapes": [],
+      "excluded": "Bias, activation, normalization, pooling/comparison, interpolation, decoding, NMS and other unlisted operators; initializer counts are not FLOPs"
+    },
+    "2d106det.onnx|{\"data\": [1, 3, 192, 192]}": {
+      "status": "partial_shape_analysis",
+      "convention": "1 MAC=2 FLOPs; theoretical arithmetic from actual input shapes, not ORT hardware counters",
+      "supported_ops_flops": 224469504,
+      "by_operator": {
+        "Conv": 224225280,
+        "Gemm": 244224
+      },
+      "covered_nodes": [
+        {
+          "node": "conv_1_conv2d",
+          "operator": "Conv",
+          "flops": 7962624,
+          "input_shapes": [
+            [
+              1,
+              3,
+              192,
+              192
+            ],
+            [
+              16,
+              3,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              16,
+              96,
+              96
+            ]
+          ]
+        },
+        {
+          "node": "conv_2_dw_conv2d",
+          "operator": "Conv",
+          "flops": 2654208,
+          "input_shapes": [
+            [
+              1,
+              16,
+              96,
+              96
+            ],
+            [
+              16,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              16,
+              96,
+              96
+            ]
+          ]
+        },
+        {
+          "node": "conv_2_conv2d",
+          "operator": "Conv",
+          "flops": 9437184,
+          "input_shapes": [
+            [
+              1,
+              16,
+              96,
+              96
+            ],
+            [
+              32,
+              16,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              32,
+              96,
+              96
+            ]
+          ]
+        },
+        {
+          "node": "conv_3_dw_conv2d",
+          "operator": "Conv",
+          "flops": 1327104,
+          "input_shapes": [
+            [
+              1,
+              32,
+              96,
+              96
+            ],
+            [
+              32,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              32,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "node": "conv_3_conv2d",
+          "operator": "Conv",
+          "flops": 9437184,
+          "input_shapes": [
+            [
+              1,
+              32,
+              48,
+              48
+            ],
+            [
+              64,
+              32,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "node": "conv_4_dw_conv2d",
+          "operator": "Conv",
+          "flops": 2654208,
+          "input_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ],
+            [
+              64,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "node": "conv_4_conv2d",
+          "operator": "Conv",
+          "flops": 18874368,
+          "input_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ],
+            [
+              64,
+              64,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "node": "conv_5_dw_conv2d",
+          "operator": "Conv",
+          "flops": 663552,
+          "input_shapes": [
+            [
+              1,
+              64,
+              48,
+              48
+            ],
+            [
+              64,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "conv_5_conv2d",
+          "operator": "Conv",
+          "flops": 9437184,
+          "input_shapes": [
+            [
+              1,
+              64,
+              24,
+              24
+            ],
+            [
+              128,
+              64,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "conv_6_dw_conv2d",
+          "operator": "Conv",
+          "flops": 1327104,
+          "input_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ],
+            [
+              128,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "conv_6_conv2d",
+          "operator": "Conv",
+          "flops": 18874368,
+          "input_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ],
+            [
+              128,
+              128,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "conv_7_dw_conv2d",
+          "operator": "Conv",
+          "flops": 331776,
+          "input_shapes": [
+            [
+              1,
+              128,
+              24,
+              24
+            ],
+            [
+              128,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "conv_7_conv2d",
+          "operator": "Conv",
+          "flops": 9437184,
+          "input_shapes": [
+            [
+              1,
+              128,
+              12,
+              12
+            ],
+            [
+              256,
+              128,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "conv_8_dw_conv2d",
+          "operator": "Conv",
+          "flops": 663552,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              256,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "conv_8_conv2d",
+          "operator": "Conv",
+          "flops": 18874368,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              256,
+              256,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "conv_9_dw_conv2d",
+          "operator": "Conv",
+          "flops": 663552,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              256,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "conv_9_conv2d",
+          "operator": "Conv",
+          "flops": 18874368,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              256,
+              256,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "conv_10_dw_conv2d",
+          "operator": "Conv",
+          "flops": 663552,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              256,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "conv_10_conv2d",
+          "operator": "Conv",
+          "flops": 18874368,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              256,
+              256,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "conv_11_dw_conv2d",
+          "operator": "Conv",
+          "flops": 663552,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              256,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "conv_11_conv2d",
+          "operator": "Conv",
+          "flops": 18874368,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              256,
+              256,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "conv_12_dw_conv2d",
+          "operator": "Conv",
+          "flops": 663552,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              256,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "conv_12_conv2d",
+          "operator": "Conv",
+          "flops": 18874368,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              256,
+              256,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "conv_13_dw_conv2d",
+          "operator": "Conv",
+          "flops": 165888,
+          "input_shapes": [
+            [
+              1,
+              256,
+              12,
+              12
+            ],
+            [
+              256,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "conv_13_conv2d",
+          "operator": "Conv",
+          "flops": 9437184,
+          "input_shapes": [
+            [
+              1,
+              256,
+              6,
+              6
+            ],
+            [
+              512,
+              256,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "conv_14_dw_conv2d",
+          "operator": "Conv",
+          "flops": 331776,
+          "input_shapes": [
+            [
+              1,
+              512,
+              6,
+              6
+            ],
+            [
+              512,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "conv_14_conv2d",
+          "operator": "Conv",
+          "flops": 18874368,
+          "input_shapes": [
+            [
+              1,
+              512,
+              6,
+              6
+            ],
+            [
+              512,
+              512,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "conv_15_conv2d",
+          "operator": "Conv",
+          "flops": 5308416,
+          "input_shapes": [
+            [
+              1,
+              512,
+              6,
+              6
+            ],
+            [
+              64,
+              512,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "node": "fc1",
+          "operator": "Gemm",
+          "flops": 244224,
+          "input_shapes": [
+            [
+              1,
+              576
+            ],
+            [
+              212,
+              576
+            ],
+            [
+              212
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              212
+            ]
+          ]
+        }
+      ],
+      "uncovered_node_types": {
+        "Sub": 1,
+        "Mul": 1,
+        "BatchNormalization": 28,
+        "PRelu": 28,
+        "Flatten": 2
+      },
+      "unknown_supported_node_shapes": [],
+      "excluded": "Bias, activation, normalization, pooling/comparison, interpolation, decoding, NMS and other unlisted operators; initializer counts are not FLOPs"
+    },
+    "genderage.onnx|{\"data\": [1, 3, 96, 96]}": {
+      "status": "partial_shape_analysis",
+      "convention": "1 MAC=2 FLOPs; theoretical arithmetic from actual input shapes, not ORT hardware counters",
+      "supported_ops_flops": 18728448,
+      "by_operator": {
+        "Conv": 18726912,
+        "Gemm": 1536
+      },
+      "covered_nodes": [
+        {
+          "node": "conv_1_conv2d",
+          "operator": "Conv",
+          "flops": 1990656,
+          "input_shapes": [
+            [
+              1,
+              3,
+              96,
+              96
+            ],
+            [
+              16,
+              3,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              16,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "node": "conv_2_dw_conv2d",
+          "operator": "Conv",
+          "flops": 663552,
+          "input_shapes": [
+            [
+              1,
+              16,
+              48,
+              48
+            ],
+            [
+              16,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              16,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "node": "conv_2_conv2d",
+          "operator": "Conv",
+          "flops": 1179648,
+          "input_shapes": [
+            [
+              1,
+              16,
+              48,
+              48
+            ],
+            [
+              16,
+              16,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              16,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "node": "conv_3_dw_conv2d",
+          "operator": "Conv",
+          "flops": 165888,
+          "input_shapes": [
+            [
+              1,
+              16,
+              48,
+              48
+            ],
+            [
+              16,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              16,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "conv_3_conv2d",
+          "operator": "Conv",
+          "flops": 589824,
+          "input_shapes": [
+            [
+              1,
+              16,
+              24,
+              24
+            ],
+            [
+              32,
+              16,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              32,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "conv_4_dw_conv2d",
+          "operator": "Conv",
+          "flops": 331776,
+          "input_shapes": [
+            [
+              1,
+              32,
+              24,
+              24
+            ],
+            [
+              32,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              32,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "conv_4_conv2d",
+          "operator": "Conv",
+          "flops": 1179648,
+          "input_shapes": [
+            [
+              1,
+              32,
+              24,
+              24
+            ],
+            [
+              32,
+              32,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              32,
+              24,
+              24
+            ]
+          ]
+        },
+        {
+          "node": "conv_5_dw_conv2d",
+          "operator": "Conv",
+          "flops": 82944,
+          "input_shapes": [
+            [
+              1,
+              32,
+              24,
+              24
+            ],
+            [
+              32,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              32,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "conv_5_conv2d",
+          "operator": "Conv",
+          "flops": 589824,
+          "input_shapes": [
+            [
+              1,
+              32,
+              12,
+              12
+            ],
+            [
+              64,
+              32,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "conv_6_dw_conv2d",
+          "operator": "Conv",
+          "flops": 165888,
+          "input_shapes": [
+            [
+              1,
+              64,
+              12,
+              12
+            ],
+            [
+              64,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "conv_6_conv2d",
+          "operator": "Conv",
+          "flops": 1179648,
+          "input_shapes": [
+            [
+              1,
+              64,
+              12,
+              12
+            ],
+            [
+              64,
+              64,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "node": "conv_7_dw_conv2d",
+          "operator": "Conv",
+          "flops": 41472,
+          "input_shapes": [
+            [
+              1,
+              64,
+              12,
+              12
+            ],
+            [
+              64,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "conv_7_conv2d",
+          "operator": "Conv",
+          "flops": 589824,
+          "input_shapes": [
+            [
+              1,
+              64,
+              6,
+              6
+            ],
+            [
+              128,
+              64,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "conv_8_dw_conv2d",
+          "operator": "Conv",
+          "flops": 82944,
+          "input_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ],
+            [
+              128,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "conv_8_conv2d",
+          "operator": "Conv",
+          "flops": 1179648,
+          "input_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ],
+            [
+              128,
+              128,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "conv_9_dw_conv2d",
+          "operator": "Conv",
+          "flops": 82944,
+          "input_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ],
+            [
+              128,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "conv_9_conv2d",
+          "operator": "Conv",
+          "flops": 1179648,
+          "input_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ],
+            [
+              128,
+              128,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "conv_10_dw_conv2d",
+          "operator": "Conv",
+          "flops": 82944,
+          "input_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ],
+            [
+              128,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "conv_10_conv2d",
+          "operator": "Conv",
+          "flops": 1179648,
+          "input_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ],
+            [
+              128,
+              128,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "conv_11_dw_conv2d",
+          "operator": "Conv",
+          "flops": 82944,
+          "input_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ],
+            [
+              128,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "conv_11_conv2d",
+          "operator": "Conv",
+          "flops": 1179648,
+          "input_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ],
+            [
+              128,
+              128,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "conv_12_dw_conv2d",
+          "operator": "Conv",
+          "flops": 82944,
+          "input_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ],
+            [
+              128,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "conv_12_conv2d",
+          "operator": "Conv",
+          "flops": 1179648,
+          "input_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ],
+            [
+              128,
+              128,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "node": "conv_13_dw_t0_conv2d",
+          "operator": "Conv",
+          "flops": 20736,
+          "input_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ],
+            [
+              128,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "node": "conv_13_t0_conv2d",
+          "operator": "Conv",
+          "flops": 589824,
+          "input_shapes": [
+            [
+              1,
+              128,
+              3,
+              3
+            ],
+            [
+              256,
+              128,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "node": "conv_14_dw_t0_conv2d",
+          "operator": "Conv",
+          "flops": 41472,
+          "input_shapes": [
+            [
+              1,
+              256,
+              3,
+              3
+            ],
+            [
+              256,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "node": "conv_14_t0_conv2d",
+          "operator": "Conv",
+          "flops": 1179648,
+          "input_shapes": [
+            [
+              1,
+              256,
+              3,
+              3
+            ],
+            [
+              256,
+              256,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "node": "fullyconnected0",
+          "operator": "Gemm",
+          "flops": 1024,
+          "input_shapes": [
+            [
+              1,
+              256
+            ],
+            [
+              2,
+              256
+            ],
+            [
+              2
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "node": "conv_13_dw_t1_conv2d",
+          "operator": "Conv",
+          "flops": 20736,
+          "input_shapes": [
+            [
+              1,
+              128,
+              6,
+              6
+            ],
+            [
+              128,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "node": "conv_13_t1_conv2d",
+          "operator": "Conv",
+          "flops": 589824,
+          "input_shapes": [
+            [
+              1,
+              128,
+              3,
+              3
+            ],
+            [
+              256,
+              128,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "node": "conv_14_dw_t1_conv2d",
+          "operator": "Conv",
+          "flops": 41472,
+          "input_shapes": [
+            [
+              1,
+              256,
+              3,
+              3
+            ],
+            [
+              256,
+              1,
+              3,
+              3
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "node": "conv_14_t1_conv2d",
+          "operator": "Conv",
+          "flops": 1179648,
+          "input_shapes": [
+            [
+              1,
+              256,
+              3,
+              3
+            ],
+            [
+              256,
+              256,
+              1,
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "node": "fullyconnected1",
+          "operator": "Gemm",
+          "flops": 512,
+          "input_shapes": [
+            [
+              1,
+              256
+            ],
+            [
+              1,
+              256
+            ],
+            [
+              1
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "uncovered_node_types": {
+        "Sub": 1,
+        "Mul": 1,
+        "BatchNormalization": 31,
+        "Relu": 31,
+        "GlobalAveragePool": 2,
+        "Flatten": 2,
+        "Concat": 1
+      },
+      "unknown_supported_node_shapes": [],
+      "excluded": "Bias, activation, normalization, pooling/comparison, interpolation, decoding, NMS and other unlisted operators; initializer counts are not FLOPs"
+    },
+    "w600k_r50.onnx|{\"input.1\": [1, 3, 112, 112]}": {
+      "status": "partial_shape_analysis",
+      "convention": "1 MAC=2 FLOPs; theoretical arithmetic from actual input shapes, not ORT hardware counters",
+      "supported_ops_flops": 12618661888,
+      "by_operator": {
+        "Conv": 12592971776,
+        "Gemm": 25690112
+      },
+      "covered_nodes": [
+        {
+          "node": "Conv_0",
+          "operator": "Conv",
+          "flops": 43352064,
+          "input_shapes": [
+            [
+              1,
+              3,
+              112,
+              112
+            ],
+            [
+              64,
+              3,
+              3,
+              3
+            ],
+            [
+              64
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              112,
+              112
+            ]
+          ]
+        },
+        {
+          "node": "Conv_3",
+          "operator": "Conv",
+          "flops": 924844032,
+          "input_shapes": [
+            [
+              1,
+              64,
+              112,
+              112
+            ],
+            [
+              64,
+              64,
+              3,
+              3
+            ],
+            [
+              64
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              112,
+              112
+            ]
+          ]
+        },
+        {
+          "node": "Conv_5",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              64,
+              112,
+              112
+            ],
+            [
+              64,
+              64,
+              3,
+              3
+            ],
+            [
+              64
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              56,
+              56
+            ]
+          ]
+        },
+        {
+          "node": "Conv_6",
+          "operator": "Conv",
+          "flops": 25690112,
+          "input_shapes": [
+            [
+              1,
+              64,
+              112,
+              112
+            ],
+            [
+              64,
+              64,
+              1,
+              1
+            ],
+            [
+              64
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              56,
+              56
+            ]
+          ]
+        },
+        {
+          "node": "Conv_9",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              64,
+              56,
+              56
+            ],
+            [
+              64,
+              64,
+              3,
+              3
+            ],
+            [
+              64
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              56,
+              56
+            ]
+          ]
+        },
+        {
+          "node": "Conv_11",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              64,
+              56,
+              56
+            ],
+            [
+              64,
+              64,
+              3,
+              3
+            ],
+            [
+              64
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              56,
+              56
+            ]
+          ]
+        },
+        {
+          "node": "Conv_14",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              64,
+              56,
+              56
+            ],
+            [
+              64,
+              64,
+              3,
+              3
+            ],
+            [
+              64
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              56,
+              56
+            ]
+          ]
+        },
+        {
+          "node": "Conv_16",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              64,
+              56,
+              56
+            ],
+            [
+              64,
+              64,
+              3,
+              3
+            ],
+            [
+              64
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              64,
+              56,
+              56
+            ]
+          ]
+        },
+        {
+          "node": "Conv_19",
+          "operator": "Conv",
+          "flops": 462422016,
+          "input_shapes": [
+            [
+              1,
+              64,
+              56,
+              56
+            ],
+            [
+              128,
+              64,
+              3,
+              3
+            ],
+            [
+              128
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              56,
+              56
+            ]
+          ]
+        },
+        {
+          "node": "Conv_21",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              128,
+              56,
+              56
+            ],
+            [
+              128,
+              128,
+              3,
+              3
+            ],
+            [
+              128
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              28,
+              28
+            ]
+          ]
+        },
+        {
+          "node": "Conv_22",
+          "operator": "Conv",
+          "flops": 12845056,
+          "input_shapes": [
+            [
+              1,
+              64,
+              56,
+              56
+            ],
+            [
+              128,
+              64,
+              1,
+              1
+            ],
+            [
+              128
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              28,
+              28
+            ]
+          ]
+        },
+        {
+          "node": "Conv_25",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              128,
+              28,
+              28
+            ],
+            [
+              128,
+              128,
+              3,
+              3
+            ],
+            [
+              128
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              28,
+              28
+            ]
+          ]
+        },
+        {
+          "node": "Conv_27",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              128,
+              28,
+              28
+            ],
+            [
+              128,
+              128,
+              3,
+              3
+            ],
+            [
+              128
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              28,
+              28
+            ]
+          ]
+        },
+        {
+          "node": "Conv_30",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              128,
+              28,
+              28
+            ],
+            [
+              128,
+              128,
+              3,
+              3
+            ],
+            [
+              128
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              28,
+              28
+            ]
+          ]
+        },
+        {
+          "node": "Conv_32",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              128,
+              28,
+              28
+            ],
+            [
+              128,
+              128,
+              3,
+              3
+            ],
+            [
+              128
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              28,
+              28
+            ]
+          ]
+        },
+        {
+          "node": "Conv_35",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              128,
+              28,
+              28
+            ],
+            [
+              128,
+              128,
+              3,
+              3
+            ],
+            [
+              128
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              28,
+              28
+            ]
+          ]
+        },
+        {
+          "node": "Conv_37",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              128,
+              28,
+              28
+            ],
+            [
+              128,
+              128,
+              3,
+              3
+            ],
+            [
+              128
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              128,
+              28,
+              28
+            ]
+          ]
+        },
+        {
+          "node": "Conv_40",
+          "operator": "Conv",
+          "flops": 462422016,
+          "input_shapes": [
+            [
+              1,
+              128,
+              28,
+              28
+            ],
+            [
+              256,
+              128,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              28,
+              28
+            ]
+          ]
+        },
+        {
+          "node": "Conv_42",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              28,
+              28
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_43",
+          "operator": "Conv",
+          "flops": 12845056,
+          "input_shapes": [
+            [
+              1,
+              128,
+              28,
+              28
+            ],
+            [
+              256,
+              128,
+              1,
+              1
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_46",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_48",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_51",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_53",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_56",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_58",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_61",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_63",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_66",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_68",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_71",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_73",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_76",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_78",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_81",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_83",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_86",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_88",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_91",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_93",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_96",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_98",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_101",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_103",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_106",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_108",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              256,
+              256,
+              3,
+              3
+            ],
+            [
+              256
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_111",
+          "operator": "Conv",
+          "flops": 462422016,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              512,
+              256,
+              3,
+              3
+            ],
+            [
+              512
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              14,
+              14
+            ]
+          ]
+        },
+        {
+          "node": "Conv_113",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              512,
+              14,
+              14
+            ],
+            [
+              512,
+              512,
+              3,
+              3
+            ],
+            [
+              512
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              7,
+              7
+            ]
+          ]
+        },
+        {
+          "node": "Conv_114",
+          "operator": "Conv",
+          "flops": 12845056,
+          "input_shapes": [
+            [
+              1,
+              256,
+              14,
+              14
+            ],
+            [
+              512,
+              256,
+              1,
+              1
+            ],
+            [
+              512
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              7,
+              7
+            ]
+          ]
+        },
+        {
+          "node": "Conv_117",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              512,
+              7,
+              7
+            ],
+            [
+              512,
+              512,
+              3,
+              3
+            ],
+            [
+              512
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              7,
+              7
+            ]
+          ]
+        },
+        {
+          "node": "Conv_119",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              512,
+              7,
+              7
+            ],
+            [
+              512,
+              512,
+              3,
+              3
+            ],
+            [
+              512
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              7,
+              7
+            ]
+          ]
+        },
+        {
+          "node": "Conv_122",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              512,
+              7,
+              7
+            ],
+            [
+              512,
+              512,
+              3,
+              3
+            ],
+            [
+              512
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              7,
+              7
+            ]
+          ]
+        },
+        {
+          "node": "Conv_124",
+          "operator": "Conv",
+          "flops": 231211008,
+          "input_shapes": [
+            [
+              1,
+              512,
+              7,
+              7
+            ],
+            [
+              512,
+              512,
+              3,
+              3
+            ],
+            [
+              512
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512,
+              7,
+              7
+            ]
+          ]
+        },
+        {
+          "node": "Gemm_128",
+          "operator": "Gemm",
+          "flops": 25690112,
+          "input_shapes": [
+            [
+              1,
+              25088
+            ],
+            [
+              512,
+              25088
+            ],
+            [
+              512
+            ]
+          ],
+          "output_shapes": [
+            [
+              1,
+              512
+            ]
+          ]
+        }
+      ],
+      "uncovered_node_types": {
+        "PRelu": 25,
+        "BatchNormalization": 26,
+        "Add": 24,
+        "Flatten": 1
+      },
+      "unknown_supported_node_shapes": [],
+      "excluded": "Bias, activation, normalization, pooling/comparison, interpolation, decoding, NMS and other unlisted operators; initializer counts are not FLOPs"
+    }
+  },
+  "actual_formal_counts": [
+    {
+      "video": "796",
+      "role": "detection",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/det_10g.onnx",
+      "actual_call_count": 18017,
+      "actual_feed_shapes": {
+        "input.1": [
+          1,
+          3,
+          640,
+          640
+        ]
+      },
+      "per_call_supported_ops_flops": 23028377600,
+      "cumulative_supported_ops_flops": 414902279219200,
+      "analysis_key": "det_10g.onnx|{\"input.1\": [1, 3, 640, 640]}"
+    },
+    {
+      "video": "796",
+      "role": "landmark_3d_68",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/1k3d68.onnx",
+      "actual_call_count": 18965,
+      "actual_feed_shapes": {
+        "data": [
+          1,
+          3,
+          192,
+          192
+        ]
+      },
+      "per_call_supported_ops_flops": 6105770496,
+      "cumulative_supported_ops_flops": 115795937456640,
+      "analysis_key": "1k3d68.onnx|{\"data\": [1, 3, 192, 192]}"
+    },
+    {
+      "video": "796",
+      "role": "landmark_2d_106",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/2d106det.onnx",
+      "actual_call_count": 18965,
+      "actual_feed_shapes": {
+        "data": [
+          1,
+          3,
+          192,
+          192
+        ]
+      },
+      "per_call_supported_ops_flops": 224469504,
+      "cumulative_supported_ops_flops": 4257064143360,
+      "analysis_key": "2d106det.onnx|{\"data\": [1, 3, 192, 192]}"
+    },
+    {
+      "video": "796",
+      "role": "genderage",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/genderage.onnx",
+      "actual_call_count": 18965,
+      "actual_feed_shapes": {
+        "data": [
+          1,
+          3,
+          96,
+          96
+        ]
+      },
+      "per_call_supported_ops_flops": 18728448,
+      "cumulative_supported_ops_flops": 355185016320,
+      "analysis_key": "genderage.onnx|{\"data\": [1, 3, 96, 96]}"
+    },
+    {
+      "video": "796",
+      "role": "recognition",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/w600k_r50.onnx",
+      "actual_call_count": 18965,
+      "actual_feed_shapes": {
+        "input.1": [
+          1,
+          3,
+          112,
+          112
+        ]
+      },
+      "per_call_supported_ops_flops": 12618661888,
+      "cumulative_supported_ops_flops": 239312922705920,
+      "analysis_key": "w600k_r50.onnx|{\"input.1\": [1, 3, 112, 112]}"
+    },
+    {
+      "video": "830",
+      "role": "detection",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/det_10g.onnx",
+      "actual_call_count": 17786,
+      "actual_feed_shapes": {
+        "input.1": [
+          1,
+          3,
+          640,
+          640
+        ]
+      },
+      "per_call_supported_ops_flops": 23028377600,
+      "cumulative_supported_ops_flops": 409582723993600,
+      "analysis_key": "det_10g.onnx|{\"input.1\": [1, 3, 640, 640]}"
+    },
+    {
+      "video": "830",
+      "role": "landmark_3d_68",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/1k3d68.onnx",
+      "actual_call_count": 9510,
+      "actual_feed_shapes": {
+        "data": [
+          1,
+          3,
+          192,
+          192
+        ]
+      },
+      "per_call_supported_ops_flops": 6105770496,
+      "cumulative_supported_ops_flops": 58065877416960,
+      "analysis_key": "1k3d68.onnx|{\"data\": [1, 3, 192, 192]}"
+    },
+    {
+      "video": "830",
+      "role": "landmark_2d_106",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/2d106det.onnx",
+      "actual_call_count": 9510,
+      "actual_feed_shapes": {
+        "data": [
+          1,
+          3,
+          192,
+          192
+        ]
+      },
+      "per_call_supported_ops_flops": 224469504,
+      "cumulative_supported_ops_flops": 2134704983040,
+      "analysis_key": "2d106det.onnx|{\"data\": [1, 3, 192, 192]}"
+    },
+    {
+      "video": "830",
+      "role": "genderage",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/genderage.onnx",
+      "actual_call_count": 9510,
+      "actual_feed_shapes": {
+        "data": [
+          1,
+          3,
+          96,
+          96
+        ]
+      },
+      "per_call_supported_ops_flops": 18728448,
+      "cumulative_supported_ops_flops": 178107540480,
+      "analysis_key": "genderage.onnx|{\"data\": [1, 3, 96, 96]}"
+    },
+    {
+      "video": "830",
+      "role": "recognition",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/w600k_r50.onnx",
+      "actual_call_count": 9510,
+      "actual_feed_shapes": {
+        "input.1": [
+          1,
+          3,
+          112,
+          112
+        ]
+      },
+      "per_call_supported_ops_flops": 12618661888,
+      "cumulative_supported_ops_flops": 120003474554880,
+      "analysis_key": "w600k_r50.onnx|{\"input.1\": [1, 3, 112, 112]}"
+    },
+    {
+      "video": "lvbench",
+      "role": "detection",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/det_10g.onnx",
+      "actual_call_count": 16573,
+      "actual_feed_shapes": {
+        "input.1": [
+          1,
+          3,
+          640,
+          640
+        ]
+      },
+      "per_call_supported_ops_flops": 23028377600,
+      "cumulative_supported_ops_flops": 381649301964800,
+      "analysis_key": "det_10g.onnx|{\"input.1\": [1, 3, 640, 640]}"
+    },
+    {
+      "video": "lvbench",
+      "role": "landmark_3d_68",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/1k3d68.onnx",
+      "actual_call_count": 37369,
+      "actual_feed_shapes": {
+        "data": [
+          1,
+          3,
+          192,
+          192
+        ]
+      },
+      "per_call_supported_ops_flops": 6105770496,
+      "cumulative_supported_ops_flops": 228166537665024,
+      "analysis_key": "1k3d68.onnx|{\"data\": [1, 3, 192, 192]}"
+    },
+    {
+      "video": "lvbench",
+      "role": "landmark_2d_106",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/2d106det.onnx",
+      "actual_call_count": 37369,
+      "actual_feed_shapes": {
+        "data": [
+          1,
+          3,
+          192,
+          192
+        ]
+      },
+      "per_call_supported_ops_flops": 224469504,
+      "cumulative_supported_ops_flops": 8388200894976,
+      "analysis_key": "2d106det.onnx|{\"data\": [1, 3, 192, 192]}"
+    },
+    {
+      "video": "lvbench",
+      "role": "genderage",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/genderage.onnx",
+      "actual_call_count": 37369,
+      "actual_feed_shapes": {
+        "data": [
+          1,
+          3,
+          96,
+          96
+        ]
+      },
+      "per_call_supported_ops_flops": 18728448,
+      "cumulative_supported_ops_flops": 699863373312,
+      "analysis_key": "genderage.onnx|{\"data\": [1, 3, 96, 96]}"
+    },
+    {
+      "video": "lvbench",
+      "role": "recognition",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/w600k_r50.onnx",
+      "actual_call_count": 37369,
+      "actual_feed_shapes": {
+        "input.1": [
+          1,
+          3,
+          112,
+          112
+        ]
+      },
+      "per_call_supported_ops_flops": 12618661888,
+      "cumulative_supported_ops_flops": 471546776092672,
+      "analysis_key": "w600k_r50.onnx|{\"input.1\": [1, 3, 112, 112]}"
+    },
+    {
+      "video": "shawshank",
+      "role": "detection",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/det_10g.onnx",
+      "actual_call_count": 43048,
+      "actual_feed_shapes": {
+        "input.1": [
+          1,
+          3,
+          640,
+          640
+        ]
+      },
+      "per_call_supported_ops_flops": 23028377600,
+      "cumulative_supported_ops_flops": 991325598924800,
+      "analysis_key": "det_10g.onnx|{\"input.1\": [1, 3, 640, 640]}"
+    },
+    {
+      "video": "shawshank",
+      "role": "landmark_3d_68",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/1k3d68.onnx",
+      "actual_call_count": 83240,
+      "actual_feed_shapes": {
+        "data": [
+          1,
+          3,
+          192,
+          192
+        ]
+      },
+      "per_call_supported_ops_flops": 6105770496,
+      "cumulative_supported_ops_flops": 508244336087040,
+      "analysis_key": "1k3d68.onnx|{\"data\": [1, 3, 192, 192]}"
+    },
+    {
+      "video": "shawshank",
+      "role": "landmark_2d_106",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/2d106det.onnx",
+      "actual_call_count": 83240,
+      "actual_feed_shapes": {
+        "data": [
+          1,
+          3,
+          192,
+          192
+        ]
+      },
+      "per_call_supported_ops_flops": 224469504,
+      "cumulative_supported_ops_flops": 18684841512960,
+      "analysis_key": "2d106det.onnx|{\"data\": [1, 3, 192, 192]}"
+    },
+    {
+      "video": "shawshank",
+      "role": "genderage",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/genderage.onnx",
+      "actual_call_count": 83240,
+      "actual_feed_shapes": {
+        "data": [
+          1,
+          3,
+          96,
+          96
+        ]
+      },
+      "per_call_supported_ops_flops": 18728448,
+      "cumulative_supported_ops_flops": 1558956011520,
+      "analysis_key": "genderage.onnx|{\"data\": [1, 3, 96, 96]}"
+    },
+    {
+      "video": "shawshank",
+      "role": "recognition",
+      "model": "/NVME2/liangh/models/insightface/models/buffalo_l/w600k_r50.onnx",
+      "actual_call_count": 83240,
+      "actual_feed_shapes": {
+        "input.1": [
+          1,
+          3,
+          112,
+          112
+        ]
+      },
+      "per_call_supported_ops_flops": 12618661888,
+      "cumulative_supported_ops_flops": 1050377415557120,
+      "analysis_key": "w600k_r50.onnx|{\"input.1\": [1, 3, 112, 112]}"
+    }
+  ],
+  "scope": "Only supported theoretical ONNX operators multiplied by actual formal ORT call counts; not complete face pipeline or whole-system FLOPs"
+}

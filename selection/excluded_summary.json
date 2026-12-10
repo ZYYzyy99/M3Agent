@@ -1,0 +1,152 @@
+{
+  "excluded_files": 2985,
+  "excluded_bytes": 2041537929,
+  "categories": {
+    "文档副本": {
+      "files": 2,
+      "bytes": 78951
+    },
+    "临时运行/暂停检查点": {
+      "files": 2,
+      "bytes": 5189
+    },
+    "本地草稿、旧版或一次性文档整理脚本": {
+      "files": 45,
+      "bytes": 304643
+    },
+    "原始证据压缩包（仓库不重复存）": {
+      "files": 1,
+      "bytes": 92745635
+    },
+    "重复导出或非必要运行状态文件": {
+      "files": 786,
+      "bytes": 6133366
+    },
+    "Python字节码缓存": {
+      "files": 41,
+      "bytes": 466228
+    },
+    "原始逐进程/合并事件、资源采样日志": {
+      "files": 95,
+      "bytes": 1905708040
+    },
+    "过程日志（保留结果与错误边界说明）": {
+      "files": 99,
+      "bytes": 11857385
+    },
+    "其余片段中间缓存（每视频只保留首片段样例）": {
+      "files": 1893,
+      "bytes": 22191553
+    },
+    "历史工作区完整diff（与来源快照重复）": {
+      "files": 1,
+      "bytes": 51550
+    },
+    "服务器旧报告副本（采用本地最新主报告）": {
+      "files": 20,
+      "bytes": 1995389
+    }
+  },
+  "largest_excluded": [
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/events.jsonl",
+      "bytes": 496240624,
+      "reason": "原始逐进程/合并事件、资源采样日志"
+    },
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/events.3527973.jsonl",
+      "bytes": 424806614,
+      "reason": "原始逐进程/合并事件、资源采样日志"
+    },
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/events.jsonl",
+      "bytes": 214458853,
+      "reason": "原始逐进程/合并事件、资源采样日志"
+    },
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/events.3150325.jsonl",
+      "bytes": 185565800,
+      "reason": "原始逐进程/合并事件、资源采样日志"
+    },
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-796/run-001/events.jsonl",
+      "bytes": 140923555,
+      "reason": "原始逐进程/合并事件、资源采样日志"
+    },
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-796/run-001/events.2561125.jsonl",
+      "bytes": 114113333,
+      "reason": "原始逐进程/合并事件、资源采样日志"
+    },
+    {
+      "path": "sources/evidence-export.tar.gz",
+      "bytes": 92745635,
+      "reason": "原始证据压缩包（仓库不重复存）"
+    },
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-830/run-001/events.jsonl",
+      "bytes": 92021471,
+      "reason": "原始逐进程/合并事件、资源采样日志"
+    },
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-830/run-001/events.2886094.jsonl",
+      "bytes": 71850633,
+      "reason": "原始逐进程/合并事件、资源采样日志"
+    },
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/events.3776905.jsonl",
+      "bytes": 44977948,
+      "reason": "原始逐进程/合并事件、资源采样日志"
+    },
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-796/run-001/events.2656800.jsonl",
+      "bytes": 20150553,
+      "reason": "原始逐进程/合并事件、资源采样日志"
+    },
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/events.3261310.jsonl",
+      "bytes": 19602854,
+      "reason": "原始逐进程/合并事件、资源采样日志"
+    },
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-830/run-001/events.2949863.jsonl",
+      "bytes": 16625700,
+      "reason": "原始逐进程/合并事件、资源采样日志"
+    },
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/events.168465.jsonl",
+      "bytes": 14446143,
+      "reason": "原始逐进程/合并事件、资源采样日志"
+    },
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/events.3528438.jsonl",
+      "bytes": 7324666,
+      "reason": "原始逐进程/合并事件、资源采样日志"
+    },
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/resources.jsonl",
+      "bytes": 6215765,
+      "reason": "原始逐进程/合并事件、资源采样日志"
+    },
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-shawshank/run-001/preprocess.7e78963c8d57433999e1f4ca513ab4bb.log",
+      "bytes": 4547476,
+      "reason": "过程日志（保留结果与错误边界说明）"
+    },
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/events.3457010.jsonl",
+      "bytes": 4108491,
+      "reason": "原始逐进程/合并事件、资源采样日志"
+    },
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-796/run-001/events.2561604.jsonl",
+      "bytes": 3611768,
+      "reason": "原始逐进程/合并事件、资源采样日志"
+    },
+    {
+      "path": "sources/server_snapshot/output/experiment_results/m3-rebench-20261206-lvbench/run-001/events.3150816.jsonl",
+      "bytes": 3174920,
+      "reason": "原始逐进程/合并事件、资源采样日志"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "lvbench-5068",
+  "type": "mcq",
+  "prompt": "What can we know about Brittany?\n(A) She has an Irresponsible husband\n(B) She's Jason's girlfriend\n(C) She's Tacara's sister\n(D) She's close to her sister\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D.",
+  "options": null,
+  "reference": {
+    "answer": "C"
+  },
+  "time_reference": "01:36-02:52",
+  "answer": "C",
+  "predicted": "C",
+  "result_valid": true,
+  "correct": true,
+  "grade_status": "automatic_option_comparison",
+  "trace": {
+    "status": "answered",
+    "question": "What can we know about Brittany?\n(A) She has an Irresponsible husband\n(B) She's Jason's girlfriend\n(C) She's Tacara's sister\n(D) She's close to her sister\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D.",
+    "answer": "C",
+    "trace": [
+      {
+        "round": 1,
+        "action": "Search",
+        "content": "What are Brittany's relationships and family in the video?",
+        "retrieved_memories": {
+          "CLIP_0": [
+            "<character_1> sits at a desk in a studio with a red brick wall and a large 'm' logo.",
+            "<character_1> wears a black zip-up sweater.",
+            "<character_1> gestures with their hands while speaking.",
+            "<character_1> says, 'This is Takara.'",
+            "<character_1> sits in a beige chair, wearing a red and pink plaid shirt.",
+            "<character_1> says, 'Now Takara was here six months ago to reveal a painful secret to her boyfriend Jason and her sister Brittany.'",
+            "A split-screen shows <character_1> and a man in a light blue shirt sitting on a bench in the studio audience.",
+            "<character_1> says, 'Take a look at her last appearance.'",
+            "<character_1>, wearing a gray top and silver hoop earrings, sits on a white couch in a black-and-white clip.",
+            "<character_1> says, 'When we first met Takara, she was overcome with emotion and desperate to get the truth out.'",
+            "<character_1> appears tearful and is wearing a light gray top with a silver chain necklace.",
+            "<character_1> says, 'My sister Brittany means a lot to me. I've been keeping this secret for a year, and it's really hurting me.'",
+            "<character_1> continues, 'I know these things are going to hurt my sister.'",
+            "<character_1> says, 'I've been sleeping with Raymond for a year.'",
+            "A split-screen shows <character_1> on the left and a woman with similar features on the right.",
+            "The woman on the right wears a black top.",
+            "<character_1>, now with a pink background, cries and covers her face with her hands.",
+            "<character_1> says, 'Tell her the rest of the secret.'",
+            "<character_1> is a talk show host.",
+            "<character_1> is named Takara.",
+            "<character_1> is emotionally expressive.",
+            "<character_1> is in a complex family situation involving her sister, boyfriend, and child.",
+            "<character_1> acts as a narrator, providing context and information about the situation.",
+            "The man in the light blue shirt is likely Takara's boyfriend, Jason.",
+            "The woman with similar features to Takara is likely her sister, Brittany.",
+            "Takara's relationship with Raymond is marked by deception and emotional turmoil.",
+            "Takara's relationship with her sister Brittany is strained due to Takara's secret.",
+            "The interaction between Takara and her sister Brittany is characterized by a lack of open communication and emotional support.",
+            "The video presents a recurring family drama involving a secret pregnancy and its impact on relationships.",
+            "The narrative unfolds through a flashback, revisiting a past conflict and its emotional consequences.",
+            "The overall tone is emotionally charged, focusing on the pain and vulnerability of the individuals involved.",
+            "The video's structure creates a sense of anticipation, building towards the revelation of the secret and its impact on the family dynamic.",
+            "The video likely comes from a daytime talk show, focusing on personal stories and relationship advice.",
+            "The show uses a studio audience and archival footage to enhance the narrative and emotional impact.",
+            "The format of the show involves <character_1> acting as a narrator, providing context and guiding the discussion.",
+            "The show aims to evoke empathy and emotional responses from viewers by showcasing personal struggles and family dynamics.",
+            "The use of black and white archival footage is a common technique in talk shows to emphasize emotional moments or past conflicts."
+          ],
+          "CLIP_3": [
+            "<character_1> sits in a beige armchair, wearing a black zip-up jacket.",
+            "A woman in a red and black plaid shirt sits next to <character_1>.",
+            "Behind them, a brick wall backdrop features a large window and a screen.",
+            "The screen displays <character_0> and <character_1>.",
+            "<character_1> introduces <character_0> and <character_1> as Raymond and Jason.",
+            "<character_1> mentions that everyone has taken a paternity test, with results to be revealed later.",
+            "<character_1> introduces the woman in the red and black plaid shirt as Brittany.",
+            "<character_1>, wearing glasses and a purple striped shirt, is shown in the audience.",
+            "<character_1> asks <character_1> if there's any possibility of getting closer to <character_0> and <character_1>.",
+            "<character_1> says they have been working on their relationship before, and told her they could try to get back together, but she still isn't ready to trust her.",
+            "<character_1>'s name is Brittney.",
+            "<character_1> is Tacara's sister.",
+            "<character_1> is hurt by her sister's relationship with <character_0> and <character_1>.",
+            "<character_0>'s name is Raymond.",
+            "<character_1>'s name is Jason.",
+            "<character_0> and <character_1> are cousins.",
+            "<character_1> facilitates the conversation and guides the discussion.",
+            "A strained relationship exists between <character_1> and <character_1> due to <character_1>'s sister's relationship with <character_0> and <character_1>.",
+            "<character_0> and <character_1> appear to be seeking reconciliation with <character_1> and <character_1>.",
+            "The scene centers on a paternity test reveal, creating suspense and anticipation.",
+            "The narrative unfolds through a structured sequence: introduction of participants, background information, and a direct question prompting emotional response.",
+            "The overall tone is emotionally charged, balancing anticipation with underlying tension and vulnerability.",
+            "The scene's dynamics are influenced by past relationships and trust issues, impacting the potential for reconciliation.",
+            "The show likely belongs to the reality TV genre, focusing on interpersonal relationships and dramatic reveals.",
+            "The show uses a common reality TV trope of bringing in family members to address relationship issues.",
+            "Paternity tests are a common tool in reality TV for resolving relationship disputes and revealing hidden truths.",
+            "The show's format involves pre-recorded segments with audience reactions, typical of a talk show or reality TV program.",
+            "The host, <character_1>, plays a crucial role in guiding the conversation and eliciting emotional responses from the participants and audience.",
+            "The audience's presence contributes to the overall atmosphere and emotional intensity of the show, as seen in their reactions.",
+            "The show's title, 'Is My Sister's Fiance or My Ex My Baby's Father?', reflects a common family conflict involving infidelity and trust."
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "action": "Answer",
+        "content": "C"
+      }
+    ],
+    "conversations": [
+      {
+        "role": "system",
+        "content": "You are given a question and some relevant knowledge. Your task is to reason about whether the provided knowledge is sufficient to answer the question. If it is sufficient, output [Answer] followed by the answer. If it is not sufficient, output [Search] and generate a query that will be encoded into embeddings for a vector similarity search. The query will help retrieve additional information from a memory bank.\n\nQuestion: What can we know about Brittany?\n(A) She has an Irresponsible husband\n(B) She's Jason's girlfriend\n(C) She's Tacara's sister\n(D) She's close to her sister\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D."
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: What are Brittany's relationships and family in the video?"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {\"CLIP_0\": [\"<character_1> sits at a desk in a studio with a red brick wall and a large 'm' logo.\", \"<character_1> wears a black zip-up sweater.\", \"<character_1> gestures with their hands while speaking.\", \"<character_1> says, 'This is Takara.'\", \"<character_1> sits in a beige chair, wearing a red and pink plaid shirt.\", \"<character_1> says, 'Now Takara was here six months ago to reveal a painful secret to her boyfriend Jason and her sister Brittany.'\", \"A split-screen shows <character_1> and a man in a light blue shirt sitting on a bench in the studio audience.\", \"<character_1> says, 'Take a look at her last appearance.'\", \"<character_1>, wearing a gray top and silver hoop earrings, sits on a white couch in a black-and-white clip.\", \"<character_1> says, 'When we first met Takara, she was overcome with emotion and desperate to get the truth out.'\", \"<character_1> appears tearful and is wearing a light gray top with a silver chain necklace.\", \"<character_1> says, 'My sister Brittany means a lot to me. I've been keeping this secret for a year, and it's really hurting me.'\", \"<character_1> continues, 'I know these things are going to hurt my sister.'\", \"<character_1> says, 'I've been sleeping with Raymond for a year.'\", \"A split-screen shows <character_1> on the left and a woman with similar features on the right.\", \"The woman on the right wears a black top.\", \"<character_1>, now with a pink background, cries and covers her face with her hands.\", \"<character_1> says, 'Tell her the rest of the secret.'\", \"<character_1> is a talk show host.\", \"<character_1> is named Takara.\", \"<character_1> is emotionally expressive.\", \"<character_1> is in a complex family situation involving her sister, boyfriend, and child.\", \"<character_1> acts as a narrator, providing context and information about the situation.\", \"The man in the light blue shirt is likely Takara's boyfriend, Jason.\", \"The woman with similar features to Takara is likely her sister, Brittany.\", \"Takara's relationship with Raymond is marked by deception and emotional turmoil.\", \"Takara's relationship with her sister Brittany is strained due to Takara's secret.\", \"The interaction between Takara and her sister Brittany is characterized by a lack of open communication and emotional support.\", \"The video presents a recurring family drama involving a secret pregnancy and its impact on relationships.\", \"The narrative unfolds through a flashback, revisiting a past conflict and its emotional consequences.\", \"The overall tone is emotionally charged, focusing on the pain and vulnerability of the individuals involved.\", \"The video's structure creates a sense of anticipation, building towards the revelation of the secret and its impact on the family dynamic.\", \"The video likely comes from a daytime talk show, focusing on personal stories and relationship advice.\", \"The show uses a studio audience and archival footage to enhance the narrative and emotional impact.\", \"The format of the show involves <character_1> acting as a narrator, providing context and guiding the discussion.\", \"The show aims to evoke empathy and emotional responses from viewers by showcasing personal struggles and family dynamics.\", \"The use of black and white archival footage is a common technique in talk shows to emphasize emotional moments or past conflicts.\"], \"CLIP_3\": [\"<character_1> sits in a beige armchair, wearing a black zip-up jacket.\", \"A woman in a red and black plaid shirt sits next to <character_1>.\", \"Behind them, a brick wall backdrop features a large window and a screen.\", \"The screen displays <character_0> and <character_1>.\", \"<character_1> introduces <character_0> and <character_1> as Raymond and Jason.\", \"<character_1> mentions that everyone has taken a paternity test, with results to be revealed later.\", \"<character_1> introduces the woman in the red and black plaid shirt as Brittany.\", \"<character_1>, wearing glasses and a purple striped shirt, is shown in the audience.\", \"<character_1> asks <character_1> if there's any possibility of getting closer to <character_0> and <character_1>.\", \"<character_1> says they have been working on their relationship before, and told her they could try to get back together, but she still isn't ready to trust her.\", \"<character_1>'s name is Brittney.\", \"<character_1> is Tacara's sister.\", \"<character_1> is hurt by her sister's relationship with <character_0> and <character_1>.\", \"<character_0>'s name is Raymond.\", \"<character_1>'s name is Jason.\", \"<character_0> and <character_1> are cousins.\", \"<character_1> facilitates the conversation and guides the discussion.\", \"A strained relationship exists between <character_1> and <character_1> due to <character_1>'s sister's relationship with <character_0> and <character_1>.\", \"<character_0> and <character_1> appear to be seeking reconciliation with <character_1> and <character_1>.\", \"The scene centers on a paternity test reveal, creating suspense and anticipation.\", \"The narrative unfolds through a structured sequence: introduction of participants, background information, and a direct question prompting emotional response.\", \"The overall tone is emotionally charged, balancing anticipation with underlying tension and vulnerability.\", \"The scene's dynamics are influenced by past relationships and trust issues, impacting the potential for reconciliation.\", \"The show likely belongs to the reality TV genre, focusing on interpersonal relationships and dramatic reveals.\", \"The show uses a common reality TV trope of bringing in family members to address relationship issues.\", \"Paternity tests are a common tool in reality TV for resolving relationship disputes and revealing hidden truths.\", \"The show's format involves pre-recorded segments with audience reactions, typical of a talk show or reality TV program.\", \"The host, <character_1>, plays a crucial role in guiding the conversation and eliciting emotional responses from the participants and audience.\", \"The audience's presence contributes to the overall atmosphere and emotional intensity of the show, as seen in their reactions.\", \"The show's title, 'Is My Sister's Fiance or My Ex My Baby's Father?', reflects a common family conflict involving infidelity and trust.\"]}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Answer]\nContent: C"
+      }
+    ]
+  },
+  "error_type": null,
+  "seconds": 3.422824524983298,
+  "condition": "memory",
+  "tools": {
+    "Search": 1,
+    "Answer": 1,
+    "other": 0,
+    "retrieved_unique_clips": [
+      "CLIP_0",
+      "CLIP_3"
+    ],
+    "empty_searches": 0
+  }
+}

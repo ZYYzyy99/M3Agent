@@ -1,0 +1,108 @@
+{
+  "provenance": {
+    "video": "796",
+    "clip_id": 0,
+    "clip_sha256": "73e883d7bd2838cb4d8e9d359ab6abf9314ef113343cf237281b7c1054e6a71c",
+    "memory_input_signature": "18c4d41aa8ac9230e462856c34f2bb3fe56577c457fd9d8ceaad887a29f39f8e",
+    "formal_input_signature_match": true,
+    "source": "first actual formal clip, empty initial graph",
+    "face_identity_count": 2,
+    "voice_identity_count": 2
+  },
+  "rows": [
+    {
+      "video": "796",
+      "clip_id": 0,
+      "repeat": 0,
+      "warmup": true,
+      "input_tokens": 23110,
+      "seconds": 3.010973288,
+      "tokens_per_s": 7675.259057296558,
+      "inputs_embeds_shape": [
+        1,
+        23110,
+        3584
+      ],
+      "inputs_embeds_dtype": "torch.bfloat16",
+      "last_hidden_state_fingerprint": "898712d6e52eabd58f71020e437b1834a48e8f7bcd6a5c3307301c68d67f542e",
+      "empty_kv_cache_before": true,
+      "output_cache_length": 23110,
+      "peak_allocated_bytes": {
+        "0": 13760738816,
+        "1": 12473617920
+      }
+    },
+    {
+      "video": "796",
+      "clip_id": 0,
+      "repeat": 1,
+      "warmup": false,
+      "input_tokens": 23110,
+      "seconds": 2.928939039,
+      "tokens_per_s": 7890.229087147622,
+      "inputs_embeds_shape": [
+        1,
+        23110,
+        3584
+      ],
+      "inputs_embeds_dtype": "torch.bfloat16",
+      "last_hidden_state_fingerprint": "898712d6e52eabd58f71020e437b1834a48e8f7bcd6a5c3307301c68d67f542e",
+      "empty_kv_cache_before": true,
+      "output_cache_length": 23110,
+      "peak_allocated_bytes": {
+        "0": 14328690176,
+        "1": 13396538880
+      }
+    },
+    {
+      "video": "796",
+      "clip_id": 0,
+      "repeat": 2,
+      "warmup": false,
+      "input_tokens": 23110,
+      "seconds": 2.928134633,
+      "tokens_per_s": 7892.396660847117,
+      "inputs_embeds_shape": [
+        1,
+        23110,
+        3584
+      ],
+      "inputs_embeds_dtype": "torch.bfloat16",
+      "last_hidden_state_fingerprint": "898712d6e52eabd58f71020e437b1834a48e8f7bcd6a5c3307301c68d67f542e",
+      "empty_kv_cache_before": true,
+      "output_cache_length": 23110,
+      "peak_allocated_bytes": {
+        "0": 14328690176,
+        "1": 13396538880
+      }
+    },
+    {
+      "video": "796",
+      "clip_id": 0,
+      "repeat": 3,
+      "warmup": false,
+      "input_tokens": 23110,
+      "seconds": 2.932215175,
+      "tokens_per_s": 7881.413409573532,
+      "inputs_embeds_shape": [
+        1,
+        23110,
+        3584
+      ],
+      "inputs_embeds_dtype": "torch.bfloat16",
+      "last_hidden_state_fingerprint": "898712d6e52eabd58f71020e437b1834a48e8f7bcd6a5c3307301c68d67f542e",
+      "empty_kv_cache_before": true,
+      "output_cache_length": 23110,
+      "peak_allocated_bytes": {
+        "0": 14328690176,
+        "1": 13396538880
+      }
+    }
+  ],
+  "n_measured": 3,
+  "input_tokens": 23110,
+  "mean_seconds": 2.929762949,
+  "mean_tokens_per_s": 7888.013052522757,
+  "weighted_tokens_per_s": 7888.01019136651,
+  "sample_std_seconds": 0.002161440843399674
+}

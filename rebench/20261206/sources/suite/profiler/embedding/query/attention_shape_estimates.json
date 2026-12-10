@@ -1,0 +1,45 @@
+{
+  "forward_calls": {
+    "embedding_query": 1
+  },
+  "attention": {
+    "embedding_query": {
+      "calls": 28,
+      "dense_shape_qk_av_flops": 348880896,
+      "causal_effective_qk_av_flops": 178913280
+    }
+  },
+  "examples": {
+    "embedding_query": {
+      "q": [
+        1,
+        16,
+        39,
+        128
+      ],
+      "k": [
+        1,
+        8,
+        39,
+        128
+      ],
+      "v": [
+        1,
+        8,
+        39,
+        128
+      ],
+      "causal": true,
+      "backend": "torch_sdpa",
+      "mask_shape": null,
+      "window_size": null,
+      "sequence_lengths_first_call": [
+        [
+          39,
+          39
+        ]
+      ]
+    }
+  },
+  "scope": "Theoretical QK and AV arithmetic from actual forward shapes. Softmax, masking, rotary, dropout and tile padding excluded. Explicit/window masks are flagged; dense count is an upper shape bound there, not an assertion of hardware-executed FLOPs."
+}

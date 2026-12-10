@@ -1,0 +1,15 @@
+{
+  "eres2netv2": {
+    "class": "speakerlab.models.eres2net.ERes2NetV2.ERes2NetV2",
+    "parameter_elements": 17859632,
+    "requires_grad_parameter_elements": 17859632,
+    "buffer_elements": 37113,
+    "parameter_dtype_elements": {
+      "torch.float32": 17859632
+    },
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "scope": "loaded nn.Module tensors; requires_grad describes flags, not a training run"
+  }
+}

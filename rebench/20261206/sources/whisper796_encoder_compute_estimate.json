@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-10",
+  "video": "796",
+  "source": "output/experiment_results/m3-rebench-20261206-796/run-001/events.2561604.jsonl",
+  "classification": "theoretical major encoder arithmetic from real CT2 call shapes; not hardware FLOPs",
+  "convention": "1 MAC=2 FLOPs",
+  "shape_counts": [
+    {
+      "shape": [
+        1,
+        128,
+        3000
+      ],
+      "count": 260
+    }
+  ],
+  "encoder_calls": 260,
+  "total_encoder_major_flops": 591180595200000,
+  "per_call_flops_min": 2273771520000,
+  "per_call_flops_max": 2273771520000,
+  "formulas": {
+    "T": "ceil(L/2)",
+    "conv": "2*B*(L*128*d*3+T*d*d*3)",
+    "encoder_linear": "B*32*2*T*(4*d*d+2*d*5120)",
+    "attention_qk_av": "B*32*4*T*T*d"
+  },
+  "excluded": "Bias, GELU, LayerNorm, softmax, positional additions, frontend/VAD, CT2 fused/tile execution, decoder/beam, alignment, diarization",
+  "decoder_complete_flops": null,
+  "decoder_gap": "No per-step active hypotheses, prompt/prefill lengths, fallback beam work and cache reuse trace; selected transcript tokens cannot reconstruct full beam work."
+}

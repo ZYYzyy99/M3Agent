@@ -1,0 +1,15 @@
+{
+  "input_tokens": 66,
+  "batch": 4,
+  "dimension": 1024,
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "texts": [
+    "<face_1> sits at a desk in a studio with a red brick wall and a large 'm' logo.",
+    "<face_1> wears a black zip-up sweater.",
+    "<face_1> gestures with their hands while speaking.",
+    "<voice_0> says, 'This is Takara.'"
+  ],
+  "role": "document",
+  "source": "actual formal memories or actual formal Search query"
+}

@@ -1,0 +1,200 @@
+{
+  "id": "MCQ10",
+  "type": "mcq",
+  "prompt": "Andy 入狱初期向 Red 购买石锤的行为，与电影后期的越狱行动有什么联系？\nA. 石锤最终被 Andy 用来修理监狱中的设备。\nB. 石锤既是 Andy 表面上用于石雕的工具，也是他长期挖掘逃生通道的工具。\nC. 石锤被 Andy 送给了 Tommy，帮助 Tommy 离开监狱。\nD. 石锤是 Andy 用来破坏监狱大门的工具。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+  "options": {
+    "A": "石锤最终被 Andy 用来修理监狱中的设备。",
+    "B": "石锤既是 Andy 表面上用于石雕的工具，也是他长期挖掘逃生通道的工具。",
+    "C": "石锤被 Andy 送给了 Tommy，帮助 Tommy 离开监狱。",
+    "D": "石锤是 Andy 用来破坏监狱大门的工具。"
+  },
+  "reference": {
+    "id": "MCQ10",
+    "answer": "B",
+    "evidence": "前期购买石锤与后期揭示长期挖掘墙壁的情节对应。",
+    "dimensions": [
+      "跨片段比较",
+      "长时序关联"
+    ],
+    "original_question": null
+  },
+  "time_reference": null,
+  "answer": "B",
+  "predicted": "B",
+  "result_valid": true,
+  "correct": true,
+  "grade_status": "automatic_option_comparison",
+  "trace": {
+    "status": "answered",
+    "question": "Andy 入狱初期向 Red 购买石锤的行为，与电影后期的越狱行动有什么联系？\nA. 石锤最终被 Andy 用来修理监狱中的设备。\nB. 石锤既是 Andy 表面上用于石雕的工具，也是他长期挖掘逃生通道的工具。\nC. 石锤被 Andy 送给了 Tommy，帮助 Tommy 离开监狱。\nD. 石锤是 Andy 用来破坏监狱大门的工具。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+    "answer": "B",
+    "trace": [
+      {
+        "round": 1,
+        "action": "Search",
+        "content": "Andy Red rock hammer Shawshank escape tunnel stone carving purpose",
+        "retrieved_memories": {
+          "CLIP_19": [
+            "The video opens with a wide shot of Shawshank prison yard, filled with prisoners in gray uniforms.",
+            "The yard is muddy and wet, with puddles scattered across the ground.",
+            "A red brick building stands near the right side of the yard.",
+            "The prisoners are moving in different directions, some walking in groups.",
+            "The camera pans across the yard, showing the gray stone building with arched windows in the background.",
+            "A barbed wire fence surrounds the yard.",
+            "Two green benches are visible near the red brick building.",
+            "A white vehicle is parked near the building on the right.",
+            "The camera then cuts to the inside of a prison van.",
+            "<character_0> states, 'Andy came to Shawshank prison in early 1947 for murdering his wife and the fellow she was banging.'",
+            "Several prisoners are inside the van.",
+            "One prisoner, wearing a suit and tie, stands at the back.",
+            "<character_0> says, 'On the outside he'd been vice president of a large Portland bank.'",
+            "The camera cuts back to the prison yard.",
+            "A prisoner in a denim jacket and cap walks through the yard.",
+            "He is escorted by a guard in a uniform.",
+            "Other prisoners are seen in the background.",
+            "<character_0> continues, 'Good work for a man as young as he was.'",
+            "<character_0> acts as a narrator, providing context and background information for the story.",
+            "<character_0> appears to be a fellow inmate, offering commentary on Andy's past and current situation.",
+            "Andy, the prisoner in the suit, displays composure and professionalism despite his circumstances.",
+            "The prisoner in the denim jacket exhibits a casual and possibly rebellious attitude within the prison environment.",
+            "The interaction between <character_0> and <character_0> suggests a collaborative dynamic, possibly indicating a shared interest in Andy's story.",
+            "The video establishes the setting and introduces a key character, Andy, whose arrival at Shawshank prison sets the stage for the narrative.",
+            "The narrative unfolds through a combination of external observation and internal commentary, creating a multi-layered understanding of Andy's situation.",
+            "The video establishes a tone of observation and analysis, focusing on Andy's past and the impact of his crime.",
+            "The juxtaposition of Andy's formal attire with the prison environment highlights the contrast between his former life and current circumstances.",
+            "The video implies a focus on themes of justice, societal expectations, and the complexities of human behavior.",
+            "Shawshank prison, as depicted in the video, reflects the architectural style of correctional facilities in the mid-20th century.",
+            "The prison's layout, with a central yard and surrounding buildings, suggests a focus on containment and control.",
+            "The prisoners' uniforms, consisting of simple shirts and pants, reflect the uniformity and de-individualization often associated with institutional settings.",
+            "The presence of barbed wire and fences underscores the security measures employed in maximum-security prisons.",
+            "The muddy yard and limited facilities suggest a focus on functionality over comfort or humane conditions.",
+            "The video's depiction of the prison environment reflects the societal attitudes and practices of the time regarding incarceration.",
+            "The narrative structure, introducing Andy's crime and subsequent imprisonment, sets the stage for a story about his life within the prison."
+          ],
+          "CLIP_229": [
+            "<character_0> narrates the events of Andy Dufresne's escape from Shawshank Prison in 1966.",
+            "Three men in suits and ties peer through a hole in a rock wall.",
+            "A convoy of police cars with flashing red and blue lights speeds down a rural road.",
+            "A brown dog runs through a shallow stream, pursued by police officers.",
+            "The dog continues running through deeper water, with officers in pursuit.",
+            "The dog and the man in overalls reach a higher point in the stream, with the officers continuing to chase them.",
+            "The officers, armed with rifles, continue the pursuit through a wooded area.",
+            "The dog and the man in overalls cross a wider stream, with the officers close behind.",
+            "The officers run through a dry field, still carrying their rifles.",
+            "The man in overalls runs ahead, while the officers follow closely behind.",
+            "The officers, now without their rifles, continue to pursue the man in overalls through the field.",
+            "The man in overalls is seen running with a small, dark object in his hand.",
+            "<character_0> states that all that was found of Andy Dufresne were muddy prison clothes, a bar of soap, and an old rock hammer.",
+            "A black-and-white still image shows a group of police officers and others holding the recovered items, including a rock hammer.",
+            "The still image is overlaid with a grainy video of the police officers and others holding the recovered items, including a rock hammer.",
+            "<character_0> acts as a narrator, providing context and information about Andy Dufresne's escape.",
+            "Andy Dufresne is portrayed as resourceful and determined, having escaped from a high-security prison.",
+            "The police officers are depicted as persistent and thorough in their pursuit of Andy Dufresne.",
+            "Andy Dufresne and the man in overalls exhibit a cooperative dynamic, working together to evade the pursuing police officers.",
+            "The police officers demonstrate a coordinated effort in their pursuit, exhibiting a hierarchical structure and a shared objective.",
+            "The video presents a narrative of a prison escape, focusing on the chase and recovery efforts.",
+            "The narrative unfolds in a chronological sequence: escape, pursuit, and discovery of evidence.",
+            "The video's tone shifts from suspense during the escape to a more documentary style during the evidence presentation.",
+            "The escape and subsequent chase are the central events, driving the narrative forward.",
+            "The recovery of the rock hammer suggests its potential use in the escape, adding a layer of intrigue.",
+            "The video depicts a manhunt, a common law enforcement procedure for tracking and capturing a fugitive.",
+            "The use of police cars with flashing lights signifies an official and coordinated pursuit.",
+            "The pursuit of the man in overalls through various terrains—stream, field, and woods—indicates a rural or semi-rural setting.",
+            "The recovery of muddy prison clothes, a bar of soap, and a rock hammer suggests the escape took place some time before the discovery.",
+            "The rock hammer's recovery implies its potential use in digging a tunnel or creating a diversion.",
+            "The man in overalls's possession of a small, dark object during the escape could be a tool or a piece of evidence.",
+            "The use of a dog in the search indicates the application of specialized police units in law enforcement.",
+            "The police officers' pursuit with rifles suggests a potential threat or the need for self-defense.",
+            "The presentation of evidence, including the rock hammer, in a still image overlaid with video footage suggests a formal investigative process."
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "action": "Search",
+        "content": "Red obtains a rock hammer for Andy, who uses it for rock sculptures and to excavate the escape tunnel over many years in Shawshank",
+        "retrieved_memories": {
+          "CLIP_175": [
+            "<character_0> narrates the scene, describing prison time as slow and the need to find ways to pass the time.",
+            "The wall is covered with various posters and images, including a black-and-white photo of two men in suits, a colorful postcard of a coastal scene, and a black-and-white image of a group of people.",
+            "The name 'GEORGE' is spray-painted on the wall.",
+            "Below the posters, a collection of small sculptures, rocks, and crystals are arranged on the dirt floor.",
+            "A small, weathered globe sits on a shelf next to the collection.",
+            "Books are stacked on the shelf below the globe.",
+            "Two rolls of toilet paper sit on the toilet tank.",
+            "A wooden chess set is placed on a small table next to the toilet.",
+            "<character_0> explains that Andy built a library while in prison.",
+            "<character_0> states that Andy needed a new project, and that Tommy became it.",
+            "<character_0> says it's the same reason Andy spent years shaping and polishing the rocks and hanging his fantasy girlies on the wall.",
+            "The scene takes place in a dimly lit prison cell.",
+            "Andy is a resourceful and imaginative individual, finding creative outlets within the constraints of prison life.",
+            "Andy demonstrates a dedication to intellectual pursuits, as evidenced by his creation of a library.",
+            "Andy's interest in crafting and collecting suggests a meticulous and detail-oriented personality.",
+            "Tommy, like Andy, finds solace and purpose in creative activities within the prison environment.",
+            "<character_0>'s narrative suggests a shared understanding and empathy between Andy and Tommy, based on their shared coping mechanisms in prison.",
+            "Andy's creation of the library and Tommy's subsequent involvement indicate a collaborative dynamic between them, fostering a sense of shared purpose and intellectual exchange within the prison setting.",
+            "The video presents a narrative about finding creative outlets and purpose within the constraints of a prison environment.",
+            "The scene unfolds by showcasing various forms of artistic expression and intellectual pursuits in the prison cell, creating a contrast between the confined space and the vastness of imagination.",
+            "The narrative progresses from depicting solitary activities to suggesting a shared creative dynamic between two individuals.",
+            "The overall tone is contemplative and introspective, emphasizing the importance of mental and emotional resilience in challenging circumstances.",
+            "Prison environments often provide limited resources and opportunities, leading inmates to improvise and create their own forms of entertainment and intellectual stimulation.",
+            "Collecting and crafting items, such as rocks or chess pieces, can serve as a form of self-expression and personalization within a controlled environment.",
+            "The act of creating a library in prison demonstrates a dedication to knowledge and intellectual pursuit despite physical limitations.",
+            "Wall art, such as posters and graffiti, can be a means of self-expression, communication, and creating a sense of individual identity within a shared space.",
+            "The presence of a chess set suggests the availability of basic recreational amenities within the prison setting.",
+            "The dimly lit cell emphasizes the stark contrast between the limited resources and the inmates' pursuit of intellectual and creative activities."
+          ]
+        }
+      },
+      {
+        "round": 3,
+        "action": "Answer",
+        "content": "B"
+      }
+    ],
+    "conversations": [
+      {
+        "role": "system",
+        "content": "You are given a question and some relevant knowledge. Your task is to reason about whether the provided knowledge is sufficient to answer the question. If it is sufficient, output [Answer] followed by the answer. If it is not sufficient, output [Search] and generate a query that will be encoded into embeddings for a vector similarity search. The query will help retrieve additional information from a memory bank.\n\nQuestion: Andy 入狱初期向 Red 购买石锤的行为，与电影后期的越狱行动有什么联系？\nA. 石锤最终被 Andy 用来修理监狱中的设备。\nB. 石锤既是 Andy 表面上用于石雕的工具，也是他长期挖掘逃生通道的工具。\nC. 石锤被 Andy 送给了 Tommy，帮助 Tommy 离开监狱。\nD. 石锤是 Andy 用来破坏监狱大门的工具。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: Andy Red rock hammer Shawshank escape tunnel stone carving purpose"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {\"CLIP_19\": [\"The video opens with a wide shot of Shawshank prison yard, filled with prisoners in gray uniforms.\", \"The yard is muddy and wet, with puddles scattered across the ground.\", \"A red brick building stands near the right side of the yard.\", \"The prisoners are moving in different directions, some walking in groups.\", \"The camera pans across the yard, showing the gray stone building with arched windows in the background.\", \"A barbed wire fence surrounds the yard.\", \"Two green benches are visible near the red brick building.\", \"A white vehicle is parked near the building on the right.\", \"The camera then cuts to the inside of a prison van.\", \"<character_0> states, 'Andy came to Shawshank prison in early 1947 for murdering his wife and the fellow she was banging.'\", \"Several prisoners are inside the van.\", \"One prisoner, wearing a suit and tie, stands at the back.\", \"<character_0> says, 'On the outside he'd been vice president of a large Portland bank.'\", \"The camera cuts back to the prison yard.\", \"A prisoner in a denim jacket and cap walks through the yard.\", \"He is escorted by a guard in a uniform.\", \"Other prisoners are seen in the background.\", \"<character_0> continues, 'Good work for a man as young as he was.'\", \"<character_0> acts as a narrator, providing context and background information for the story.\", \"<character_0> appears to be a fellow inmate, offering commentary on Andy's past and current situation.\", \"Andy, the prisoner in the suit, displays composure and professionalism despite his circumstances.\", \"The prisoner in the denim jacket exhibits a casual and possibly rebellious attitude within the prison environment.\", \"The interaction between <character_0> and <character_0> suggests a collaborative dynamic, possibly indicating a shared interest in Andy's story.\", \"The video establishes the setting and introduces a key character, Andy, whose arrival at Shawshank prison sets the stage for the narrative.\", \"The narrative unfolds through a combination of external observation and internal commentary, creating a multi-layered understanding of Andy's situation.\", \"The video establishes a tone of observation and analysis, focusing on Andy's past and the impact of his crime.\", \"The juxtaposition of Andy's formal attire with the prison environment highlights the contrast between his former life and current circumstances.\", \"The video implies a focus on themes of justice, societal expectations, and the complexities of human behavior.\", \"Shawshank prison, as depicted in the video, reflects the architectural style of correctional facilities in the mid-20th century.\", \"The prison's layout, with a central yard and surrounding buildings, suggests a focus on containment and control.\", \"The prisoners' uniforms, consisting of simple shirts and pants, reflect the uniformity and de-individualization often associated with institutional settings.\", \"The presence of barbed wire and fences underscores the security measures employed in maximum-security prisons.\", \"The muddy yard and limited facilities suggest a focus on functionality over comfort or humane conditions.\", \"The video's depiction of the prison environment reflects the societal attitudes and practices of the time regarding incarceration.\", \"The narrative structure, introducing Andy's crime and subsequent imprisonment, sets the stage for a story about his life within the prison.\"], \"CLIP_229\": [\"<character_0> narrates the events of Andy Dufresne's escape from Shawshank Prison in 1966.\", \"Three men in suits and ties peer through a hole in a rock wall.\", \"A convoy of police cars with flashing red and blue lights speeds down a rural road.\", \"A brown dog runs through a shallow stream, pursued by police officers.\", \"The dog continues running through deeper water, with officers in pursuit.\", \"The dog and the man in overalls reach a higher point in the stream, with the officers continuing to chase them.\", \"The officers, armed with rifles, continue the pursuit through a wooded area.\", \"The dog and the man in overalls cross a wider stream, with the officers close behind.\", \"The officers run through a dry field, still carrying their rifles.\", \"The man in overalls runs ahead, while the officers follow closely behind.\", \"The officers, now without their rifles, continue to pursue the man in overalls through the field.\", \"The man in overalls is seen running with a small, dark object in his hand.\", \"<character_0> states that all that was found of Andy Dufresne were muddy prison clothes, a bar of soap, and an old rock hammer.\", \"A black-and-white still image shows a group of police officers and others holding the recovered items, including a rock hammer.\", \"The still image is overlaid with a grainy video of the police officers and others holding the recovered items, including a rock hammer.\", \"<character_0> acts as a narrator, providing context and information about Andy Dufresne's escape.\", \"Andy Dufresne is portrayed as resourceful and determined, having escaped from a high-security prison.\", \"The police officers are depicted as persistent and thorough in their pursuit of Andy Dufresne.\", \"Andy Dufresne and the man in overalls exhibit a cooperative dynamic, working together to evade the pursuing police officers.\", \"The police officers demonstrate a coordinated effort in their pursuit, exhibiting a hierarchical structure and a shared objective.\", \"The video presents a narrative of a prison escape, focusing on the chase and recovery efforts.\", \"The narrative unfolds in a chronological sequence: escape, pursuit, and discovery of evidence.\", \"The video's tone shifts from suspense during the escape to a more documentary style during the evidence presentation.\", \"The escape and subsequent chase are the central events, driving the narrative forward.\", \"The recovery of the rock hammer suggests its potential use in the escape, adding a layer of intrigue.\", \"The video depicts a manhunt, a common law enforcement procedure for tracking and capturing a fugitive.\", \"The use of police cars with flashing lights signifies an official and coordinated pursuit.\", \"The pursuit of the man in overalls through various terrains—stream, field, and woods—indicates a rural or semi-rural setting.\", \"The recovery of muddy prison clothes, a bar of soap, and a rock hammer suggests the escape took place some time before the discovery.\", \"The rock hammer's recovery implies its potential use in digging a tunnel or creating a diversion.\", \"The man in overalls's possession of a small, dark object during the escape could be a tool or a piece of evidence.\", \"The use of a dog in the search indicates the application of specialized police units in law enforcement.\", \"The police officers' pursuit with rifles suggests a potential threat or the need for self-defense.\", \"The presentation of evidence, including the rock hammer, in a still image overlaid with video footage suggests a formal investigative process.\"]}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: Red obtains a rock hammer for Andy, who uses it for rock sculptures and to excavate the escape tunnel over many years in Shawshank"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {\"CLIP_175\": [\"<character_0> narrates the scene, describing prison time as slow and the need to find ways to pass the time.\", \"The wall is covered with various posters and images, including a black-and-white photo of two men in suits, a colorful postcard of a coastal scene, and a black-and-white image of a group of people.\", \"The name 'GEORGE' is spray-painted on the wall.\", \"Below the posters, a collection of small sculptures, rocks, and crystals are arranged on the dirt floor.\", \"A small, weathered globe sits on a shelf next to the collection.\", \"Books are stacked on the shelf below the globe.\", \"Two rolls of toilet paper sit on the toilet tank.\", \"A wooden chess set is placed on a small table next to the toilet.\", \"<character_0> explains that Andy built a library while in prison.\", \"<character_0> states that Andy needed a new project, and that Tommy became it.\", \"<character_0> says it's the same reason Andy spent years shaping and polishing the rocks and hanging his fantasy girlies on the wall.\", \"The scene takes place in a dimly lit prison cell.\", \"Andy is a resourceful and imaginative individual, finding creative outlets within the constraints of prison life.\", \"Andy demonstrates a dedication to intellectual pursuits, as evidenced by his creation of a library.\", \"Andy's interest in crafting and collecting suggests a meticulous and detail-oriented personality.\", \"Tommy, like Andy, finds solace and purpose in creative activities within the prison environment.\", \"<character_0>'s narrative suggests a shared understanding and empathy between Andy and Tommy, based on their shared coping mechanisms in prison.\", \"Andy's creation of the library and Tommy's subsequent involvement indicate a collaborative dynamic between them, fostering a sense of shared purpose and intellectual exchange within the prison setting.\", \"The video presents a narrative about finding creative outlets and purpose within the constraints of a prison environment.\", \"The scene unfolds by showcasing various forms of artistic expression and intellectual pursuits in the prison cell, creating a contrast between the confined space and the vastness of imagination.\", \"The narrative progresses from depicting solitary activities to suggesting a shared creative dynamic between two individuals.\", \"The overall tone is contemplative and introspective, emphasizing the importance of mental and emotional resilience in challenging circumstances.\", \"Prison environments often provide limited resources and opportunities, leading inmates to improvise and create their own forms of entertainment and intellectual stimulation.\", \"Collecting and crafting items, such as rocks or chess pieces, can serve as a form of self-expression and personalization within a controlled environment.\", \"The act of creating a library in prison demonstrates a dedication to knowledge and intellectual pursuit despite physical limitations.\", \"Wall art, such as posters and graffiti, can be a means of self-expression, communication, and creating a sense of individual identity within a shared space.\", \"The presence of a chess set suggests the availability of basic recreational amenities within the prison setting.\", \"The dimly lit cell emphasizes the stark contrast between the limited resources and the inmates' pursuit of intellectual and creative activities.\"]}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Answer]\nContent: B"
+      }
+    ]
+  },
+  "error_type": null,
+  "seconds": 8.140074914001161,
+  "condition": "memory",
+  "tools": {
+    "Search": 2,
+    "Answer": 1,
+    "other": 0,
+    "retrieved_unique_clips": [
+      "CLIP_175",
+      "CLIP_19",
+      "CLIP_229"
+    ],
+    "empty_searches": 0
+  }
+}

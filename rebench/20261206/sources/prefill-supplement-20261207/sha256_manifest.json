@@ -1,0 +1,86 @@
+{
+  "utc": "2026-12-07T05:28:48.007583+00:00",
+  "files": [
+    {
+      "path": "796.json",
+      "bytes": 3012,
+      "sha256": "6f237d2b52f6d3b1a2e57ad6236ab1e2fb4e6ca2acc78ed9d4cd8a9fcdf80fed"
+    },
+    {
+      "path": "796.progress.json",
+      "bytes": 2804,
+      "sha256": "902a61dc77b4afc610c586b6f917b1613941cdd1321bc853d46f9d80d706bafc"
+    },
+    {
+      "path": "830.json",
+      "bytes": 3021,
+      "sha256": "34ad9b033c543c14b8bdccc58c69990ff2fcc60bbf61458dc7d089aa9f090dbf"
+    },
+    {
+      "path": "830.progress.json",
+      "bytes": 2805,
+      "sha256": "6aa708a4b1274ff1dca3b52374c373c5f9d920cd3130aca59b7fa03fa12db8ae"
+    },
+    {
+      "path": "events.242780.jsonl",
+      "bytes": 44221,
+      "sha256": "170c8b81391cdad3292b869a0144c52cf98e54d417a88ee391f1802f28ecffc3"
+    },
+    {
+      "path": "lvbench.json",
+      "bytes": 3037,
+      "sha256": "e78c5c0632986c02a9466ed7dcf4a383453f6e19d8d5709e6bbae1f61cbc7300"
+    },
+    {
+      "path": "lvbench.progress.json",
+      "bytes": 2822,
+      "sha256": "e887dd99e3e5f26b879783d239777dbd855ef7f54b03c7e33f881fa7b1e39a8c"
+    },
+    {
+      "path": "pipeline_events.jsonl",
+      "bytes": 1380,
+      "sha256": "1795f8fac901c05b21a13ee66f06b61c221c5f6b0fafbbfb10a974cd41fb7a7d"
+    },
+    {
+      "path": "prefill.953db9de796a4c1aa5e1fc58ec7dc5a1.log",
+      "bytes": 13145,
+      "sha256": "148b1d8da33474dd364b238ecd3866d08d329e8d26c27ac5404cfc416b447f4d"
+    },
+    {
+      "path": "resources.jsonl",
+      "bytes": 27139,
+      "sha256": "cb911f12f218ce258306183979ef0066048f994a273a852a0394683732e31e5a"
+    },
+    {
+      "path": "results.json",
+      "bytes": 16801,
+      "sha256": "5ea98612f1d75c4b02f5318a6e36f318f59dda6388e5ad0c5be8bd644d874796"
+    },
+    {
+      "path": "runner.status.json",
+      "bytes": 781,
+      "sha256": "b365225be6363c6346ead6fca2286b38a4cb19a4030f58d193906a0d22a4f34f"
+    },
+    {
+      "path": "shawshank.json",
+      "bytes": 3050,
+      "sha256": "b8c854f5176ad6e6d19aa60244de532f6d3278da235b852327b49857b62e7748"
+    },
+    {
+      "path": "shawshank.progress.json",
+      "bytes": 2834,
+      "sha256": "270874c7644381043beaf4dd9bab7aeb9c092eb481cfcbe48681cac55265e199"
+    },
+    {
+      "path": "status.json",
+      "bytes": 91,
+      "sha256": "f71afdb6e7c9e62bbee7068d337894667f8bb5578ec1d934c87ac8c28a85710c"
+    },
+    {
+      "path": "terminal.json",
+      "bytes": 781,
+      "sha256": "b365225be6363c6346ead6fca2286b38a4cb19a4030f58d193906a0d22a4f34f"
+    }
+  ],
+  "worker_script_sha256": "bacdf512a2815078e4a79f67022acc1d384ae7ca7fe7dc8db15ce8a25f73d4c8"
+}

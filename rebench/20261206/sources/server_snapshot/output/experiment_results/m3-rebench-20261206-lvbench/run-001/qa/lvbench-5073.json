@@ -1,0 +1,137 @@
+{
+  "id": "lvbench-5073",
+  "type": "mcq",
+  "prompt": "Who Raymond prefer to continue his relationship with?\n(A) Jason\n(B) Amaya\n(C) Brittany\n(D) Tacara\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D.",
+  "options": null,
+  "reference": {
+    "answer": "C"
+  },
+  "time_reference": "03:10-04:15",
+  "answer": "C",
+  "predicted": "C",
+  "result_valid": true,
+  "correct": true,
+  "grade_status": "automatic_option_comparison",
+  "trace": {
+    "status": "answered",
+    "question": "Who Raymond prefer to continue his relationship with?\n(A) Jason\n(B) Amaya\n(C) Brittany\n(D) Tacara\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D.",
+    "answer": "C",
+    "trace": [
+      {
+        "round": 1,
+        "action": "Search",
+        "content": "Who does Raymond prefer to continue his relationship with among Jason, Amaya, Brittany, and Tacara?",
+        "retrieved_memories": {
+          "CLIP_1": [
+            "<character_7> is visibly upset and crying, wearing a teal blue sweater and large silver hoop earrings.",
+            "<character_7> tells Takara that she is pregnant.",
+            "Takara reacts with shock and concern, asking <character_7> if the baby's father is her fiancé, Raymond.",
+            "<character_7> confirms that the baby's father is Raymond.",
+            "Takara covers her mouth with her hands, appearing distressed.",
+            "Raymond walks onto the stage, wearing a green sweater and dark pants.",
+            "The Maury Povich show host introduces Raymond to Takara and <character_7>.",
+            "Takara confronts Raymond, expressing her anger and disappointment.",
+            "Raymond apologizes to Takara.",
+            "Takara tells Raymond that she is angry and that he has lied to her.",
+            "A still image of Jayson, Takara's boyfriend at the time, is shown.",
+            "Takara tells Jayson that she had an affair with Raymond for a year.",
+            "Jayson walks onto the stage and confronts Takara.",
+            "Takara tells Jayson that the baby might not be his.",
+            "The scene takes place on a stage set with a brick wall backdrop and a red carpet.",
+            "The show's logo, 'maury', is displayed prominently.",
+            "<character_7> is emotionally vulnerable and expressive.",
+            "<character_7> prioritizes honesty and transparency in relationships.",
+            "Takara is assertive and confrontational in interpersonal conflicts.",
+            "Raymond is remorseful and seeks reconciliation.",
+            "Jayson is protective of his partner and invested in the truth of the situation.",
+            "The Maury Povich show host facilitates the interaction between the individuals, acting as a neutral mediator in their conflict.",
+            "A power imbalance exists between Takara and Raymond, with Takara holding the power to confront and ostracize Raymond due to his deception.",
+            "The interaction between Takara and Jayson reveals a complex relationship dynamic, characterized by trust issues and a need for emotional support.",
+            "The central theme revolves around a paternity dispute and its impact on relationships.",
+            "The narrative unfolds through a sequence of reveals, confrontations, and emotional reactions.",
+            "The scene's tone is charged with tension, anger, and disappointment.",
+            "A power dynamic emerges, with the pregnant woman holding the leverage to control the narrative and relationships.",
+            "The confrontation escalates due to the conflicting claims regarding the baby's father.",
+            "The video depicts a typical scene from a daytime talk show, likely focusing on relationship drama and personal conflicts.",
+            "The show utilizes dramatic reveals and confrontations to heighten emotional impact and engage viewers.",
+            "The 'Last Appearance' label suggests a recurring segment or theme within the show, possibly involving guest returns or revisiting past stories.",
+            "The show's format encourages emotional expression and personal disclosure, creating a sense of intimacy and relatability for the audience.",
+            "The presence of a studio audience contributes to the show's dynamic, creating a sense of shared experience and reactions to the unfolding events."
+          ],
+          "CLIP_3": [
+            "<character_1> sits in a beige armchair, wearing a black zip-up jacket.",
+            "A woman in a red and black plaid shirt sits next to <character_1>.",
+            "Behind them, a brick wall backdrop features a large window and a screen.",
+            "The screen displays <character_0> and <character_1>.",
+            "<character_1> introduces <character_0> and <character_1> as Raymond and Jason.",
+            "<character_1> mentions that everyone has taken a paternity test, with results to be revealed later.",
+            "<character_1> introduces the woman in the red and black plaid shirt as Brittany.",
+            "<character_1>, wearing glasses and a purple striped shirt, is shown in the audience.",
+            "<character_1> asks <character_1> if there's any possibility of getting closer to <character_0> and <character_1>.",
+            "<character_1> says they have been working on their relationship before, and told her they could try to get back together, but she still isn't ready to trust her.",
+            "<character_1>'s name is Brittney.",
+            "<character_1> is Tacara's sister.",
+            "<character_1> is hurt by her sister's relationship with <character_0> and <character_1>.",
+            "<character_0>'s name is Raymond.",
+            "<character_1>'s name is Jason.",
+            "<character_0> and <character_1> are cousins.",
+            "<character_1> facilitates the conversation and guides the discussion.",
+            "A strained relationship exists between <character_1> and <character_1> due to <character_1>'s sister's relationship with <character_0> and <character_1>.",
+            "<character_0> and <character_1> appear to be seeking reconciliation with <character_1> and <character_1>.",
+            "The scene centers on a paternity test reveal, creating suspense and anticipation.",
+            "The narrative unfolds through a structured sequence: introduction of participants, background information, and a direct question prompting emotional response.",
+            "The overall tone is emotionally charged, balancing anticipation with underlying tension and vulnerability.",
+            "The scene's dynamics are influenced by past relationships and trust issues, impacting the potential for reconciliation.",
+            "The show likely belongs to the reality TV genre, focusing on interpersonal relationships and dramatic reveals.",
+            "The show uses a common reality TV trope of bringing in family members to address relationship issues.",
+            "Paternity tests are a common tool in reality TV for resolving relationship disputes and revealing hidden truths.",
+            "The show's format involves pre-recorded segments with audience reactions, typical of a talk show or reality TV program.",
+            "The host, <character_1>, plays a crucial role in guiding the conversation and eliciting emotional responses from the participants and audience.",
+            "The audience's presence contributes to the overall atmosphere and emotional intensity of the show, as seen in their reactions.",
+            "The show's title, 'Is My Sister's Fiance or My Ex My Baby's Father?', reflects a common family conflict involving infidelity and trust."
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "action": "Answer",
+        "content": "C"
+      }
+    ],
+    "conversations": [
+      {
+        "role": "system",
+        "content": "You are given a question and some relevant knowledge. Your task is to reason about whether the provided knowledge is sufficient to answer the question. If it is sufficient, output [Answer] followed by the answer. If it is not sufficient, output [Search] and generate a query that will be encoded into embeddings for a vector similarity search. The query will help retrieve additional information from a memory bank.\n\nQuestion: Who Raymond prefer to continue his relationship with?\n(A) Jason\n(B) Amaya\n(C) Brittany\n(D) Tacara\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D."
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: Who does Raymond prefer to continue his relationship with among Jason, Amaya, Brittany, and Tacara?"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {\"CLIP_1\": [\"<character_7> is visibly upset and crying, wearing a teal blue sweater and large silver hoop earrings.\", \"<character_7> tells Takara that she is pregnant.\", \"Takara reacts with shock and concern, asking <character_7> if the baby's father is her fiancé, Raymond.\", \"<character_7> confirms that the baby's father is Raymond.\", \"Takara covers her mouth with her hands, appearing distressed.\", \"Raymond walks onto the stage, wearing a green sweater and dark pants.\", \"The Maury Povich show host introduces Raymond to Takara and <character_7>.\", \"Takara confronts Raymond, expressing her anger and disappointment.\", \"Raymond apologizes to Takara.\", \"Takara tells Raymond that she is angry and that he has lied to her.\", \"A still image of Jayson, Takara's boyfriend at the time, is shown.\", \"Takara tells Jayson that she had an affair with Raymond for a year.\", \"Jayson walks onto the stage and confronts Takara.\", \"Takara tells Jayson that the baby might not be his.\", \"The scene takes place on a stage set with a brick wall backdrop and a red carpet.\", \"The show's logo, 'maury', is displayed prominently.\", \"<character_7> is emotionally vulnerable and expressive.\", \"<character_7> prioritizes honesty and transparency in relationships.\", \"Takara is assertive and confrontational in interpersonal conflicts.\", \"Raymond is remorseful and seeks reconciliation.\", \"Jayson is protective of his partner and invested in the truth of the situation.\", \"The Maury Povich show host facilitates the interaction between the individuals, acting as a neutral mediator in their conflict.\", \"A power imbalance exists between Takara and Raymond, with Takara holding the power to confront and ostracize Raymond due to his deception.\", \"The interaction between Takara and Jayson reveals a complex relationship dynamic, characterized by trust issues and a need for emotional support.\", \"The central theme revolves around a paternity dispute and its impact on relationships.\", \"The narrative unfolds through a sequence of reveals, confrontations, and emotional reactions.\", \"The scene's tone is charged with tension, anger, and disappointment.\", \"A power dynamic emerges, with the pregnant woman holding the leverage to control the narrative and relationships.\", \"The confrontation escalates due to the conflicting claims regarding the baby's father.\", \"The video depicts a typical scene from a daytime talk show, likely focusing on relationship drama and personal conflicts.\", \"The show utilizes dramatic reveals and confrontations to heighten emotional impact and engage viewers.\", \"The 'Last Appearance' label suggests a recurring segment or theme within the show, possibly involving guest returns or revisiting past stories.\", \"The show's format encourages emotional expression and personal disclosure, creating a sense of intimacy and relatability for the audience.\", \"The presence of a studio audience contributes to the show's dynamic, creating a sense of shared experience and reactions to the unfolding events.\"], \"CLIP_3\": [\"<character_1> sits in a beige armchair, wearing a black zip-up jacket.\", \"A woman in a red and black plaid shirt sits next to <character_1>.\", \"Behind them, a brick wall backdrop features a large window and a screen.\", \"The screen displays <character_0> and <character_1>.\", \"<character_1> introduces <character_0> and <character_1> as Raymond and Jason.\", \"<character_1> mentions that everyone has taken a paternity test, with results to be revealed later.\", \"<character_1> introduces the woman in the red and black plaid shirt as Brittany.\", \"<character_1>, wearing glasses and a purple striped shirt, is shown in the audience.\", \"<character_1> asks <character_1> if there's any possibility of getting closer to <character_0> and <character_1>.\", \"<character_1> says they have been working on their relationship before, and told her they could try to get back together, but she still isn't ready to trust her.\", \"<character_1>'s name is Brittney.\", \"<character_1> is Tacara's sister.\", \"<character_1> is hurt by her sister's relationship with <character_0> and <character_1>.\", \"<character_0>'s name is Raymond.\", \"<character_1>'s name is Jason.\", \"<character_0> and <character_1> are cousins.\", \"<character_1> facilitates the conversation and guides the discussion.\", \"A strained relationship exists between <character_1> and <character_1> due to <character_1>'s sister's relationship with <character_0> and <character_1>.\", \"<character_0> and <character_1> appear to be seeking reconciliation with <character_1> and <character_1>.\", \"The scene centers on a paternity test reveal, creating suspense and anticipation.\", \"The narrative unfolds through a structured sequence: introduction of participants, background information, and a direct question prompting emotional response.\", \"The overall tone is emotionally charged, balancing anticipation with underlying tension and vulnerability.\", \"The scene's dynamics are influenced by past relationships and trust issues, impacting the potential for reconciliation.\", \"The show likely belongs to the reality TV genre, focusing on interpersonal relationships and dramatic reveals.\", \"The show uses a common reality TV trope of bringing in family members to address relationship issues.\", \"Paternity tests are a common tool in reality TV for resolving relationship disputes and revealing hidden truths.\", \"The show's format involves pre-recorded segments with audience reactions, typical of a talk show or reality TV program.\", \"The host, <character_1>, plays a crucial role in guiding the conversation and eliciting emotional responses from the participants and audience.\", \"The audience's presence contributes to the overall atmosphere and emotional intensity of the show, as seen in their reactions.\", \"The show's title, 'Is My Sister's Fiance or My Ex My Baby's Father?', reflects a common family conflict involving infidelity and trust.\"]}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Answer]\nContent: C"
+      }
+    ]
+  },
+  "error_type": null,
+  "seconds": 6.944472607021453,
+  "condition": "memory",
+  "tools": {
+    "Search": 1,
+    "Answer": 1,
+    "other": 0,
+    "retrieved_unique_clips": [
+      "CLIP_1",
+      "CLIP_3"
+    ],
+    "empty_searches": 0
+  }
+}

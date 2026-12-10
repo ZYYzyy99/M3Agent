@@ -1,0 +1,9 @@
+{
+  "files": {
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/data/assessments/shawshank_custom_v1/questions.json": "3e66c95f8ba4e6a159dcd36c0e957f706c790d037014aa094469078479c4a4a9",
+    "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/data/assessments/shawshank_custom_v1/references.private.json": "a46f9b949e7cc3f6ae5ed055b5dde9ad7f7c45c6f36de7b6b2bd464e9ad7f789"
+  },
+  "planned": 10,
+  "answers_supplied_to_model": false,
+  "prompt_source": "unchanged prior assessment question/options and instructions"
+}

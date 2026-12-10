@@ -1,0 +1,81 @@
+{
+  "directional_edge_entries": 8388,
+  "unique_undirected_relationships_all_weights": 4194,
+  "unique_undirected_positive_relationships": 4194,
+  "isolated_positive_edge_nodes": 5133,
+  "isolated_node_ratio": 0.5824350391467151,
+  "isolated_by_type": {
+    "episodic": 2067,
+    "semantic": 3053,
+    "img": 13
+  },
+  "nodes_by_type": {
+    "voice": 74,
+    "episodic": 4039,
+    "semantic": 4628,
+    "img": 72
+  },
+  "isolated_ratio_by_type": {
+    "voice": 0.0,
+    "episodic": 0.5117603367170092,
+    "semantic": 0.6596802074330165,
+    "img": 0.18055555555555555
+  },
+  "effective_edge_definition": "positive numeric weight and both endpoints present; directions deduplicated by unordered endpoint pair",
+  "vector_counts_by_type_dimension": [
+    {
+      "node_type": "voice",
+      "dimension": 192,
+      "vector_count": 346
+    },
+    {
+      "node_type": "episodic",
+      "dimension": 1024,
+      "vector_count": 4039
+    },
+    {
+      "node_type": "semantic",
+      "dimension": 1024,
+      "vector_count": 4628
+    },
+    {
+      "node_type": "img",
+      "dimension": 512,
+      "vector_count": 312
+    }
+  ],
+  "vector_storage_containers": [
+    {
+      "node_type": "voice",
+      "container": "list",
+      "explicit_dtype": null,
+      "dtype_reason": "not_applicable; Python container has no explicit array dtype",
+      "count": 346
+    },
+    {
+      "node_type": "episodic",
+      "container": "list",
+      "explicit_dtype": null,
+      "dtype_reason": "not_applicable; Python container has no explicit array dtype",
+      "count": 4039
+    },
+    {
+      "node_type": "semantic",
+      "container": "list",
+      "explicit_dtype": null,
+      "dtype_reason": "not_applicable; Python container has no explicit array dtype",
+      "count": 4628
+    },
+    {
+      "node_type": "img",
+      "container": "list",
+      "explicit_dtype": null,
+      "dtype_reason": "not_applicable; Python container has no explicit array dtype",
+      "count": 312
+    }
+  ],
+  "source_graph_path": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/runs/m3-rebench-20261206-shawshank/memory.pkl",
+  "source_graph_sha256": "dea262a1670ba75058372cb1a13dbfdf87726887e742e8e432aea629df129c8a",
+  "automatic_character_count": 79,
+  "automatic_character_count_is_not_person_ground_truth": true
+}

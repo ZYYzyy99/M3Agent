@@ -1,0 +1,143 @@
+{
+  "id": "lvbench-5087",
+  "type": "mcq",
+  "prompt": "What's the relationship between Brad and Lily?\n(A) Mother and son\n(B) Sister and brother\n(C) Couple\n(D) Grandma and grandchind\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D.",
+  "options": null,
+  "reference": {
+    "answer": "A"
+  },
+  "time_reference": "43:52-46:10",
+  "answer": "A",
+  "predicted": "A",
+  "result_valid": true,
+  "correct": true,
+  "grade_status": "automatic_option_comparison",
+  "trace": {
+    "status": "answered",
+    "question": "What's the relationship between Brad and Lily?\n(A) Mother and son\n(B) Sister and brother\n(C) Couple\n(D) Grandma and grandchind\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D.",
+    "answer": "A",
+    "trace": [
+      {
+        "round": 1,
+        "action": "Search",
+        "content": "What is the relationship between Brad and Lily?",
+        "retrieved_memories": {
+          "CLIP_92": [
+            "<character_1> introduces <character_1>, who is identified as Brad's mother.",
+            "<character_1> is wearing a black shirt.",
+            "<character_1> asks <character_1> if <character_1> has ever met Brad's child.",
+            "<character_1> replies, 'Have I?'",
+            "<character_1> says, 'I've never met him, ma'am. I've never gotten to hold him in my arms.'",
+            "<character_1> continues, 'I haven't gotten…'",
+            "<character_1> interrupts <character_1> and asks, 'What's that?'",
+            "<character_1> holds up a white and gray stuffed animal.",
+            "<character_1> says, 'This is a toy. I want him to have something that is for Ms. Daddy.'",
+            "<character_1> then introduces <face_3198>.",
+            "<face_3198> is identified as Amanda.",
+            "<face_3198> is wearing a blue shirt.",
+            "<character_1> says, 'Breaking my heart that Brad's playing the victim when I never did anything wrong, I never cheated on him. I'm sick and tired of him telling lies.'",
+            "<character_1> continues, 'Brad's lying when he says I cheated on him. He needs to stop playing the victim.'",
+            "<character_1> is wearing a dark shirt.",
+            "<character_1> is shown in a separate interview setting with a patterned background.",
+            "<character_1> expresses a desire for connection with her grandson.",
+            "<character_1> appears to be emotionally distressed by the situation.",
+            "<character_1> is involved in a conflict with <face_3198> regarding paternity.",
+            "<face_3198> is named Amanda.",
+            "<face_3198> is defensive and assertive in her communication.",
+            "<character_1> expresses a strong emotional attachment to her partner.",
+            "<character_1> is sentimental and thoughtful.",
+            "<character_1> acts as a neutral facilitator in the conflict between <character_1> and <face_3198>.",
+            "A power imbalance exists between <character_1> and <face_3198>, with <character_1> leveraging the child's well-being to exert pressure.",
+            "The interaction between <character_1> and <face_3198> is marked by conflict, accusations, and a lack of mutual trust.",
+            "<character_1> is excluded from the direct conflict between <character_1> and <face_3198>, but their emotional involvement suggests a close relationship with the family.",
+            "The video centers on a paternity dispute and the emotional impact on those involved.",
+            "The narrative unfolds through a structured format: introduction of key individuals, presentation of conflicting claims, and emotional expressions.",
+            "The overall tone is tense and emotionally charged, reflecting the gravity of the situation and the strong feelings involved.",
+            "A power dynamic is evident, with one party leveraging the child's well-being to exert pressure on the other.",
+            "The video likely comes from a daytime talk show, given its conversational format, studio setting, and audience presence.",
+            "The show likely deals with interpersonal conflicts and relationship issues, as evidenced by the paternity dispute and emotional expressions.",
+            "The segment demonstrates a common talk show practice of addressing personal grievances and offering emotional support to guests.",
+            "The use of a stuffed animal as a symbolic gesture reflects a cultural norm of expressing care and affection, especially in the context of family relationships.",
+            "The show's format likely involves personal interviews, conflict resolution attempts, and audience participation, as suggested by the presence of <character_1> and the audience reactions."
+          ],
+          "CLIP_93": [
+            "<character_1> states that when she told Brad she was pregnant, he didn't want anything to do with her.",
+            "<character_1> says that Brad blocked her on Facebook and turned his back on her.",
+            "A woman with short, curly hair and glasses, wearing a red shirt, is shown in what appears to be an appliance store.",
+            "<character_1> expresses frustration with Brad’s mother, Lily, saying she needs to mind her own business.",
+            "<character_1> tells Lily to stay out of her business and that Brad is a grown man who needs to take care of his own problems.",
+            "<character_1> asserts her belief that Brad is the father of her baby, Cameron, and that she will prove it.",
+            "A baby, Cameron, is shown lying on a couch, smiling and holding a colorful stuffed animal.",
+            "A man in a dark shirt is shown on the show set.",
+            "<character_1>, wearing a dark blue top, walks onto the set.",
+            "<character_1> is identified as Amanda and is told she is positive that Brad is her baby's father.",
+            "<character_1> confronts Brad, who is wearing a dark shirt and jeans, yelling that he never cheated on her.",
+            "Brad denies any wrongdoing, saying 'I never did nothing.'",
+            "Brad tells <character_1> that he took care of her.",
+            "The audience reacts with a mixture of shock, amusement, and support as the confrontation unfolds.",
+            "<character_1>'s name is Amanda.",
+            "<character_1> is assertive and determined to prove her claim.",
+            "<character_1> appears to value family and motherhood.",
+            "Brad appears evasive and defensive when confronted.",
+            "Brad seems to prioritize personal responsibility.",
+            "Lily, Brad's mother, appears to meddle in <character_1>'s personal life.",
+            "The interaction between <character_1> and Brad is characterized by conflict and accusations of infidelity.",
+            "The confrontation between <character_1> and Brad escalates quickly, indicating a pre-existing tension.",
+            "<character_1>'s interaction with Lily reveals a strained relationship marked by disapproval and a lack of respect.",
+            "The central conflict revolves around a disputed paternity and the resulting tension between the individuals involved.",
+            "The narrative unfolds through a sequence of escalating confrontations, culminating in a public airing of personal grievances.",
+            "The scene's tone is charged with emotion, transitioning from accusations and defensiveness to a heightened sense of drama.",
+            "The confrontation escalates due to the emotional responses of the individuals involved, leading to a public display of conflict.",
+            "The audience's reactions amplify the dramatic tension, reflecting their engagement with the unfolding conflict.",
+            "The video likely comes from a daytime talk show, given its studio setting, audience, and confrontational style.",
+            "The show likely deals with relationship and family drama, based on the interpersonal conflicts and emotional displays.",
+            "The show's format likely involves personal accusations and emotional confrontations, designed to create dramatic tension and audience engagement.",
+            "The presence of a baby suggests the discussion revolves around family dynamics and potentially custody or paternity issues.",
+            "The use of a studio audience is a common convention in talk shows to amplify reactions and create a sense of shared experience.",
+            "The show's production style, including lighting and camera angles, aims to highlight emotional moments and enhance the dramatic impact of the confrontation."
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "action": "Answer",
+        "content": "A"
+      }
+    ],
+    "conversations": [
+      {
+        "role": "system",
+        "content": "You are given a question and some relevant knowledge. Your task is to reason about whether the provided knowledge is sufficient to answer the question. If it is sufficient, output [Answer] followed by the answer. If it is not sufficient, output [Search] and generate a query that will be encoded into embeddings for a vector similarity search. The query will help retrieve additional information from a memory bank.\n\nQuestion: What's the relationship between Brad and Lily?\n(A) Mother and son\n(B) Sister and brother\n(C) Couple\n(D) Grandma and grandchind\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D."
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: What is the relationship between Brad and Lily?"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {\"CLIP_92\": [\"<character_1> introduces <character_1>, who is identified as Brad's mother.\", \"<character_1> is wearing a black shirt.\", \"<character_1> asks <character_1> if <character_1> has ever met Brad's child.\", \"<character_1> replies, 'Have I?'\", \"<character_1> says, 'I've never met him, ma'am. I've never gotten to hold him in my arms.'\", \"<character_1> continues, 'I haven't gotten…'\", \"<character_1> interrupts <character_1> and asks, 'What's that?'\", \"<character_1> holds up a white and gray stuffed animal.\", \"<character_1> says, 'This is a toy. I want him to have something that is for Ms. Daddy.'\", \"<character_1> then introduces <face_3198>.\", \"<face_3198> is identified as Amanda.\", \"<face_3198> is wearing a blue shirt.\", \"<character_1> says, 'Breaking my heart that Brad's playing the victim when I never did anything wrong, I never cheated on him. I'm sick and tired of him telling lies.'\", \"<character_1> continues, 'Brad's lying when he says I cheated on him. He needs to stop playing the victim.'\", \"<character_1> is wearing a dark shirt.\", \"<character_1> is shown in a separate interview setting with a patterned background.\", \"<character_1> expresses a desire for connection with her grandson.\", \"<character_1> appears to be emotionally distressed by the situation.\", \"<character_1> is involved in a conflict with <face_3198> regarding paternity.\", \"<face_3198> is named Amanda.\", \"<face_3198> is defensive and assertive in her communication.\", \"<character_1> expresses a strong emotional attachment to her partner.\", \"<character_1> is sentimental and thoughtful.\", \"<character_1> acts as a neutral facilitator in the conflict between <character_1> and <face_3198>.\", \"A power imbalance exists between <character_1> and <face_3198>, with <character_1> leveraging the child's well-being to exert pressure.\", \"The interaction between <character_1> and <face_3198> is marked by conflict, accusations, and a lack of mutual trust.\", \"<character_1> is excluded from the direct conflict between <character_1> and <face_3198>, but their emotional involvement suggests a close relationship with the family.\", \"The video centers on a paternity dispute and the emotional impact on those involved.\", \"The narrative unfolds through a structured format: introduction of key individuals, presentation of conflicting claims, and emotional expressions.\", \"The overall tone is tense and emotionally charged, reflecting the gravity of the situation and the strong feelings involved.\", \"A power dynamic is evident, with one party leveraging the child's well-being to exert pressure on the other.\", \"The video likely comes from a daytime talk show, given its conversational format, studio setting, and audience presence.\", \"The show likely deals with interpersonal conflicts and relationship issues, as evidenced by the paternity dispute and emotional expressions.\", \"The segment demonstrates a common talk show practice of addressing personal grievances and offering emotional support to guests.\", \"The use of a stuffed animal as a symbolic gesture reflects a cultural norm of expressing care and affection, especially in the context of family relationships.\", \"The show's format likely involves personal interviews, conflict resolution attempts, and audience participation, as suggested by the presence of <character_1> and the audience reactions.\"], \"CLIP_93\": [\"<character_1> states that when she told Brad she was pregnant, he didn't want anything to do with her.\", \"<character_1> says that Brad blocked her on Facebook and turned his back on her.\", \"A woman with short, curly hair and glasses, wearing a red shirt, is shown in what appears to be an appliance store.\", \"<character_1> expresses frustration with Brad’s mother, Lily, saying she needs to mind her own business.\", \"<character_1> tells Lily to stay out of her business and that Brad is a grown man who needs to take care of his own problems.\", \"<character_1> asserts her belief that Brad is the father of her baby, Cameron, and that she will prove it.\", \"A baby, Cameron, is shown lying on a couch, smiling and holding a colorful stuffed animal.\", \"A man in a dark shirt is shown on the show set.\", \"<character_1>, wearing a dark blue top, walks onto the set.\", \"<character_1> is identified as Amanda and is told she is positive that Brad is her baby's father.\", \"<character_1> confronts Brad, who is wearing a dark shirt and jeans, yelling that he never cheated on her.\", \"Brad denies any wrongdoing, saying 'I never did nothing.'\", \"Brad tells <character_1> that he took care of her.\", \"The audience reacts with a mixture of shock, amusement, and support as the confrontation unfolds.\", \"<character_1>'s name is Amanda.\", \"<character_1> is assertive and determined to prove her claim.\", \"<character_1> appears to value family and motherhood.\", \"Brad appears evasive and defensive when confronted.\", \"Brad seems to prioritize personal responsibility.\", \"Lily, Brad's mother, appears to meddle in <character_1>'s personal life.\", \"The interaction between <character_1> and Brad is characterized by conflict and accusations of infidelity.\", \"The confrontation between <character_1> and Brad escalates quickly, indicating a pre-existing tension.\", \"<character_1>'s interaction with Lily reveals a strained relationship marked by disapproval and a lack of respect.\", \"The central conflict revolves around a disputed paternity and the resulting tension between the individuals involved.\", \"The narrative unfolds through a sequence of escalating confrontations, culminating in a public airing of personal grievances.\", \"The scene's tone is charged with emotion, transitioning from accusations and defensiveness to a heightened sense of drama.\", \"The confrontation escalates due to the emotional responses of the individuals involved, leading to a public display of conflict.\", \"The audience's reactions amplify the dramatic tension, reflecting their engagement with the unfolding conflict.\", \"The video likely comes from a daytime talk show, given its studio setting, audience, and confrontational style.\", \"The show likely deals with relationship and family drama, based on the interpersonal conflicts and emotional displays.\", \"The show's format likely involves personal accusations and emotional confrontations, designed to create dramatic tension and audience engagement.\", \"The presence of a baby suggests the discussion revolves around family dynamics and potentially custody or paternity issues.\", \"The use of a studio audience is a common convention in talk shows to amplify reactions and create a sense of shared experience.\", \"The show's production style, including lighting and camera angles, aims to highlight emotional moments and enhance the dramatic impact of the confrontation.\"]}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Answer]\nContent: A"
+      }
+    ]
+  },
+  "error_type": null,
+  "seconds": 2.281260094983736,
+  "condition": "memory",
+  "tools": {
+    "Search": 1,
+    "Answer": 1,
+    "other": 0,
+    "retrieved_unique_clips": [
+      "CLIP_92",
+      "CLIP_93"
+    ],
+    "empty_searches": 0
+  }
+}

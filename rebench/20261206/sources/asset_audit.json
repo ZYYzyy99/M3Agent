@@ -1,0 +1,395 @@
+{
+  "utc": "2026-12-06T15:08:45.292727+00:00",
+  "status": "verified",
+  "files": [
+    {
+      "path": "/NVME2/liangh/models/ERes2NetV2/pretrained_eres2netv2.ckpt",
+      "bytes": 71768231,
+      "sha256": "0eb4057106b2573dd7b132cf0c36273ab29afd192c1610f80baa9c556dbb963c",
+      "mtime_ns": 1796360338126264081,
+      "matches_deployment_manifest": true
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/added_tokens.json",
+      "bytes": 579,
+      "sha256": "e81a2cc3bd867a1217019eed202d1d8a07e1063ece716f22060dda14f6cc07d8",
+      "mtime_ns": 1796360396122261932
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/chat_template.json",
+      "bytes": 1434,
+      "sha256": "c35e884785b44e1614d55aa6570a00400648abf67fc7f48c33be46c5303a11ee",
+      "mtime_ns": 1796360396126261932
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/config.json",
+      "bytes": 2605,
+      "sha256": "64003c8444da4941753d3d0d8388ed9b242c89b8177fad0bb90a545b031b11ae",
+      "mtime_ns": 1796360396118261932
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/generation_config.json",
+      "bytes": 74,
+      "sha256": "b9acf52072249e0e1850541d51ca4c85a30b9d7e23c2f2093ec0fb4139059ac7",
+      "mtime_ns": 1796360395958261938
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/model-00001-of-00004.safetensors",
+      "bytes": 4985047208,
+      "sha256": "85a7ac8f5ed46438836123b35e902c4d8313da5a949afe1ba6e7bf95a0ae5371",
+      "mtime_ns": 1796364302882117153,
+      "matches_deployment_manifest": true,
+      "tensors": {
+        "checkpoint_tensor_elements": 2492465664,
+        "by_prefix": {
+          "audio_tower": 639647232,
+          "model": 1176268288,
+          "visual": 676550144
+        },
+        "stored_dtype_elements": {
+          "BF16": 2492465664
+        },
+        "tensor_count": 1041,
+        "scope": "checkpoint stored tensors; includes any buffers/constants present; not an exact trainable-parameter count"
+      }
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/model-00002-of-00004.safetensors",
+      "bytes": 4991495784,
+      "sha256": "6bcf8484e20df150fdd55e83c735cde956c154409b01fedf8f5851350f60b219",
+      "mtime_ns": 1796364308038116962,
+      "matches_deployment_manifest": true,
+      "tensors": {
+        "checkpoint_tensor_elements": 2495740416,
+        "by_prefix": {
+          "model": 2495740416
+        },
+        "stored_dtype_elements": {
+          "BF16": 2495740416
+        },
+        "tensor_count": 131,
+        "scope": "checkpoint stored tensors; includes any buffers/constants present; not an exact trainable-parameter count"
+      }
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/model-00003-of-00004.safetensors",
+      "bytes": 4991495888,
+      "sha256": "807c99ecd07c33b4bccdac21bd23bd6c3669bb0b5f59b99c74e1413e94e604c3",
+      "mtime_ns": 1796364306970117002,
+      "matches_deployment_manifest": true,
+      "tensors": {
+        "checkpoint_tensor_elements": 2495740416,
+        "by_prefix": {
+          "model": 2495740416
+        },
+        "stored_dtype_elements": {
+          "BF16": 2495740416
+        },
+        "tensor_count": 131,
+        "scope": "checkpoint stored tensors; includes any buffers/constants present; not an exact trainable-parameter count"
+      }
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/model-00004-of-00004.safetensors",
+      "bytes": 2895739720,
+      "sha256": "9463d05a23111fa1313e040d89365617270531966a0092014a14c43d58515863",
+      "mtime_ns": 1796363224126157130,
+      "matches_deployment_manifest": true,
+      "tensors": {
+        "checkpoint_tensor_elements": 1447867392,
+        "by_prefix": {
+          "lm_head": 544997376,
+          "model": 902870016
+        },
+        "stored_dtype_elements": {
+          "BF16": 1447867392
+        },
+        "tensor_count": 43,
+        "scope": "checkpoint stored tensors; includes any buffers/constants present; not an exact trainable-parameter count"
+      }
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/model.safetensors.index.json",
+      "bytes": 108257,
+      "sha256": "32ed63c6eed3f36ecb72cdd77ad19f7b2533cb693148a4f8c953fac708866576",
+      "mtime_ns": 1796360397366261886
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/preprocessor_config.json",
+      "bytes": 667,
+      "sha256": "b47055ce61463ce143e9aab741d55c0aa520801a0a5d63be73c5b17cecb6bc69",
+      "mtime_ns": 1796360397146261894
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/special_tokens_map.json",
+      "bytes": 833,
+      "sha256": "db7fd39f5dc9ee37998c3ed04e3a3386989182a550064d2a2a9af16822cf22f4",
+      "mtime_ns": 1796360397146261894
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/tokenizer.json",
+      "bytes": 11421870,
+      "sha256": "8441917e39ae0244e06d704b95b3124795cec478e297f9afac39ba670d7e9d99",
+      "mtime_ns": 1796360418142261116
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/tokenizer_config.json",
+      "bytes": 6470,
+      "sha256": "138a1def693a650d810b128b05f83e2109289c5cb354193b7646b41febf9f356",
+      "mtime_ns": 1796360398134261857
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/trainer_state.json",
+      "bytes": 512878,
+      "sha256": "6d43b9aa9cfc416b769b0db21f40617477c8cfe58edfe470466f62be136725c4",
+      "mtime_ns": 1796360398474261845
+    },
+    {
+      "path": "/NVME2/liangh/models/M3-Agent-Memorization/vocab.json",
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "mtime_ns": 1796360399414261810
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/1_Pooling/config.json",
+      "bytes": 313,
+      "sha256": "37bf193fa101f19101bfad9c31d3eb0f786e247b7b1e5cb7f007d730eed1ddbd",
+      "mtime_ns": 1796371991293832232
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/config.json",
+      "bytes": 727,
+      "sha256": "b5bf1f51fc45be473a54718cef92448d90a1be001bf9b9a44b8c7f10a19feaa9",
+      "mtime_ns": 1796371992745832178
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/config_sentence_transformers.json",
+      "bytes": 215,
+      "sha256": "10667c72ddb772627bf1780cb7f86af8e2ae0032b8c243c731172064105c6961",
+      "mtime_ns": 1796371994021832131
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/generation_config.json",
+      "bytes": 117,
+      "sha256": "28396d421a2108acce96383f6a7de78008f7f1b17f807958f3c14c51dbfb65fb",
+      "mtime_ns": 1796371995313832083
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/m3-model-manifest.json",
+      "bytes": 2093,
+      "sha256": "2cf19d04b1071a5d1e4b9807a1ad814b396b772f59806737985c7dbc3f57f261",
+      "mtime_ns": 1796372290737821135
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/model.safetensors",
+      "bytes": 1191586416,
+      "sha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+      "mtime_ns": 1796372278497821589,
+      "tensors": {
+        "checkpoint_tensor_elements": 595776512,
+        "by_prefix": {
+          "embed_tokens": 155309056,
+          "layers": 440466432,
+          "norm": 1024
+        },
+        "stored_dtype_elements": {
+          "BF16": 595776512
+        },
+        "tensor_count": 310,
+        "scope": "checkpoint stored tensors; includes any buffers/constants present; not an exact trainable-parameter count"
+      }
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/modules.json",
+      "bytes": 349,
+      "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+      "mtime_ns": 1796372282793821429
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/tokenizer.json",
+      "bytes": 11423705,
+      "sha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a",
+      "mtime_ns": 1796372287013821273
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/tokenizer_config.json",
+      "bytes": 9706,
+      "sha256": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0",
+      "mtime_ns": 1796372288345821224
+    },
+    {
+      "path": "/NVME2/liangh/models/Qwen3-Embedding-0.6B/vocab.json",
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "mtime_ns": 1796372290721821136
+    },
+    {
+      "path": "/NVME2/liangh/models/faster-whisper-large-v3/config.json",
+      "bytes": 2394,
+      "sha256": "a9306624f5ec14270a014b647e5c316b6e03a662c369758d1b90697a7b0655b9",
+      "mtime_ns": 1796372292825821058
+    },
+    {
+      "path": "/NVME2/liangh/models/faster-whisper-large-v3/m3-model-manifest.json",
+      "bytes": 1122,
+      "sha256": "f41c04e71ac01620ca04124cebebe85352ce30be5cd0d3664e12f4d156e5ddd8",
+      "mtime_ns": 1796373004157794697
+    },
+    {
+      "path": "/NVME2/liangh/models/faster-whisper-large-v3/model.bin",
+      "bytes": 3087284237,
+      "sha256": "69f74147e3334731bc3a76048724833325d2ec74642fb52620eda87352e3d4f1",
+      "mtime_ns": 1796372991821795154
+    },
+    {
+      "path": "/NVME2/liangh/models/faster-whisper-large-v3/preprocessor_config.json",
+      "bytes": 340,
+      "sha256": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711",
+      "mtime_ns": 1796373000217794843
+    },
+    {
+      "path": "/NVME2/liangh/models/faster-whisper-large-v3/tokenizer.json",
+      "bytes": 2480617,
+      "sha256": "6d8cbd7cd0d8d5815e478dac67b85a26bbe77c1f5e0c6d76d1ce2abc0e5f21ca",
+      "mtime_ns": 1796373002237794768
+    },
+    {
+      "path": "/NVME2/liangh/models/faster-whisper-large-v3/vocabulary.json",
+      "bytes": 1068114,
+      "sha256": "c69260f2ab26d659b7c398f9a2b2b48ed0df16c3b47d7326782fd9cba71690c1",
+      "mtime_ns": 1796373004153794697
+    },
+    {
+      "path": "/NVME2/liangh/models/insightface/models/buffalo_l/1k3d68.onnx",
+      "bytes": 143607619,
+      "sha256": "df5c06b8a0c12e422b2ed8947b8869faa4105387f199c477af038aa01f9a45cc",
+      "mtime_ns": 1796360492394258364,
+      "matches_deployment_manifest": true,
+      "onnx_initializer_elements": 35892921,
+      "initializer_scope": "ONNX initializers including constants; not exact trainable parameter count"
+    },
+    {
+      "path": "/NVME2/liangh/models/insightface/models/buffalo_l/2d106det.onnx",
+      "bytes": 5030888,
+      "sha256": "f001b856447c413801ef5c42091ed0cd516fcd21f2d6b79635b1e733a7109dbf",
+      "mtime_ns": 1796360491298258405,
+      "matches_deployment_manifest": true,
+      "onnx_initializer_elements": 1252566,
+      "initializer_scope": "ONNX initializers including constants; not exact trainable parameter count"
+    },
+    {
+      "path": "/NVME2/liangh/models/insightface/models/buffalo_l/det_10g.onnx",
+      "bytes": 16923827,
+      "sha256": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+      "mtime_ns": 1796360491438258400,
+      "matches_deployment_manifest": true,
+      "onnx_initializer_elements": 4225835,
+      "initializer_scope": "ONNX initializers including constants; not exact trainable parameter count"
+    },
+    {
+      "path": "/NVME2/liangh/models/insightface/models/buffalo_l/genderage.onnx",
+      "bytes": 1322532,
+      "sha256": "4fde69b1c810857b88c64a335084f1c3fe8f01246c9a191b48c7bb756d6652fb",
+      "mtime_ns": 1796360491258258406,
+      "matches_deployment_manifest": true,
+      "onnx_initializer_elements": 325141,
+      "initializer_scope": "ONNX initializers including constants; not exact trainable parameter count"
+    },
+    {
+      "path": "/NVME2/liangh/models/insightface/models/buffalo_l/w600k_r50.onnx",
+      "bytes": 174383860,
+      "sha256": "4c06341c33c2ca1f86781dab0e829f88ad5b64be9fba56e56bc9ebdefc619e43",
+      "mtime_ns": 1796360493562258321,
+      "matches_deployment_manifest": true,
+      "onnx_initializer_elements": 43590976,
+      "initializer_scope": "ONNX initializers including constants; not exact trainable parameter count"
+    },
+    {
+      "path": "/NVME2/liangh/models/speaker-diarization-community-1/config.yaml",
+      "bytes": 444,
+      "sha256": "5ce2bfa9a938dc132cec1172592d65173cbb8f444ea1e4133f10f9391de155be",
+      "mtime_ns": 1796372730945804821
+    },
+    {
+      "path": "/NVME2/liangh/models/speaker-diarization-community-1/embedding/pytorch_model.bin",
+      "bytes": 26646242,
+      "sha256": "6f10ff60898a1d185fa22e1d11e0bfa8a92efec811f11bca48cb8cafebefd929",
+      "mtime_ns": 1796372731177804813
+    },
+    {
+      "path": "/NVME2/liangh/models/speaker-diarization-community-1/m3-model-manifest.json",
+      "bytes": 1195,
+      "sha256": "87c88c1ac12dd28376c22f3a9a47496c939338030409941193944575da74d4e1",
+      "mtime_ns": 1796372730945804821
+    },
+    {
+      "path": "/NVME2/liangh/models/speaker-diarization-community-1/segmentation/pytorch_model.bin",
+      "bytes": 5906507,
+      "sha256": "7ad24338d844fb95985486eb1a464e32d229f6d7a03c9abe60f978bacf3f816e",
+      "mtime_ns": 1796372731225804811
+    },
+    {
+      "path": "/NVME2/liangh/models/wav2vec2-base-960h/config.json",
+      "bytes": 1596,
+      "sha256": "d3ec255c063d9f95057b553b19c20135b259875834a4fe9deb218a6be25b4cf3",
+      "mtime_ns": 1796373006285794618
+    },
+    {
+      "path": "/NVME2/liangh/models/wav2vec2-base-960h/feature_extractor_config.json",
+      "bytes": 158,
+      "sha256": "d3de0c797bf9b65f90bc65c30cb7b303ebeda341f6fc80af33628c4b26b95632",
+      "mtime_ns": 1796373007365794578
+    },
+    {
+      "path": "/NVME2/liangh/models/wav2vec2-base-960h/m3-model-manifest.json",
+      "bytes": 1520,
+      "sha256": "325836014096f9b319ed05925f0439895d6aeed2781cc9e679025595cae96f99",
+      "mtime_ns": 1796373093873791372
+    },
+    {
+      "path": "/NVME2/liangh/models/wav2vec2-base-960h/model.safetensors",
+      "bytes": 377607901,
+      "sha256": "8aa76ab2243c81747a1f832954586bc566090c83a0ac167df6f31f0fa917d74a",
+      "mtime_ns": 1796373088789791560,
+      "tensors": {
+        "checkpoint_tensor_elements": 94395552,
+        "by_prefix": {
+          "lm_head": 24608,
+          "wav2vec2": 94370944
+        },
+        "stored_dtype_elements": {
+          "F32": 94395552
+        },
+        "tensor_count": 212,
+        "scope": "checkpoint stored tensors; includes any buffers/constants present; not an exact trainable-parameter count"
+      }
+    },
+    {
+      "path": "/NVME2/liangh/models/wav2vec2-base-960h/preprocessor_config.json",
+      "bytes": 159,
+      "sha256": "b225d617c025463b9e157e06afea8b90dc7078fc70b013c533328423e0486b4a",
+      "mtime_ns": 1796373090741791488
+    },
+    {
+      "path": "/NVME2/liangh/models/wav2vec2-base-960h/special_tokens_map.json",
+      "bytes": 85,
+      "sha256": "bb7068de1150661a10b55f9e4b12a0e77af8bf91f5e45e1b58afaf1d0e17f675",
+      "mtime_ns": 1796373091673791453
+    },
+    {
+      "path": "/NVME2/liangh/models/wav2vec2-base-960h/tokenizer_config.json",
+      "bytes": 163,
+      "sha256": "dc790594f5bc351a4311c6624f40acd95850d4aaf2a5cb3c656c9b610720b608",
+      "mtime_ns": 1796373092745791414
+    },
+    {
+      "path": "/NVME2/liangh/models/wav2vec2-base-960h/vocab.json",
+      "bytes": 291,
+      "sha256": "19727f8944fe6459fc3f240ae2c198395b740f6a029bd23e06656266b83bcf64",
+      "mtime_ns": 1796373093873791372
+    }
+  ],
+  "memory_repository": "ByteDance-Seed/M3-Agent-Memorization",
+  "memory_revision": "01480de764d07144bc4716c5610ef97684a27b58",
+  "deployment_model_manifest_sha256": "6f15f26e4fb6ac2c6c5cc9b80f9f6ce7b0ae8eaa9ee8e99192bf0e017d6787a5"
+}

@@ -1,0 +1,299 @@
+{
+  "utc": "2026-12-07T05:07:51.143816+00:00",
+  "execution_acceptance_pass": true,
+  "all_metrics_complete": false,
+  "core_raw_measurement_completeness": true,
+  "checks": {
+    "frozen_source_hashes_unchanged": true,
+    "audited_asset_stats_unchanged": true,
+    "question_source_hashes_unchanged": true,
+    "original_videos_sha256_unchanged": true,
+    "no_memory_has_no_retrieved_content": true,
+    "expected_clip_counts": true,
+    "expected_question_counts": true,
+    "all_per_video_execution_checks": true,
+    "no_invented_api_cost": true
+  },
+  "videos": {
+    "796": {
+      "checks": {
+        "terminal_complete": true,
+        "counts_conserved": true,
+        "starts_from_zero_and_full_video": true,
+        "new_run_paths_only": true,
+        "all_clip_caches_present": true,
+        "graph_sha256_matches_reload_evidence": true,
+        "no_duplicate_event_ids": true,
+        "one_canonical_end_per_physical_call": true,
+        "returned_token_observer_checks": true,
+        "question_outputs_or_explicit_failure": true,
+        "resource_data_present": true
+      },
+      "planned_clips": 120,
+      "successful_clips": 120,
+      "main_questions": 3,
+      "valid_main_questions": 3,
+      "monitoring_complete": true,
+      "unknown_memory_attempts": 0,
+      "incomplete_span_count": 0,
+      "source_summary_sha256": "f2856db9c599bf3e491eca20c44880988436ac06674d20718a6e755be8c8bdd0",
+      "actual_returned_api_models": [
+        "deepseek-flash"
+      ]
+    },
+    "830": {
+      "checks": {
+        "terminal_complete": true,
+        "counts_conserved": true,
+        "starts_from_zero_and_full_video": true,
+        "new_run_paths_only": true,
+        "all_clip_caches_present": true,
+        "graph_sha256_matches_reload_evidence": true,
+        "no_duplicate_event_ids": true,
+        "one_canonical_end_per_physical_call": true,
+        "returned_token_observer_checks": true,
+        "question_outputs_or_explicit_failure": true,
+        "resource_data_present": true
+      },
+      "planned_clips": 119,
+      "successful_clips": 119,
+      "main_questions": 3,
+      "valid_main_questions": 3,
+      "monitoring_complete": true,
+      "unknown_memory_attempts": 0,
+      "incomplete_span_count": 0,
+      "source_summary_sha256": "68e4c8affdbc2c7380dd60fd1c9ebd414cf221d1e08418ab6c39e602ca406fa1",
+      "actual_returned_api_models": [
+        "deepseek-flash"
+      ]
+    },
+    "lvbench": {
+      "checks": {
+        "terminal_complete": true,
+        "counts_conserved": true,
+        "starts_from_zero_and_full_video": true,
+        "new_run_paths_only": true,
+        "all_clip_caches_present": true,
+        "graph_sha256_matches_reload_evidence": true,
+        "no_duplicate_event_ids": true,
+        "one_canonical_end_per_physical_call": true,
+        "returned_token_observer_checks": true,
+        "question_outputs_or_explicit_failure": true,
+        "resource_data_present": true
+      },
+      "planned_clips": 110,
+      "successful_clips": 110,
+      "main_questions": 19,
+      "valid_main_questions": 19,
+      "monitoring_complete": true,
+      "unknown_memory_attempts": 0,
+      "incomplete_span_count": 0,
+      "source_summary_sha256": "3812deef6bdbbf12fc67aea201da9973ef1ebb6114a3162535102d54bd6e36bf",
+      "actual_returned_api_models": [
+        "deepseek-flash"
+      ]
+    },
+    "shawshank": {
+      "checks": {
+        "terminal_complete": true,
+        "counts_conserved": true,
+        "starts_from_zero_and_full_video": true,
+        "new_run_paths_only": true,
+        "all_clip_caches_present": true,
+        "graph_sha256_matches_reload_evidence": true,
+        "no_duplicate_event_ids": true,
+        "one_canonical_end_per_physical_call": true,
+        "returned_token_observer_checks": true,
+        "question_outputs_or_explicit_failure": true,
+        "resource_data_present": true
+      },
+      "planned_clips": 286,
+      "successful_clips": 286,
+      "main_questions": 20,
+      "valid_main_questions": 20,
+      "monitoring_complete": true,
+      "unknown_memory_attempts": 0,
+      "incomplete_span_count": 0,
+      "source_summary_sha256": "0239d46ee57a8ba9d83ad1d7a06aeb2a463218673ad8ac98f599327a8ef90149",
+      "actual_returned_api_models": [
+        "deepseek-flash"
+      ]
+    }
+  },
+  "totals": {
+    "planned_clips": 635,
+    "successful_unique_clips": 635,
+    "main_questions": 45,
+    "valid_main_questions": 45,
+    "main_mcq": 35,
+    "short_ungraded": 10,
+    "no_memory_questions": 10
+  },
+  "metric_gaps": {
+    "final_graph_original_save_duration": {
+      "value": null,
+      "reason": "not_recorded",
+      "explanation": "Original final pickle write has no isolated formal timing span; outer stage and checkpoint/save/reload boundaries are retained."
+    },
+    "full_graph_growth_curve": {
+      "value": null,
+      "reason": "not_recorded",
+      "explanation": "Final graph and current/previous checkpoints exist; full per-clip node/edge series was not appended."
+    },
+    "pure_text_prefill_tokens_per_s": {
+      "value": null,
+      "reason": "not_recorded",
+      "explanation": "CUDA stream boundary intervals are not asserted to be an exact pure all-device prefill kernel window."
+    },
+    "api_streaming_ttft": {
+      "value": null,
+      "reason": "not_recorded",
+      "explanation": "Non-streaming client retained; no paid repeat to obtain TTFT."
+    },
+    "api_bill_cost": {
+      "value": null,
+      "reason": "unavailable"
+    },
+    "complete_system_flops": {
+      "value": null,
+      "reason": "unavailable",
+      "explanation": "Supported PyTorch operators and shape estimates do not cover all CTranslate2/ORT/VAD/CPU/remote work."
+    },
+    "ASR_WER_speaker_DER_face_PR_semantic_accuracy": {
+      "value": null,
+      "reason": "unavailable",
+      "explanation": "No independent trustworthy labels."
+    },
+    "short_answer_human_accuracy": {
+      "value": null,
+      "reason": "not_recorded",
+      "explanation": "10 answers pending human review."
+    },
+    "full_run_variance_single_gpu_speedup_parallel_efficiency": {
+      "value": null,
+      "reason": "not_applicable",
+      "explanation": "n=1/video and no matched single-card control."
+    }
+  },
+  "gpu_reservations_at_verification": {
+    "primary": {
+      "record": {
+        "pid": 2473054,
+        "gpu_uuids": [
+          "GPU-d7ce969b-ef5d-46ee-0137-55f2412435cc",
+          "GPU-82cd5a7f-7a07-fd45-6081-1d6aa2191dab"
+        ],
+        "started_at_unix": 1796568162.3182843,
+        "lease": "until successful completion; user instruction 2026-12-04",
+        "anchor_mib_per_gpu": 128,
+        "updated_at_unix": 1796620070.5260174,
+        "reserved_gib_by_gpu": {
+          "GPU-d7ce969b-ef5d-46ee-0137-55f2412435cc": 22,
+          "GPU-82cd5a7f-7a07-fd45-6081-1d6aa2191dab": 22
+        },
+        "errors": {}
+      },
+      "live": true,
+      "fresh": true,
+      "project_script_verified": true
+    }
+  },
+  "formal_frozen_sha256": "1876212d0587af1fa43aca404b103acc493148cf34f1d68eeaeaa0855e9f314b",
+  "independent_profiler_status": "complete",
+  "local_delivery_checks": {
+    "archive_sha256_verified": true,
+    "export_file_hashes_verified": 3145,
+    "strict_json": {
+      "json": 2846,
+      "jsonl_files": 89,
+      "jsonl_records": 1030258
+    },
+    "markdown_report_links_pass": true,
+    "offline_rebuild_numeric_comparisons": {
+      "796": {
+        "counts": true,
+        "outer_stage_execution_seconds": true,
+        "memory_local_tokens": true,
+        "weighted_tpot_s": true,
+        "memory_latency": true,
+        "api_usage": true,
+        "api_usage_by_condition": true,
+        "quality": true,
+        "no_memory_quality": true
+      },
+      "830": {
+        "counts": true,
+        "outer_stage_execution_seconds": true,
+        "memory_local_tokens": true,
+        "weighted_tpot_s": true,
+        "memory_latency": true,
+        "api_usage": true,
+        "api_usage_by_condition": true,
+        "quality": true,
+        "no_memory_quality": true
+      },
+      "lvbench": {
+        "counts": true,
+        "outer_stage_execution_seconds": true,
+        "memory_local_tokens": true,
+        "weighted_tpot_s": true,
+        "memory_latency": true,
+        "api_usage": true,
+        "api_usage_by_condition": true,
+        "quality": true,
+        "no_memory_quality": true
+      },
+      "shawshank": {
+        "counts": true,
+        "outer_stage_execution_seconds": true,
+        "memory_local_tokens": true,
+        "weighted_tpot_s": true,
+        "memory_latency": true,
+        "api_usage": true,
+        "api_usage_by_condition": true,
+        "quality": true,
+        "no_memory_quality": true
+      }
+    },
+    "numeric_comparison_relative_absolute_tolerance": 1e-12,
+    "models_videos_graph_pickles_downloaded": false,
+    "plots_visual_inspection": "passed: all six PNGs inspected; axes, labels and legends readable",
+    "coverage_document_status_and_duplicate_sections_corrected": true,
+    "gpu_final_readonly_check": "GPU2/3 holder PID2473054 live, 22924MiB each, utilization0%; GPU0/1 still busy; reservations retained."
+  },
+  "local_delivery_completed_at": "2026-12-07T13:16:38.143641+08:00",
+  "prefill_supplement": {
+    "status": "complete",
+    "n_clips": 4,
+    "warmups_per_clip": 1,
+    "n_measured": 12,
+    "server_evidence_hash_checks": 16,
+    "worker_script_hash_match": true,
+    "formal_input_token_checks": {
+      "796": true,
+      "830": true,
+      "lvbench": true,
+      "shawshank": true
+    },
+    "empty_kv_cache_and_repeat_output_checks": true,
+    "local_numeric_rebuild": true,
+    "weighted_tokens_per_s": 7877.3798657816005,
+    "mean_tokens_per_s": 7877.796065226194,
+    "report": "07_Prefill小样本补测.md",
+    "original_full_run_prefill_measurement_still_missing": true
+  },
+  "whisper_parameter_audit": {
+    "status": "verified",
+    "date": "2026-12-08",
+    "matches_original_asset_sha256": true,
+    "gpu_used": false,
+    "full_weights_loaded": false,
+    "asr_rerun": false,
+    "original_architecture_parameters_shared_weights_deduplicated": 1543490560,
+    "frozen_position_parameters_included": 1920000,
+    "ct2_synthetic_zero_bias_elements": 122880,
+    "complete_ct2_tensor_inventory": true,
+    "evidence": "sources\\whisper-parameter-audit-20261208\\tensor_inventory.json",
+    "evidence_sha256": "5a08553a70d09c0badb56059a11bb683605769f9c55636b593dd8bcea797ced5"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "MCQ04",
+  "type": "mcq",
+  "prompt": "Andy 为什么能够让狱警 Hadley 为其他囚犯提供啤酒？\nA. Andy 帮助 Hadley 处理遗产税问题，并提出将部分资金合法转移的建议。\nB. Andy 帮助 Hadley 成功逃避了一次监狱纪律检查。\nC. Andy 帮助 Hadley 找回了遗失的财产。\nD. Andy 帮助 Hadley 获得了监狱长的职位。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+  "options": {
+    "A": "Andy 帮助 Hadley 处理遗产税问题，并提出将部分资金合法转移的建议。",
+    "B": "Andy 帮助 Hadley 成功逃避了一次监狱纪律检查。",
+    "C": "Andy 帮助 Hadley 找回了遗失的财产。",
+    "D": "Andy 帮助 Hadley 获得了监狱长的职位。"
+  },
+  "reference": {
+    "id": "MCQ04",
+    "answer": "A",
+    "evidence": "屋顶施工期间，Andy 为 Hadley 提供财务建议，并为囚犯争取啤酒。",
+    "dimensions": [
+      "因果关系"
+    ],
+    "original_question": null
+  },
+  "time_reference": null,
+  "answer": "A",
+  "predicted": "A",
+  "result_valid": true,
+  "correct": true,
+  "grade_status": "automatic_option_comparison",
+  "trace": {
+    "status": "answered",
+    "question": "Andy 为什么能够让狱警 Hadley 为其他囚犯提供啤酒？\nA. Andy 帮助 Hadley 处理遗产税问题，并提出将部分资金合法转移的建议。\nB. Andy 帮助 Hadley 成功逃避了一次监狱纪律检查。\nC. Andy 帮助 Hadley 找回了遗失的财产。\nD. Andy 帮助 Hadley 获得了监狱长的职位。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+    "answer": "A",
+    "trace": [
+      {
+        "round": 1,
+        "action": "Search",
+        "content": "Andy Hadley beer inheritance tax advice Shawshank Redemption",
+        "retrieved_memories": {}
+      },
+      {
+        "round": 2,
+        "action": "Search",
+        "content": "Shawshank Redemption Andy offers Hadley tax advice in exchange for beer for prisoners scene",
+        "retrieved_memories": {}
+      },
+      {
+        "round": 3,
+        "action": "Answer",
+        "content": "A"
+      }
+    ],
+    "conversations": [
+      {
+        "role": "system",
+        "content": "You are given a question and some relevant knowledge. Your task is to reason about whether the provided knowledge is sufficient to answer the question. If it is sufficient, output [Answer] followed by the answer. If it is not sufficient, output [Search] and generate a query that will be encoded into embeddings for a vector similarity search. The query will help retrieve additional information from a memory bank.\n\nQuestion: Andy 为什么能够让狱警 Hadley 为其他囚犯提供啤酒？\nA. Andy 帮助 Hadley 处理遗产税问题，并提出将部分资金合法转移的建议。\nB. Andy 帮助 Hadley 成功逃避了一次监狱纪律检查。\nC. Andy 帮助 Hadley 找回了遗失的财产。\nD. Andy 帮助 Hadley 获得了监狱长的职位。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: Andy Hadley beer inheritance tax advice Shawshank Redemption"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n(The search result is empty. Please try searching from another perspective.)\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: Shawshank Redemption Andy offers Hadley tax advice in exchange for beer for prisoners scene"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n(The search result is empty. Please try searching from another perspective.)\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Answer]\nContent: A"
+      }
+    ]
+  },
+  "error_type": null,
+  "seconds": 6.734802947001299,
+  "condition": "no-memory-empty-search",
+  "tools": {
+    "Search": 2,
+    "Answer": 1,
+    "other": 0,
+    "retrieved_unique_clips": [],
+    "empty_searches": 2
+  }
+}

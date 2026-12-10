@@ -1,0 +1,14 @@
+{
+  "source": "/NVME2/liangh/datasets/zyy/LVBench/videos/vHlSoxg8WHo.mp4",
+  "source_bytes": 258467972,
+  "source_mtime_ns": 1796464463638050136,
+  "source_start_seconds": 0,
+  "duration_seconds": 3292.636009,
+  "clips": 110,
+  "full_video": true,
+  "face_sampling_fps": 5,
+  "memorization_video_sampling": "qwen_omni_utils defaults, unmodified",
+  "audio_export": "16kHz mono PCM WAV",
+  "source_modified": false,
+  "code_commit": "0e3e41939bd8a0b66d756e7b7eb8d5fe9992da5c"
+}

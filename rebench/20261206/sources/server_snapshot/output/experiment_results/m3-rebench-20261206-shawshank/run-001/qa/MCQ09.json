@@ -1,0 +1,189 @@
+{
+  "id": "MCQ09",
+  "type": "mcq",
+  "prompt": "Red 在 Buxton 的橡树下找到了什么？\nA. Andy 留下的一把石锤。\nB. 一张监狱的建筑图纸。\nC. 一个装有信件和钱的盒子。\nD. 一份监狱长的财务账本。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+  "options": {
+    "A": "Andy 留下的一把石锤。",
+    "B": "一张监狱的建筑图纸。",
+    "C": "一个装有信件和钱的盒子。",
+    "D": "一份监狱长的财务账本。"
+  },
+  "reference": {
+    "id": "MCQ09",
+    "answer": "C",
+    "evidence": "Red 根据 Andy 的提示前往 Buxton，在橡树下找到盒子、信件和钱。",
+    "dimensions": [
+      "场景记忆",
+      "物体检索"
+    ],
+    "original_question": null
+  },
+  "time_reference": null,
+  "answer": "C",
+  "predicted": "C",
+  "result_valid": true,
+  "correct": true,
+  "grade_status": "automatic_option_comparison",
+  "trace": {
+    "status": "answered",
+    "question": "Red 在 Buxton 的橡树下找到了什么？\nA. Andy 留下的一把石锤。\nB. 一张监狱的建筑图纸。\nC. 一个装有信件和钱的盒子。\nD. 一份监狱长的财务账本。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+    "answer": "C",
+    "trace": [
+      {
+        "round": 1,
+        "action": "Search",
+        "content": "In The Shawshank Redemption, what does Red find buried under the oak tree in Buxton?",
+        "retrieved_memories": {
+          "CLIP_213": [
+            "<character_0> and a man in a blue shirt are standing in a prison yard, facing each other.",
+            "<character_0> is wearing a light blue, long-sleeved, button-down shirt.",
+            "The man in the blue shirt is wearing a similar light blue shirt.",
+            "The prison yard has gray stone walls, a brick building with barred windows, and barbed wire fencing.",
+            "Other prisoners in blue uniforms are walking in the background.",
+            "<character_0> tells the man in the blue shirt, 'That's where I asked my wife to marry me.'",
+            "<character_0> continues, 'I went there for a picnic and made love under that oak and that spot.'",
+            "<character_0> looks down and then back up at the man in the blue shirt.",
+            "<character_0> says, 'Promise me, Red. If you ever get out, find that spot.'",
+            "<character_0> adds, 'To the base of that wall, you'll find a rock that has no earthly business in a main hay field.'",
+            "<character_0> concludes, 'Be sure…'",
+            "<character_0> is sentimental and values personal connections.",
+            "<character_0> appears to be in a long-term relationship, possibly married, with a strong emotional attachment.",
+            "<character_0> is thoughtful and reflective, as shown by their detailed recollection of a past event.",
+            "<character_0> displays a longing for the past and a desire to share a meaningful memory with the man in the blue shirt.",
+            "The man in the blue shirt is a listener, showing empathy and understanding towards <character_0>.",
+            "The interaction between <character_0> and the man in the blue shirt suggests a close bond, possibly a friendship or kinship.",
+            "<character_0> entrusting the man in the blue shirt with a personal secret indicates a level of trust and intimacy beyond a casual acquaintance.",
+            "The scene centers on a personal anecdote shared within a prison setting, creating a poignant contrast between mundane love and the restrictive environment.",
+            "The narrative unfolds as a personal reflection triggered by a question or prompt from the man in the blue shirt, leading to a sentimental recollection and a final request.",
+            "The scene's tone is intimate and nostalgic, marked by a sense of longing and a desire to preserve a cherished memory.",
+            "The act of sharing a personal story within the prison context underscores themes of resilience, hope, and the enduring power of human connection.",
+            "The scene's narrative structure mirrors a confessional or testimonial, with the speaker pouring out their heart to a receptive listener.",
+            "The prison setting, with its stone walls and barbed wire, symbolizes confinement and loss, contrasting sharply with the warmth of <character_0>'s memory.",
+            "The request to find the specific rock in the hay field adds a layer of mystery and symbolism, hinting at a deeper meaning or purpose behind the shared location.",
+            "The scene's overall narrative arc builds from a simple picnic anecdote to a significant personal promise, highlighting the transformative power of shared experiences.",
+            "The scene likely takes place in a prison in the United States, given the architectural style of the building and the mention of a 'main hay field'.",
+            "The prison likely has a structured system for managing inmates, as evidenced by the uniforms and controlled environment.",
+            "The picnic area within the prison yard suggests a designated space for inmates to interact and perform activities like <character_0>'s proposed picnic.",
+            "The stone wall with the oak tree serves as a prominent landmark within the prison, likely used for navigation and reference points, as described by <character_0>."
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "action": "Search",
+        "content": "What is inside the container Red digs up near the oak tree in Buxton in The Shawshank Redemption?",
+        "retrieved_memories": {
+          "CLIP_104": [
+            "<character_0> walks through a doorway into a dimly lit room.",
+            "<character_0> wears a light gray, long-sleeved, button-down shirt and blue jeans.",
+            "A black bird perches on a metal box near <character_0>.",
+            "The bird squawks loudly.",
+            "<character_0> asks the bird, 'Hey, Jack, where's Brooks?'",
+            "<character_0> replies, 'Andy.'",
+            "<character_0> says, 'Andy, I thought I heard you out here.'",
+            "<character_0> says, 'I've been reassigned to you.'",
+            "<character_0> says, 'I know, they told me.'",
+            "<character_0> laughs.",
+            "<character_0> says, 'Need that a kick in the head?'",
+            "<character_0> says, 'Well, I'll give you the dime tour.'",
+            "<character_0> and <character_0> walk through the room.",
+            "<character_0> says, 'Come on.'",
+            "<character_0> says, 'Oh, here she is.'",
+            "<character_0> says, 'Shawshank prison library.'",
+            "<character_0> says, 'National'",
+            "<character_0> is named Andy.",
+            "<character_0> appears to be a newcomer, possibly a prisoner assigned to work with <character_0>.",
+            "<character_0> is named Jack.",
+            "<character_0> displays a jovial and welcoming attitude towards <character_0>.",
+            "<character_0> acts as a mentor or guide to <character_0> within the prison setting.",
+            "The interaction between <character_0> and <character_0> suggests a hierarchical dynamic, with <character_0> holding more seniority or knowledge within the prison.",
+            "The scene introduces a new character, <character_0>, to the established setting of Shawshank prison.",
+            "The narrative progresses from an initial inquiry about the location of another character to a guided tour of a key area within the prison.",
+            "The scene establishes a sense of place and routine within the prison environment, highlighting the organized chaos of the library's backlog.",
+            "The overall tone is a blend of casual banter and practical instruction, reflecting the interplay between personal interactions and institutional tasks.",
+            "The scene foreshadows the integration of <character_0> into the existing workflow and social dynamics of the prison library.",
+            "The setting is a prison library, likely within Shawshank prison, as indicated by <character_0>.",
+            "The library's backlog of paperwork suggests a lack of resources or prioritization for processing the documents.",
+            "The casual attire of <character_0> and <character_0>, consisting of button-down shirts and jeans, suggests a specific dress code or informal work environment within the prison.",
+            "The presence of a crow in the library indicates a level of neglect or unconventional practices within the prison environment.",
+            "The 'dime tour' offered by <character_0> implies a system of informal currency exchange or bartering within the prison."
+          ],
+          "CLIP_149": [
+            "Andy Dufresne, wearing a striped prison uniform and a gray cap, sits on a low stone wall, holding a small rectangular object.",
+            "Another man, also in a striped prison uniform, leans in to look at the object.",
+            "The setting is a prison yard, with a large stone building in the background.",
+            "Other prisoners in striped uniforms are visible in the background, some standing and some sitting.",
+            "The scene takes place outdoors during daylight hours.",
+            "Andy Dufresne examines the object, which appears to be a small, rectangular, wooden item with green and red sections.",
+            "The other man leans in closer, showing interest in the object.",
+            "Andy Dufresne says, 'It's very pretty, Andy.'",
+            "The other man responds, 'Thank you.'",
+            "Andy Dufresne asks, 'You gonna play it?'",
+            "The other man replies, 'Not right now.'",
+            "Andy Dufresne displays a thoughtful and inquisitive nature.",
+            "The man in the gray cap exhibits a quiet confidence and a sense of the mundane.",
+            "Andy Dufresne's question suggests a desire to connect with the man in the gray cap on a personal level.",
+            "The man in the gray cap's brief response indicates a level of comfort and trust with Andy Dufresne.",
+            "The scene depicts a quiet moment of connection between two prisoners, marked by a shared appreciation for a small, personal object.",
+            "The narrative unfolds with the presentation of the object, followed by a brief exchange that hints at a deeper understanding between the two individuals.",
+            "The scene's tone is subdued and introspective, reflecting the confined environment and the personal nature of the interaction.",
+            "The exchange suggests a developing bond between the two prisoners, built on shared experiences and a sense of camaraderie within the prison setting.",
+            "The prison yard functions as a designated space for limited social interaction among inmates.",
+            "The striped uniforms symbolize uniformity and discourage individuality within the prison population.",
+            "The small, rectangular object likely represents a personal memento or a contraband item, highlighting the restrictions within the prison environment.",
+            "The exchange between Andy Dufresne and the man in the gray cap suggests a pre-existing relationship or a shared understanding of the prison environment."
+          ]
+        }
+      },
+      {
+        "round": 3,
+        "action": "Answer",
+        "content": "C"
+      }
+    ],
+    "conversations": [
+      {
+        "role": "system",
+        "content": "You are given a question and some relevant knowledge. Your task is to reason about whether the provided knowledge is sufficient to answer the question. If it is sufficient, output [Answer] followed by the answer. If it is not sufficient, output [Search] and generate a query that will be encoded into embeddings for a vector similarity search. The query will help retrieve additional information from a memory bank.\n\nQuestion: Red 在 Buxton 的橡树下找到了什么？\nA. Andy 留下的一把石锤。\nB. 一张监狱的建筑图纸。\nC. 一个装有信件和钱的盒子。\nD. 一份监狱长的财务账本。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: In The Shawshank Redemption, what does Red find buried under the oak tree in Buxton?"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {\"CLIP_213\": [\"<character_0> and a man in a blue shirt are standing in a prison yard, facing each other.\", \"<character_0> is wearing a light blue, long-sleeved, button-down shirt.\", \"The man in the blue shirt is wearing a similar light blue shirt.\", \"The prison yard has gray stone walls, a brick building with barred windows, and barbed wire fencing.\", \"Other prisoners in blue uniforms are walking in the background.\", \"<character_0> tells the man in the blue shirt, 'That's where I asked my wife to marry me.'\", \"<character_0> continues, 'I went there for a picnic and made love under that oak and that spot.'\", \"<character_0> looks down and then back up at the man in the blue shirt.\", \"<character_0> says, 'Promise me, Red. If you ever get out, find that spot.'\", \"<character_0> adds, 'To the base of that wall, you'll find a rock that has no earthly business in a main hay field.'\", \"<character_0> concludes, 'Be sure…'\", \"<character_0> is sentimental and values personal connections.\", \"<character_0> appears to be in a long-term relationship, possibly married, with a strong emotional attachment.\", \"<character_0> is thoughtful and reflective, as shown by their detailed recollection of a past event.\", \"<character_0> displays a longing for the past and a desire to share a meaningful memory with the man in the blue shirt.\", \"The man in the blue shirt is a listener, showing empathy and understanding towards <character_0>.\", \"The interaction between <character_0> and the man in the blue shirt suggests a close bond, possibly a friendship or kinship.\", \"<character_0> entrusting the man in the blue shirt with a personal secret indicates a level of trust and intimacy beyond a casual acquaintance.\", \"The scene centers on a personal anecdote shared within a prison setting, creating a poignant contrast between mundane love and the restrictive environment.\", \"The narrative unfolds as a personal reflection triggered by a question or prompt from the man in the blue shirt, leading to a sentimental recollection and a final request.\", \"The scene's tone is intimate and nostalgic, marked by a sense of longing and a desire to preserve a cherished memory.\", \"The act of sharing a personal story within the prison context underscores themes of resilience, hope, and the enduring power of human connection.\", \"The scene's narrative structure mirrors a confessional or testimonial, with the speaker pouring out their heart to a receptive listener.\", \"The prison setting, with its stone walls and barbed wire, symbolizes confinement and loss, contrasting sharply with the warmth of <character_0>'s memory.\", \"The request to find the specific rock in the hay field adds a layer of mystery and symbolism, hinting at a deeper meaning or purpose behind the shared location.\", \"The scene's overall narrative arc builds from a simple picnic anecdote to a significant personal promise, highlighting the transformative power of shared experiences.\", \"The scene likely takes place in a prison in the United States, given the architectural style of the building and the mention of a 'main hay field'.\", \"The prison likely has a structured system for managing inmates, as evidenced by the uniforms and controlled environment.\", \"The picnic area within the prison yard suggests a designated space for inmates to interact and perform activities like <character_0>'s proposed picnic.\", \"The stone wall with the oak tree serves as a prominent landmark within the prison, likely used for navigation and reference points, as described by <character_0>.\"]}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: What is inside the container Red digs up near the oak tree in Buxton in The Shawshank Redemption?"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {\"CLIP_104\": [\"<character_0> walks through a doorway into a dimly lit room.\", \"<character_0> wears a light gray, long-sleeved, button-down shirt and blue jeans.\", \"A black bird perches on a metal box near <character_0>.\", \"The bird squawks loudly.\", \"<character_0> asks the bird, 'Hey, Jack, where's Brooks?'\", \"<character_0> replies, 'Andy.'\", \"<character_0> says, 'Andy, I thought I heard you out here.'\", \"<character_0> says, 'I've been reassigned to you.'\", \"<character_0> says, 'I know, they told me.'\", \"<character_0> laughs.\", \"<character_0> says, 'Need that a kick in the head?'\", \"<character_0> says, 'Well, I'll give you the dime tour.'\", \"<character_0> and <character_0> walk through the room.\", \"<character_0> says, 'Come on.'\", \"<character_0> says, 'Oh, here she is.'\", \"<character_0> says, 'Shawshank prison library.'\", \"<character_0> says, 'National'\", \"<character_0> is named Andy.\", \"<character_0> appears to be a newcomer, possibly a prisoner assigned to work with <character_0>.\", \"<character_0> is named Jack.\", \"<character_0> displays a jovial and welcoming attitude towards <character_0>.\", \"<character_0> acts as a mentor or guide to <character_0> within the prison setting.\", \"The interaction between <character_0> and <character_0> suggests a hierarchical dynamic, with <character_0> holding more seniority or knowledge within the prison.\", \"The scene introduces a new character, <character_0>, to the established setting of Shawshank prison.\", \"The narrative progresses from an initial inquiry about the location of another character to a guided tour of a key area within the prison.\", \"The scene establishes a sense of place and routine within the prison environment, highlighting the organized chaos of the library's backlog.\", \"The overall tone is a blend of casual banter and practical instruction, reflecting the interplay between personal interactions and institutional tasks.\", \"The scene foreshadows the integration of <character_0> into the existing workflow and social dynamics of the prison library.\", \"The setting is a prison library, likely within Shawshank prison, as indicated by <character_0>.\", \"The library's backlog of paperwork suggests a lack of resources or prioritization for processing the documents.\", \"The casual attire of <character_0> and <character_0>, consisting of button-down shirts and jeans, suggests a specific dress code or informal work environment within the prison.\", \"The presence of a crow in the library indicates a level of neglect or unconventional practices within the prison environment.\", \"The 'dime tour' offered by <character_0> implies a system of informal currency exchange or bartering within the prison.\"], \"CLIP_149\": [\"Andy Dufresne, wearing a striped prison uniform and a gray cap, sits on a low stone wall, holding a small rectangular object.\", \"Another man, also in a striped prison uniform, leans in to look at the object.\", \"The setting is a prison yard, with a large stone building in the background.\", \"Other prisoners in striped uniforms are visible in the background, some standing and some sitting.\", \"The scene takes place outdoors during daylight hours.\", \"Andy Dufresne examines the object, which appears to be a small, rectangular, wooden item with green and red sections.\", \"The other man leans in closer, showing interest in the object.\", \"Andy Dufresne says, 'It's very pretty, Andy.'\", \"The other man responds, 'Thank you.'\", \"Andy Dufresne asks, 'You gonna play it?'\", \"The other man replies, 'Not right now.'\", \"Andy Dufresne displays a thoughtful and inquisitive nature.\", \"The man in the gray cap exhibits a quiet confidence and a sense of the mundane.\", \"Andy Dufresne's question suggests a desire to connect with the man in the gray cap on a personal level.\", \"The man in the gray cap's brief response indicates a level of comfort and trust with Andy Dufresne.\", \"The scene depicts a quiet moment of connection between two prisoners, marked by a shared appreciation for a small, personal object.\", \"The narrative unfolds with the presentation of the object, followed by a brief exchange that hints at a deeper understanding between the two individuals.\", \"The scene's tone is subdued and introspective, reflecting the confined environment and the personal nature of the interaction.\", \"The exchange suggests a developing bond between the two prisoners, built on shared experiences and a sense of camaraderie within the prison setting.\", \"The prison yard functions as a designated space for limited social interaction among inmates.\", \"The striped uniforms symbolize uniformity and discourage individuality within the prison population.\", \"The small, rectangular object likely represents a personal memento or a contraband item, highlighting the restrictions within the prison environment.\", \"The exchange between Andy Dufresne and the man in the gray cap suggests a pre-existing relationship or a shared understanding of the prison environment.\"]}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Answer]\nContent: C"
+      }
+    ]
+  },
+  "error_type": null,
+  "seconds": 8.865758839005139,
+  "condition": "memory",
+  "tools": {
+    "Search": 2,
+    "Answer": 1,
+    "other": 0,
+    "retrieved_unique_clips": [
+      "CLIP_104",
+      "CLIP_149",
+      "CLIP_213"
+    ],
+    "empty_searches": 0
+  }
+}

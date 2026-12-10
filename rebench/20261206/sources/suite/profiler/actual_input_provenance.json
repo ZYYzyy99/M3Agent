@@ -1,0 +1,11 @@
+{
+  "video_id": "lvbench",
+  "clip_id": 0,
+  "clip_path": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/runs/m3-rebench-20261206-lvbench/clips/0.mp4",
+  "clip_sha256": "ffd283394bf06e62444e51ca1f4f1508452c72c52066fecf30e059edea186763",
+  "memory_input_signature": "ceda392d36f196f48cf5bd72bca5abd966df60bc00eba30d9ee53d7a23fe7630",
+  "matched_formal_memory_input_signature": true,
+  "voice_identity_count": 1,
+  "face_identity_count": 2,
+  "source": "first clip of completed formal LVBench run; empty initial graph exactly as formal execution"
+}

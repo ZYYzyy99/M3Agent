@@ -1,0 +1,157 @@
+{
+  "id": "lvbench-5088",
+  "type": "mcq",
+  "prompt": "What does Yvette do in Mario and Sierra's relationship?\n(A) She persuades Mario to claim Sierra's child\n(B) She prevents Mario from claiming Sierra's child\n(C) She stops the fight between Mario and Sierra\n(D) She and Sierra get along very well\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D.",
+  "options": null,
+  "reference": {
+    "answer": "B"
+  },
+  "time_reference": "48:43-54:52",
+  "answer": "B",
+  "predicted": "B",
+  "result_valid": true,
+  "correct": true,
+  "grade_status": "automatic_option_comparison",
+  "trace": {
+    "status": "answered",
+    "question": "What does Yvette do in Mario and Sierra's relationship?\n(A) She persuades Mario to claim Sierra's child\n(B) She prevents Mario from claiming Sierra's child\n(C) She stops the fight between Mario and Sierra\n(D) She and Sierra get along very well\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D.",
+    "answer": "B",
+    "trace": [
+      {
+        "round": 1,
+        "action": "Search",
+        "content": "What does Yvette do regarding Mario and Sierra's relationship and Sierra's child?",
+        "retrieved_memories": {
+          "CLIP_100": [
+            "<character_1> sits on a tan couch, wearing a purple top and a silver necklace with a heart pendant.",
+            "<character_1> gestures emphatically while speaking to a woman in a striped shirt.",
+            "<character_5> stands behind <character_1>, wearing a dark shirt and glasses.",
+            "The woman in the striped shirt sits on the couch, wearing a gray and black striped top.",
+            "<character_1> says, 'She's worried about the money. She's money hungry.'",
+            "<character_1> responds, 'What money? What money? She don't have any money.'",
+            "<character_1> continues, 'Saying that he's the father, she won't be getting no more his money. She don't need that baby daddy.'",
+            "The audience claps and cheers.",
+            "<character_1> says, 'Mario's mother Yvette is just saying that. Don't worry about who you sleep with.'",
+            "The woman in the striped shirt responds, 'I don't worry about who you sleep with.'",
+            "The audience continues to react with clapping and cheering.",
+            "<character_1> displays a confrontational and assertive personality.",
+            "<character_1> is likely involved in a family dispute, potentially related to financial matters.",
+            "<character_5> appears to be a passive observer in the conflict.",
+            "<character_1> expresses concern over financial implications within the family.",
+            "The woman in the striped shirt seems unconcerned about the interpersonal dynamics, focusing on personal freedom.",
+            "A strained relationship exists between <character_1> and the woman in the striped shirt, marked by <character_1>'s accusations and the woman's dismissive responses.",
+            "<character_5> appears to be caught in the crossfire of the conflict between <character_1> and the woman in the striped shirt, demonstrating a lack of agency in the situation.",
+            "The central conflict revolves around a disputed paternity and the financial implications for the family involved.",
+            "The narrative unfolds as a heated exchange of accusations and defensiveness, escalating the existing tension.",
+            "The audience's reactions amplify the emotional intensity of the scene, reflecting their engagement with the conflict.",
+            "The scene's tone is charged with anger, resentment, and a sense of betrayal, creating a palpable sense of tension.",
+            "The interaction dynamics reveal a power imbalance, with one party dominating the conversation and the other reacting defensively.",
+            "The video likely comes from a daytime talk show, given its studio setting, audience presence, and focus on interpersonal conflict.",
+            "The show's format encourages dramatic expressions and emotional displays, as seen in the audience's reactions and <character_1>'s animated delivery.",
+            "The topic of the segment revolves around family drama, specifically focusing on disputed paternity and financial implications.",
+            "The show leverages common tabloid tropes of infidelity and family feuds to create dramatic tension and audience engagement.",
+            "The casual attire of the participants and the informal setting suggest a focus on relatability and everyday struggles.",
+            "The use of a title card with the phrase 'WE HAD A THREESOME... BUT I'M NOT YOUR BABY'S DAD!' indicates a comedic or sensationalist approach to the topic.",
+            "<character_1>'s statement about 'Mario's mother Yvette' suggests a pre-existing family relationship, likely a mother-in-law dynamic.",
+            "The audience's active participation through clapping and cheering is a common element of talk show formats, contributing to a sense of shared experience.",
+            "The show's structure likely involves pre-planned segments and guest appearances, with the audience's reactions serving as a form of real-time feedback."
+          ],
+          "CLIP_104": [
+            "<character_1> sits on a beige couch, wearing a striped gray sweatshirt and glasses.",
+            "<character_1> looks towards the stage where <character_5> and a man in a dark shirt are standing.",
+            "<character_5> stands on the stage, wearing a purple shirt and gesturing with her hands.",
+            "The man in the dark shirt sits on the couch beside <character_1>.",
+            "<character_5> asks <character_1> why she is there, saying 'Because he told me to.'",
+            "<character_5> repeats, 'Why are you here for? Because he told you to? Oh man!'",
+            "<character_1> stands up and confronts <character_5>.",
+            "<character_1> says, 'We had a threesome… but I'm not your baby's dad!'",
+            "<character_1> stands between <character_1> and <character_5>, trying to calm them down.",
+            "<character_1> sits back down on the couch, looking upset.",
+            "<character_5> continues arguing, saying 'It don't even matter! It don't even matter!'",
+            "<character_1> tells <character_5> that it does matter and that she is there because she wants to be.",
+            "<character_5> argues that <character_1>'s son Mario is responsible for the baby.",
+            "<character_1> says she won't let <character_1> pin a baby on her son Mario.",
+            "<character_5> says, 'Yvette says she is not going to let Ciara pin a baby on her son Mario.'",
+            "<character_5> says, 'We had a threesome… but I'm not your baby’s dad!'",
+            "<character_1> tries to intervene again.",
+            "<character_5> argues that <character_1> and <character_1>'s son Mario is the father of the baby.",
+            "<character_5> says, 'Yvette says she is not going…'",
+            "<character_1> tells <character_5> that it doesn't matter who the father is.",
+            "<character_5> argues that <character_1> is there because she wants to be.",
+            "<character_5> says, 'It don't even matter! It don't even matter! Why are you here for?'",
+            "<character_1> tells <character_5> that it does matter and asks why she is there.",
+            "<character_5> says, 'It don't even matter! It’s none of your business!'",
+            "<character_1> tells <character_5> that it is his business.",
+            "<character_5> argues that <character_1>'s son Mario isn't the baby's daddy.",
+            "<character_5> says, 'It don't even matter! It doesn't even matter!'",
+            "<character_1> tells <character_5> to sit down.",
+            "<character_5> argues that <character_1> is there because <character_1> wants to be.",
+            "<character_5> says, 'It don't even…'",
+            "<character_1> tells <character_5>, 'Y'all don't know me! Y'all don't know her! Y'all don't know…'",
+            "A man in a maroon shirt in the audience yells, 'She's a liar!'",
+            "<character_5> continues arguing, saying, 'Y'all don't know what I'm going through!'",
+            "<character_5> says, 'It don't even matter!'",
+            "<character_1> tells <character_5>, 'Y'all don’t know…'",
+            "<character_5> argues that <character_1> is there because < character_1> wants to be.",
+            "<character_5> exhibits an aggressive and confrontational demeanor.",
+            "<character_1> appears to be a mediating figure, possibly a talk show host or conflict resolver.",
+            "<character_5> seems focused on establishing control and asserting dominance in the situation.",
+            "<character_1> demonstrates a desire for peace and order, but also a commitment to truth and justice.",
+            "The interaction between <character_1> and <character_5> is characterized by intense conflict and mutual accusations.",
+            "<character_1> attempts to maintain control of the situation, acting as a peacemaker between <character_1> and <character_5>.",
+            "The central conflict revolves around paternity and responsibility for an undisclosed child.",
+            "The scene escalates from an initial accusation of infidelity to a broader dispute about personal motivations and control.",
+            "The narrative unfolds through a sequence of escalating accusations, defensiveness, and attempts at reconciliation.",
+            "The overall tone is highly charged and emotionally charged, marked by anger, defensiveness, and a sense of urgency.",
+            "The group dynamics are strained, with individuals taking sides and attempting to exert influence over the unfolding situation.",
+            "The video likely comes from a daytime talk show, given its studio setting, audience presence, and focus on interpersonal conflict.",
+            "The show likely follows a format where personal disputes are aired and mediated on live television.",
+            "The casual attire of the participants suggests a relaxed atmosphere, typical of daytime talk shows.",
+            "The use of captions provides context and summarizes the key points of the conversation for viewers.",
+            "The audience's active participation through cheering and reactions is a common element of talk show formats, enhancing dramatic tension and viewer engagement."
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "action": "Answer",
+        "content": "B"
+      }
+    ],
+    "conversations": [
+      {
+        "role": "system",
+        "content": "You are given a question and some relevant knowledge. Your task is to reason about whether the provided knowledge is sufficient to answer the question. If it is sufficient, output [Answer] followed by the answer. If it is not sufficient, output [Search] and generate a query that will be encoded into embeddings for a vector similarity search. The query will help retrieve additional information from a memory bank.\n\nQuestion: What does Yvette do in Mario and Sierra's relationship?\n(A) She persuades Mario to claim Sierra's child\n(B) She prevents Mario from claiming Sierra's child\n(C) She stops the fight between Mario and Sierra\n(D) She and Sierra get along very well\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D."
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: What does Yvette do regarding Mario and Sierra's relationship and Sierra's child?"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {\"CLIP_100\": [\"<character_1> sits on a tan couch, wearing a purple top and a silver necklace with a heart pendant.\", \"<character_1> gestures emphatically while speaking to a woman in a striped shirt.\", \"<character_5> stands behind <character_1>, wearing a dark shirt and glasses.\", \"The woman in the striped shirt sits on the couch, wearing a gray and black striped top.\", \"<character_1> says, 'She's worried about the money. She's money hungry.'\", \"<character_1> responds, 'What money? What money? She don't have any money.'\", \"<character_1> continues, 'Saying that he's the father, she won't be getting no more his money. She don't need that baby daddy.'\", \"The audience claps and cheers.\", \"<character_1> says, 'Mario's mother Yvette is just saying that. Don't worry about who you sleep with.'\", \"The woman in the striped shirt responds, 'I don't worry about who you sleep with.'\", \"The audience continues to react with clapping and cheering.\", \"<character_1> displays a confrontational and assertive personality.\", \"<character_1> is likely involved in a family dispute, potentially related to financial matters.\", \"<character_5> appears to be a passive observer in the conflict.\", \"<character_1> expresses concern over financial implications within the family.\", \"The woman in the striped shirt seems unconcerned about the interpersonal dynamics, focusing on personal freedom.\", \"A strained relationship exists between <character_1> and the woman in the striped shirt, marked by <character_1>'s accusations and the woman's dismissive responses.\", \"<character_5> appears to be caught in the crossfire of the conflict between <character_1> and the woman in the striped shirt, demonstrating a lack of agency in the situation.\", \"The central conflict revolves around a disputed paternity and the financial implications for the family involved.\", \"The narrative unfolds as a heated exchange of accusations and defensiveness, escalating the existing tension.\", \"The audience's reactions amplify the emotional intensity of the scene, reflecting their engagement with the conflict.\", \"The scene's tone is charged with anger, resentment, and a sense of betrayal, creating a palpable sense of tension.\", \"The interaction dynamics reveal a power imbalance, with one party dominating the conversation and the other reacting defensively.\", \"The video likely comes from a daytime talk show, given its studio setting, audience presence, and focus on interpersonal conflict.\", \"The show's format encourages dramatic expressions and emotional displays, as seen in the audience's reactions and <character_1>'s animated delivery.\", \"The topic of the segment revolves around family drama, specifically focusing on disputed paternity and financial implications.\", \"The show leverages common tabloid tropes of infidelity and family feuds to create dramatic tension and audience engagement.\", \"The casual attire of the participants and the informal setting suggest a focus on relatability and everyday struggles.\", \"The use of a title card with the phrase 'WE HAD A THREESOME... BUT I'M NOT YOUR BABY'S DAD!' indicates a comedic or sensationalist approach to the topic.\", \"<character_1>'s statement about 'Mario's mother Yvette' suggests a pre-existing family relationship, likely a mother-in-law dynamic.\", \"The audience's active participation through clapping and cheering is a common element of talk show formats, contributing to a sense of shared experience.\", \"The show's structure likely involves pre-planned segments and guest appearances, with the audience's reactions serving as a form of real-time feedback.\"], \"CLIP_104\": [\"<character_1> sits on a beige couch, wearing a striped gray sweatshirt and glasses.\", \"<character_1> looks towards the stage where <character_5> and a man in a dark shirt are standing.\", \"<character_5> stands on the stage, wearing a purple shirt and gesturing with her hands.\", \"The man in the dark shirt sits on the couch beside <character_1>.\", \"<character_5> asks <character_1> why she is there, saying 'Because he told me to.'\", \"<character_5> repeats, 'Why are you here for? Because he told you to? Oh man!'\", \"<character_1> stands up and confronts <character_5>.\", \"<character_1> says, 'We had a threesome… but I'm not your baby's dad!'\", \"<character_1> stands between <character_1> and <character_5>, trying to calm them down.\", \"<character_1> sits back down on the couch, looking upset.\", \"<character_5> continues arguing, saying 'It don't even matter! It don't even matter!'\", \"<character_1> tells <character_5> that it does matter and that she is there because she wants to be.\", \"<character_5> argues that <character_1>'s son Mario is responsible for the baby.\", \"<character_1> says she won't let <character_1> pin a baby on her son Mario.\", \"<character_5> says, 'Yvette says she is not going to let Ciara pin a baby on her son Mario.'\", \"<character_5> says, 'We had a threesome… but I'm not your baby’s dad!'\", \"<character_1> tries to intervene again.\", \"<character_5> argues that <character_1> and <character_1>'s son Mario is the father of the baby.\", \"<character_5> says, 'Yvette says she is not going…'\", \"<character_1> tells <character_5> that it doesn't matter who the father is.\", \"<character_5> argues that <character_1> is there because she wants to be.\", \"<character_5> says, 'It don't even matter! It don't even matter! Why are you here for?'\", \"<character_1> tells <character_5> that it does matter and asks why she is there.\", \"<character_5> says, 'It don't even matter! It’s none of your business!'\", \"<character_1> tells <character_5> that it is his business.\", \"<character_5> argues that <character_1>'s son Mario isn't the baby's daddy.\", \"<character_5> says, 'It don't even matter! It doesn't even matter!'\", \"<character_1> tells <character_5> to sit down.\", \"<character_5> argues that <character_1> is there because <character_1> wants to be.\", \"<character_5> says, 'It don't even…'\", \"<character_1> tells <character_5>, 'Y'all don't know me! Y'all don't know her! Y'all don't know…'\", \"A man in a maroon shirt in the audience yells, 'She's a liar!'\", \"<character_5> continues arguing, saying, 'Y'all don't know what I'm going through!'\", \"<character_5> says, 'It don't even matter!'\", \"<character_1> tells <character_5>, 'Y'all don’t know…'\", \"<character_5> argues that <character_1> is there because < character_1> wants to be.\", \"<character_5> exhibits an aggressive and confrontational demeanor.\", \"<character_1> appears to be a mediating figure, possibly a talk show host or conflict resolver.\", \"<character_5> seems focused on establishing control and asserting dominance in the situation.\", \"<character_1> demonstrates a desire for peace and order, but also a commitment to truth and justice.\", \"The interaction between <character_1> and <character_5> is characterized by intense conflict and mutual accusations.\", \"<character_1> attempts to maintain control of the situation, acting as a peacemaker between <character_1> and <character_5>.\", \"The central conflict revolves around paternity and responsibility for an undisclosed child.\", \"The scene escalates from an initial accusation of infidelity to a broader dispute about personal motivations and control.\", \"The narrative unfolds through a sequence of escalating accusations, defensiveness, and attempts at reconciliation.\", \"The overall tone is highly charged and emotionally charged, marked by anger, defensiveness, and a sense of urgency.\", \"The group dynamics are strained, with individuals taking sides and attempting to exert influence over the unfolding situation.\", \"The video likely comes from a daytime talk show, given its studio setting, audience presence, and focus on interpersonal conflict.\", \"The show likely follows a format where personal disputes are aired and mediated on live television.\", \"The casual attire of the participants suggests a relaxed atmosphere, typical of daytime talk shows.\", \"The use of captions provides context and summarizes the key points of the conversation for viewers.\", \"The audience's active participation through cheering and reactions is a common element of talk show formats, enhancing dramatic tension and viewer engagement.\"]}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Answer]\nContent: B"
+      }
+    ]
+  },
+  "error_type": null,
+  "seconds": 4.160315307002747,
+  "condition": "memory",
+  "tools": {
+    "Search": 1,
+    "Answer": 1,
+    "other": 0,
+    "retrieved_unique_clips": [
+      "CLIP_100",
+      "CLIP_104"
+    ],
+    "empty_searches": 0
+  }
+}

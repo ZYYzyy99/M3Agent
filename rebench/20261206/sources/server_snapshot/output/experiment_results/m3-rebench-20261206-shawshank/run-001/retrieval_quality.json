@@ -1,0 +1,122 @@
+{
+  "MCQ01": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "MCQ02": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "MCQ03": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "MCQ04": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "MCQ05": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "MCQ06": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "MCQ07": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "MCQ08": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "MCQ09": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "MCQ10": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "SA01": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "SA02": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "SA03": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "SA04": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "SA05": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "SA06": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "SA07": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "SA08": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "SA09": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  },
+  "SA10": {
+    "Hit@K": null,
+    "Recall@K": null,
+    "MRR": null,
+    "reason": "unavailable; no relevant-clip/time-interval labels"
+  }
+}

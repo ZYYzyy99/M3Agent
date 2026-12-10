@@ -1,0 +1,334 @@
+{
+  "id": "SA05",
+  "type": "short",
+  "prompt": "Brooks 获得假释之后为什么无法适应监狱外的生活？最终发生了什么？\n请根据检索到的电影记忆用中文回答，覆盖问题要求的要点。请在回答末尾列出支持回答的 CLIP 编号，只引用实际检索返回的 CLIP，不编造时间戳。证据不足时明确说明。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+  "options": null,
+  "reference": {
+    "id": "SA05",
+    "reference_points": [
+      "长期监禁使其习惯监狱生活和规则。",
+      "出狱后对陌生社会感到孤独、不适应。",
+      "最终在住所上吊自杀并留下告别信息。"
+    ],
+    "evidence": "假释、外界工作生活、给朋友写信、自杀。",
+    "dimensions": [
+      "人物经历",
+      "事件顺序",
+      "因果关系"
+    ],
+    "grading_note": null
+  },
+  "time_reference": null,
+  "answer": "根据检索到的电影记忆，Brooks 获假释后无法适应监狱外生活，主要因为他已被“体制化”：他在假释后住进中途之家，面对外面“变得匆忙”的世界感到疏离、疲惫和不适应；片中还明确把这种状态概括为“我现在是个体制化的人，就像 Brooks 一样”。不过，检索到的 CLIP 并没有直接展示 Brooks 的最终结局，因此不能据这些记忆确认他最终具体发生了什么；只能说他被呈现为典型的“体制化”囚犯，且“Brooks Hatlen 知道这一点”。支持回答的 CLIP：CLIP_124、CLIP_209、CLIP_261、CLIP_105、CLIP_114。",
+  "predicted": null,
+  "result_valid": true,
+  "correct": null,
+  "grade_status": "pending_human_review",
+  "trace": {
+    "status": "answered",
+    "question": "Brooks 获得假释之后为什么无法适应监狱外的生活？最终发生了什么？\n请根据检索到的电影记忆用中文回答，覆盖问题要求的要点。请在回答末尾列出支持回答的 CLIP 编号，只引用实际检索返回的 CLIP，不编造时间戳。证据不足时明确说明。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+    "answer": "根据检索到的电影记忆，Brooks 获假释后无法适应监狱外生活，主要因为他已被“体制化”：他在假释后住进中途之家，面对外面“变得匆忙”的世界感到疏离、疲惫和不适应；片中还明确把这种状态概括为“我现在是个体制化的人，就像 Brooks 一样”。不过，检索到的 CLIP 并没有直接展示 Brooks 的最终结局，因此不能据这些记忆确认他最终具体发生了什么；只能说他被呈现为典型的“体制化”囚犯，且“Brooks Hatlen 知道这一点”。支持回答的 CLIP：CLIP_124、CLIP_209、CLIP_261、CLIP_105、CLIP_114。",
+    "trace": [
+      {
+        "round": 1,
+        "action": "Search",
+        "content": "Brooks parole unable to adapt to life outside prison final outcome Shawshank Redemption Brooks suicide",
+        "retrieved_memories": {
+          "CLIP_140": [
+            "<character_0> states, 'Every last man at Shawshank felt free.'",
+            "The scene transitions to a wooden door with glass panels, showing the name 'SAMUEL NORTON' etched on the glass.",
+            "Two prison guards in uniform stand outside the door.",
+            "A man in a suit and round glasses, presumably Samuel Norton, stands inside behind the door.",
+            "The scene cuts to an inmate, Andy Dufresne, sitting by a window with white blinds.",
+            "Andy wears a striped prison uniform and has a white patch on his left chest pocket.",
+            "Andy leans back, resting his hands behind his head, and then brings them to his face.",
+            "Samuel Norton, seen through the glass door, yells, 'Open the door!'",
+            "Andy looks towards the door and then back to the window.",
+            "Samuel Norton yells again, 'Open it up!'",
+            "Andy turns to the window and looks out.",
+            "Samuel Norton yells, 'You're afraid to open this door!'",
+            "Andy stands up and approaches the window.",
+            "Andy is now at the window, looking out at Samuel Norton.",
+            "Andy turns back to the window and adjusts the blinds.",
+            "Andy sits at a desk with a record player, a book titled 'School Records', and a briefcase.",
+            "Andy adjusts the record player.",
+            "Andy looks at the record player.",
+            "Samuel Norton displays an intimidating and domineering personality.",
+            "Andy Dufresne appears calm and collected despite the escalating tension.",
+            "Samuel Norton asserts dominance over Andy Dufresne through verbal threats and intimidation.",
+            "The interaction between Samuel Norton and Andy Dufresne highlights a power imbalance within the prison setting.",
+            "The scene depicts a power struggle and intimidation within a prison setting.",
+            "The narrative unfolds through a sequence of escalating threats and a final act of defiance.",
+            "The scene's tone is tense and confrontational, reflecting the underlying conflict between the characters.",
+            "The power dynamic between the characters is central to the scene's conflict, with one attempting to assert dominance through intimidation and the other remaining calm and unyielding.",
+            "The scene establishes a sense of unease and anticipation regarding the outcome of the confrontation.",
+            "The scene takes place during the daytime, as indicated by the natural light coming through the window.",
+            "The prison has a structured system for identifying inmates, as evidenced by the name etched on the door.",
+            "Prisoners are likely assigned tasks or roles, as suggested by the mention of 'every last man at Shawshank felt free'.",
+            "The presence of a record player and a book suggests that inmates have access to educational or recreational materials within the prison.",
+            "The scene depicts a power dynamic between prison staff and inmates, with the warden attempting to exert control."
+          ],
+          "CLIP_147": [
+            "The man wears a light gray and white vertically striped prison uniform with the number 30265 on the chest.",
+            "He sits in a dimly lit room with a wooden door behind him.",
+            "A partially torn map or poster hangs on the wall to his left.",
+            "A wooden desk with papers and a teacup sits behind him.",
+            "A person in a dark uniform stands to the right of the door.",
+            "The man says, 'Without a doubt.'",
+            "He continues, 'And I can honestly say I'm a changed man.'",
+            "He adds, 'No danger to society here.'",
+            "He looks to his right and says, 'God's honest truth.'",
+            "He looks back at the camera and says, 'Absolutely rehabilitated.'",
+            "A close-up of a parole notice shows a black and white photo of the man in a Shawshank State Prison uniform.",
+            "The notice is marked 'REJECTED' in red.",
+            "The name on the notice is Ellis Boyd Redding, No. 30265.",
+            "The date on the notice is April 22, 1967.",
+            "The man in the striped uniform is now outdoors in a prison yard, leaning on a stone wall.",
+            "He wears a newsboy cap.",
+            "Another man in a striped uniform with the number 3758 on his chest stands next to him.",
+            "The younger man looks down.",
+            "Other prisoners in striped uniforms walk and sit in the background.",
+            "The older man says, 'Thirty years.'",
+            "The younger man remains silent and looks down.",
+            "The man in the striped uniform is named Ellis Boyd Redding.",
+            "He is a prisoner at Shawshank State Prison.",
+            "He is seeking parole.",
+            "He expresses remorse and a desire to be rehabilitated.",
+            "He appears to be a changed man, no longer a danger to society.",
+            "The man in the newsboy cap appears to be comforting or supporting the younger man in the striped uniform with the number 3758.",
+            "The younger man in the striped uniform with the number 3758 appears to be feeling down or defeated.",
+            "The man in the newsboy cap and the younger man in the striped uniform with the number 3758 appear to have a close relationship, possibly as friends or cellmates.",
+            "The scene depicts a prisoner's parole hearing and the emotional impact of the decision.",
+            "The narrative progresses from the prisoner's self-assessment of rehabilitation to the parole board's rejection and the resulting disappointment.",
+            "The scene's tone shifts from hopeful anticipation to disappointment and resignation.",
+            "The rejection of parole creates a sense of finality and reinforces the harsh reality of the prison system.",
+            "The scene highlights the emotional toll of incarceration and the difficulties faced by prisoners in reintegration.",
+            "The video depicts the American prison system, specifically focusing on the parole process.",
+            "Parole decisions are based on an individual's表现 during their incarceration and their potential for rehabilitation.",
+            "The parole process involves a formal hearing and a decision made by a parole board.",
+            "The notice of parole rejection indicates that the board has determined the prisoner is not suitable for release on parole at this time.",
+            "The prison uniforms and the Shawshank State Prison setting signify the controlled environment and uniformity enforced within the prison system.",
+            "The newsboy cap worn by the older man may indicate a specific role or status within the prison, possibly as a prison officer or a member of the prison's news team.",
+            "The outdoor prison yard setting suggests a structured daily routine and regulated interactions between prisoners.",
+            "The presence of other prisoners in the background highlights the communal aspect of incarceration and the constant presence of the prison environment."
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "action": "Search",
+        "content": "Brooks Hatlen released from Shawshank parole life outside prison fear institutionalized suicide note final outcome",
+        "retrieved_memories": {}
+      },
+      {
+        "round": 3,
+        "action": "Search",
+        "content": "What is the character id of Brooks Hatlen?",
+        "retrieved_memories": {
+          "CLIP_6": [
+            "James Whitmore's character, Brooks, displays a sense of regret or remorse for his actions.",
+            "Text appears on screen, identifying 'JAMES WHITMORE' as 'BROOKS'."
+          ],
+          "CLIP_104": [
+            "<character_0> asks the bird, 'Hey, Jack, where's Brooks?'"
+          ],
+          "CLIP_105": [
+            "<character_0>'s name is Brooks."
+          ],
+          "CLIP_114": [
+            "<character_0> introduces himself as Brooks.",
+            "<character_0>'s name is Brooks."
+          ],
+          "CLIP_115": [
+            "<character_43> says, 'Brooks, look, we can talk about this, right?'",
+            "<character_0> says, 'Brooks, you're not gonna hurt Heywood. We all know that. Even Heywood knows that, right, Heywood?'",
+            "<character_0> says, 'You know why you're not gonna hurt him? Because he's a friend of yours, and because Brooks Hadlam is a reasonable man.'"
+          ],
+          "CLIP_116": [
+            "<character_0> tells someone named Brooks to put the knife down.",
+            "<character_0> says, 'Brooks. Brooks, look at me. Put the knife down.'",
+            "<character_0> says, 'Brooks, look at his neck. He's bleeding.'"
+          ],
+          "CLIP_130": [
+            "The person says, 'Hard feelings, Brooks.'"
+          ],
+          "CLIP_155": [
+            "The dedication of the library to 'Brooks Hatlen' suggests he may be a prominent figure within the prison community, possibly an inmate who contributed significantly to its improvement.",
+            "<character_0> carves the words 'BROOKS HATLEN MEMORIAL LIBRARY' into a piece of wood using a hand tool."
+          ],
+          "CLIP_209": [
+            "<character_0> continues, 'I'm an institutional man now. It's like Brooks was.'"
+          ],
+          "CLIP_215": [
+            "<character_0> says, 'Remember Brooks' half—'"
+          ],
+          "CLIP_226": [
+            "Another guard is wearing a captain's hat."
+          ],
+          "CLIP_259": [
+            "<character_78>'s name is Tom Briggs."
+          ],
+          "CLIP_261": [
+            "The man continues, 'Brooks Hatlen knew it.'"
+          ]
+        }
+      },
+      {
+        "round": 4,
+        "action": "Search",
+        "content": "What happens to <character_0> after being released on parole outside prison, including difficulty adapting, being institutionalized, and his final fate?",
+        "retrieved_memories": {
+          "CLIP_124": [
+            "<character_0>, wearing a dark suit, white shirt, and patterned tie, walks down a city street carrying a brown suitcase.",
+            "<character_0> wears a brown fedora.",
+            "<character_0> says, 'They're everywhere.'",
+            "<character_0> continues walking, looking around.",
+            "<character_0> says, 'The world went and got itself in a big damn hurry.'",
+            "<character_0> walks past parked cars and buildings.",
+            "<character_0> enters a building through a doorway.",
+            "A woman in a green cardigan and blue floral blouse opens the door for <character_0>.",
+            "<character_0> hands something to the woman.",
+            "<character_0> says something unintelligible to the woman.",
+            "<character_0> enters a bedroom.",
+            "The bedroom is dimly lit with patterned wallpaper and wooden furniture.",
+            "<character_0> walks towards the window.",
+            "<character_0> says, 'The parole board got me into this halfway house.'",
+            "<character_0> appears to be a recently released prisoner, given their mention of a parole board and halfway house.",
+            "<character_0> expresses a sense of detachment or weariness towards the world, suggesting a history of hardship or disillusionment.",
+            "<character_0> displays a practical and matter-of-fact approach to their situation.",
+            "<character_0> and the woman in the green cardigan appear to have a familiar and comfortable interaction, suggesting a pre-existing relationship.",
+            "The exchange between <character_0> and the woman in the green cardigan implies a shared understanding of <character_0>'s circumstances.",
+            "The scene depicts a transition from the outside world to a more personal and contained space.",
+            "The narrative suggests a theme of returning to a familiar environment after a period of absence or significant life change.",
+            "The overall tone is one of quiet reflection and acceptance, tinged with a sense of weariness.",
+            "The dimly lit room and <character_0>'s somber demeanor contribute to a melancholic atmosphere.",
+            "The setting appears to be a residential building, possibly a boarding house or halfway house, given <character_0>'s mention of a parole board and halfway house.",
+            "The style of the building and <character_0>'s attire suggest the scene takes place in a past era, possibly the mid-20th century.",
+            "The woman in the green cardigan likely works at the building or lives there, as she receives <character_0>'s arrival.",
+            "The exchange between <character_0> and the woman in the green cardigan adheres to the social norms of hospitality and courtesy in a residential setting."
+          ],
+          "CLIP_146": [
+            "The video begins with a view through vertical bars, suggesting a prison cell.",
+            "A small, red-lit square appears in the barred section.",
+            "The scene transitions to a brightly lit conference room with four men in suits seated at a large table.",
+            "The room has large windows with blinds and dark curtains.",
+            "The men at the table are <character_59>, a man with arms crossed, <character_0>, a man with glasses, a man in a suit and tie, and a man in a suit.",
+            "<character_0> is looking down at some papers on the table.",
+            "A police officer in uniform enters the room and approaches <character_0>.",
+            "<character_0> is wearing a striped prison uniform with the number 30265 on the chest.",
+            "The officer leads <character_0> out of the conference room and down a hallway.",
+            "<character_0> is handcuffed.",
+            "<character_0> is brought into another room and stands before the officer.",
+            "The officer asks <character_0>, 'So, uh...'.",
+            "<character_0> says, 'It says here that you served 30 years of life sentence.'",
+            "<character_0> looks down.",
+            "<character_0> asks, 'You feel you've been rehabilitated?'",
+            "<character_0> remains silent and looks at the officer.",
+            "<character_0> appears to be a prisoner seeking parole.",
+            "<character_0> displays a quiet and subdued demeanor.",
+            "<character_0> is likely a parole officer or member of a parole board.",
+            "<character_59> appears to be a member of the parole board.",
+            "The man with glasses appears to be a member of the parole board.",
+            "The man in a suit and tie appears to be a member of the parole board.",
+            "The man in a suit appears to be a member of the parole board.",
+            "<character_0> and <character_0> engage in a formal interaction characterized by a power imbalance, with <character_0> holding the authority to assess and decide on <character_0>'s release.",
+            "The interaction between <character_0> and <character_0> suggests a dynamic where <character_0> acts as a judge or evaluator, while <character_0> presents as a supplicant or defendant.",
+            "The other men in suits at the table likely share a similar subordinate role to <character_0>, participating in the evaluation process but not directly interacting with <character_0> in this instance.",
+            "The scene depicts a parole hearing, focusing on the prisoner's request for release after serving part of a life sentence.",
+            "The narrative unfolds in a structured sequence: the prisoner's arrival, the officer's questioning, and the implied decision-making process.",
+            "The scene's tone is formal and serious, reflecting the gravity of the situation and the procedural nature of the parole hearing.",
+            "The power dynamic between the officer and the prisoner is evident, with the officer holding the authority to grant or deny the prisoner's release.",
+            "The interaction between the officer and the prisoner suggests a focus on the prisoner's rehabilitation and suitability for reintegration into society.",
+            "The setting is a prison, likely a state prison, given the formal parole hearing process.",
+            "The interaction between <character_0> and <character_0> adheres to the legal and procedural norms of a parole hearing in a correctional facility.",
+            "A life sentence typically implies a sentence of imprisonment for the remainder of a person's natural life, subject to potential parole eligibility.",
+            "The use of handcuffs on <character_0> during the transfer indicates a focus on safety and control within the prison environment.",
+            "The formal attire of the men in suits at the table reflects the professional and official nature of the parole hearing process.",
+            "The presence of documents and papers on the table suggests a structured evaluation process, likely involving <character_0>'s criminal record, rehabilitation progress, and other relevant information.",
+            "The blinds and curtains in the conference room suggest a need for privacy and security during the sensitive discussion of <character_0>'s case.",
+            "The numbered uniform of <character_0> signifies the prison's system of identifying and managing inmates."
+          ]
+        }
+      },
+      {
+        "round": 5,
+        "action": "Answer",
+        "content": "根据检索到的电影记忆，Brooks 获假释后无法适应监狱外生活，主要因为他已被“体制化”：他在假释后住进中途之家，面对外面“变得匆忙”的世界感到疏离、疲惫和不适应；片中还明确把这种状态概括为“我现在是个体制化的人，就像 Brooks 一样”。不过，检索到的 CLIP 并没有直接展示 Brooks 的最终结局，因此不能据这些记忆确认他最终具体发生了什么；只能说他被呈现为典型的“体制化”囚犯，且“Brooks Hatlen 知道这一点”。支持回答的 CLIP：CLIP_124、CLIP_209、CLIP_261、CLIP_105、CLIP_114。"
+      }
+    ],
+    "conversations": [
+      {
+        "role": "system",
+        "content": "You are given a question and some relevant knowledge. Your task is to reason about whether the provided knowledge is sufficient to answer the question. If it is sufficient, output [Answer] followed by the answer. If it is not sufficient, output [Search] and generate a query that will be encoded into embeddings for a vector similarity search. The query will help retrieve additional information from a memory bank.\n\nQuestion: Brooks 获得假释之后为什么无法适应监狱外的生活？最终发生了什么？\n请根据检索到的电影记忆用中文回答，覆盖问题要求的要点。请在回答末尾列出支持回答的 CLIP 编号，只引用实际检索返回的 CLIP，不编造时间戳。证据不足时明确说明。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: Brooks parole unable to adapt to life outside prison final outcome Shawshank Redemption Brooks suicide"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {\"CLIP_140\": [\"<character_0> states, 'Every last man at Shawshank felt free.'\", \"The scene transitions to a wooden door with glass panels, showing the name 'SAMUEL NORTON' etched on the glass.\", \"Two prison guards in uniform stand outside the door.\", \"A man in a suit and round glasses, presumably Samuel Norton, stands inside behind the door.\", \"The scene cuts to an inmate, Andy Dufresne, sitting by a window with white blinds.\", \"Andy wears a striped prison uniform and has a white patch on his left chest pocket.\", \"Andy leans back, resting his hands behind his head, and then brings them to his face.\", \"Samuel Norton, seen through the glass door, yells, 'Open the door!'\", \"Andy looks towards the door and then back to the window.\", \"Samuel Norton yells again, 'Open it up!'\", \"Andy turns to the window and looks out.\", \"Samuel Norton yells, 'You're afraid to open this door!'\", \"Andy stands up and approaches the window.\", \"Andy is now at the window, looking out at Samuel Norton.\", \"Andy turns back to the window and adjusts the blinds.\", \"Andy sits at a desk with a record player, a book titled 'School Records', and a briefcase.\", \"Andy adjusts the record player.\", \"Andy looks at the record player.\", \"Samuel Norton displays an intimidating and domineering personality.\", \"Andy Dufresne appears calm and collected despite the escalating tension.\", \"Samuel Norton asserts dominance over Andy Dufresne through verbal threats and intimidation.\", \"The interaction between Samuel Norton and Andy Dufresne highlights a power imbalance within the prison setting.\", \"The scene depicts a power struggle and intimidation within a prison setting.\", \"The narrative unfolds through a sequence of escalating threats and a final act of defiance.\", \"The scene's tone is tense and confrontational, reflecting the underlying conflict between the characters.\", \"The power dynamic between the characters is central to the scene's conflict, with one attempting to assert dominance through intimidation and the other remaining calm and unyielding.\", \"The scene establishes a sense of unease and anticipation regarding the outcome of the confrontation.\", \"The scene takes place during the daytime, as indicated by the natural light coming through the window.\", \"The prison has a structured system for identifying inmates, as evidenced by the name etched on the door.\", \"Prisoners are likely assigned tasks or roles, as suggested by the mention of 'every last man at Shawshank felt free'.\", \"The presence of a record player and a book suggests that inmates have access to educational or recreational materials within the prison.\", \"The scene depicts a power dynamic between prison staff and inmates, with the warden attempting to exert control.\"], \"CLIP_147\": [\"The man wears a light gray and white vertically striped prison uniform with the number 30265 on the chest.\", \"He sits in a dimly lit room with a wooden door behind him.\", \"A partially torn map or poster hangs on the wall to his left.\", \"A wooden desk with papers and a teacup sits behind him.\", \"A person in a dark uniform stands to the right of the door.\", \"The man says, 'Without a doubt.'\", \"He continues, 'And I can honestly say I'm a changed man.'\", \"He adds, 'No danger to society here.'\", \"He looks to his right and says, 'God's honest truth.'\", \"He looks back at the camera and says, 'Absolutely rehabilitated.'\", \"A close-up of a parole notice shows a black and white photo of the man in a Shawshank State Prison uniform.\", \"The notice is marked 'REJECTED' in red.\", \"The name on the notice is Ellis Boyd Redding, No. 30265.\", \"The date on the notice is April 22, 1967.\", \"The man in the striped uniform is now outdoors in a prison yard, leaning on a stone wall.\", \"He wears a newsboy cap.\", \"Another man in a striped uniform with the number 3758 on his chest stands next to him.\", \"The younger man looks down.\", \"Other prisoners in striped uniforms walk and sit in the background.\", \"The older man says, 'Thirty years.'\", \"The younger man remains silent and looks down.\", \"The man in the striped uniform is named Ellis Boyd Redding.\", \"He is a prisoner at Shawshank State Prison.\", \"He is seeking parole.\", \"He expresses remorse and a desire to be rehabilitated.\", \"He appears to be a changed man, no longer a danger to society.\", \"The man in the newsboy cap appears to be comforting or supporting the younger man in the striped uniform with the number 3758.\", \"The younger man in the striped uniform with the number 3758 appears to be feeling down or defeated.\", \"The man in the newsboy cap and the younger man in the striped uniform with the number 3758 appear to have a close relationship, possibly as friends or cellmates.\", \"The scene depicts a prisoner's parole hearing and the emotional impact of the decision.\", \"The narrative progresses from the prisoner's self-assessment of rehabilitation to the parole board's rejection and the resulting disappointment.\", \"The scene's tone shifts from hopeful anticipation to disappointment and resignation.\", \"The rejection of parole creates a sense of finality and reinforces the harsh reality of the prison system.\", \"The scene highlights the emotional toll of incarceration and the difficulties faced by prisoners in reintegration.\", \"The video depicts the American prison system, specifically focusing on the parole process.\", \"Parole decisions are based on an individual's表现 during their incarceration and their potential for rehabilitation.\", \"The parole process involves a formal hearing and a decision made by a parole board.\", \"The notice of parole rejection indicates that the board has determined the prisoner is not suitable for release on parole at this time.\", \"The prison uniforms and the Shawshank State Prison setting signify the controlled environment and uniformity enforced within the prison system.\", \"The newsboy cap worn by the older man may indicate a specific role or status within the prison, possibly as a prison officer or a member of the prison's news team.\", \"The outdoor prison yard setting suggests a structured daily routine and regulated interactions between prisoners.\", \"The presence of other prisoners in the background highlights the communal aspect of incarceration and the constant presence of the prison environment.\"]}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: Brooks Hatlen released from Shawshank parole life outside prison fear institutionalized suicide note final outcome"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n(The search result is empty. Please try searching from another perspective.)\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: What is the character id of Brooks Hatlen?"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {\"CLIP_6\": [\"James Whitmore's character, Brooks, displays a sense of regret or remorse for his actions.\", \"Text appears on screen, identifying 'JAMES WHITMORE' as 'BROOKS'.\"], \"CLIP_104\": [\"<character_0> asks the bird, 'Hey, Jack, where's Brooks?'\"], \"CLIP_105\": [\"<character_0>'s name is Brooks.\"], \"CLIP_114\": [\"<character_0> introduces himself as Brooks.\", \"<character_0>'s name is Brooks.\"], \"CLIP_115\": [\"<character_43> says, 'Brooks, look, we can talk about this, right?'\", \"<character_0> says, 'Brooks, you're not gonna hurt Heywood. We all know that. Even Heywood knows that, right, Heywood?'\", \"<character_0> says, 'You know why you're not gonna hurt him? Because he's a friend of yours, and because Brooks Hadlam is a reasonable man.'\"], \"CLIP_116\": [\"<character_0> tells someone named Brooks to put the knife down.\", \"<character_0> says, 'Brooks. Brooks, look at me. Put the knife down.'\", \"<character_0> says, 'Brooks, look at his neck. He's bleeding.'\"], \"CLIP_130\": [\"The person says, 'Hard feelings, Brooks.'\"], \"CLIP_155\": [\"The dedication of the library to 'Brooks Hatlen' suggests he may be a prominent figure within the prison community, possibly an inmate who contributed significantly to its improvement.\", \"<character_0> carves the words 'BROOKS HATLEN MEMORIAL LIBRARY' into a piece of wood using a hand tool.\"], \"CLIP_209\": [\"<character_0> continues, 'I'm an institutional man now. It's like Brooks was.'\"], \"CLIP_215\": [\"<character_0> says, 'Remember Brooks' half—'\"], \"CLIP_226\": [\"Another guard is wearing a captain's hat.\"], \"CLIP_259\": [\"<character_78>'s name is Tom Briggs.\"], \"CLIP_261\": [\"The man continues, 'Brooks Hatlen knew it.'\"]}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: What happens to <character_0> after being released on parole outside prison, including difficulty adapting, being institutionalized, and his final fate?"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {\"CLIP_124\": [\"<character_0>, wearing a dark suit, white shirt, and patterned tie, walks down a city street carrying a brown suitcase.\", \"<character_0> wears a brown fedora.\", \"<character_0> says, 'They're everywhere.'\", \"<character_0> continues walking, looking around.\", \"<character_0> says, 'The world went and got itself in a big damn hurry.'\", \"<character_0> walks past parked cars and buildings.\", \"<character_0> enters a building through a doorway.\", \"A woman in a green cardigan and blue floral blouse opens the door for <character_0>.\", \"<character_0> hands something to the woman.\", \"<character_0> says something unintelligible to the woman.\", \"<character_0> enters a bedroom.\", \"The bedroom is dimly lit with patterned wallpaper and wooden furniture.\", \"<character_0> walks towards the window.\", \"<character_0> says, 'The parole board got me into this halfway house.'\", \"<character_0> appears to be a recently released prisoner, given their mention of a parole board and halfway house.\", \"<character_0> expresses a sense of detachment or weariness towards the world, suggesting a history of hardship or disillusionment.\", \"<character_0> displays a practical and matter-of-fact approach to their situation.\", \"<character_0> and the woman in the green cardigan appear to have a familiar and comfortable interaction, suggesting a pre-existing relationship.\", \"The exchange between <character_0> and the woman in the green cardigan implies a shared understanding of <character_0>'s circumstances.\", \"The scene depicts a transition from the outside world to a more personal and contained space.\", \"The narrative suggests a theme of returning to a familiar environment after a period of absence or significant life change.\", \"The overall tone is one of quiet reflection and acceptance, tinged with a sense of weariness.\", \"The dimly lit room and <character_0>'s somber demeanor contribute to a melancholic atmosphere.\", \"The setting appears to be a residential building, possibly a boarding house or halfway house, given <character_0>'s mention of a parole board and halfway house.\", \"The style of the building and <character_0>'s attire suggest the scene takes place in a past era, possibly the mid-20th century.\", \"The woman in the green cardigan likely works at the building or lives there, as she receives <character_0>'s arrival.\", \"The exchange between <character_0> and the woman in the green cardigan adheres to the social norms of hospitality and courtesy in a residential setting.\"], \"CLIP_146\": [\"The video begins with a view through vertical bars, suggesting a prison cell.\", \"A small, red-lit square appears in the barred section.\", \"The scene transitions to a brightly lit conference room with four men in suits seated at a large table.\", \"The room has large windows with blinds and dark curtains.\", \"The men at the table are <character_59>, a man with arms crossed, <character_0>, a man with glasses, a man in a suit and tie, and a man in a suit.\", \"<character_0> is looking down at some papers on the table.\", \"A police officer in uniform enters the room and approaches <character_0>.\", \"<character_0> is wearing a striped prison uniform with the number 30265 on the chest.\", \"The officer leads <character_0> out of the conference room and down a hallway.\", \"<character_0> is handcuffed.\", \"<character_0> is brought into another room and stands before the officer.\", \"The officer asks <character_0>, 'So, uh...'.\", \"<character_0> says, 'It says here that you served 30 years of life sentence.'\", \"<character_0> looks down.\", \"<character_0> asks, 'You feel you've been rehabilitated?'\", \"<character_0> remains silent and looks at the officer.\", \"<character_0> appears to be a prisoner seeking parole.\", \"<character_0> displays a quiet and subdued demeanor.\", \"<character_0> is likely a parole officer or member of a parole board.\", \"<character_59> appears to be a member of the parole board.\", \"The man with glasses appears to be a member of the parole board.\", \"The man in a suit and tie appears to be a member of the parole board.\", \"The man in a suit appears to be a member of the parole board.\", \"<character_0> and <character_0> engage in a formal interaction characterized by a power imbalance, with <character_0> holding the authority to assess and decide on <character_0>'s release.\", \"The interaction between <character_0> and <character_0> suggests a dynamic where <character_0> acts as a judge or evaluator, while <character_0> presents as a supplicant or defendant.\", \"The other men in suits at the table likely share a similar subordinate role to <character_0>, participating in the evaluation process but not directly interacting with <character_0> in this instance.\", \"The scene depicts a parole hearing, focusing on the prisoner's request for release after serving part of a life sentence.\", \"The narrative unfolds in a structured sequence: the prisoner's arrival, the officer's questioning, and the implied decision-making process.\", \"The scene's tone is formal and serious, reflecting the gravity of the situation and the procedural nature of the parole hearing.\", \"The power dynamic between the officer and the prisoner is evident, with the officer holding the authority to grant or deny the prisoner's release.\", \"The interaction between the officer and the prisoner suggests a focus on the prisoner's rehabilitation and suitability for reintegration into society.\", \"The setting is a prison, likely a state prison, given the formal parole hearing process.\", \"The interaction between <character_0> and <character_0> adheres to the legal and procedural norms of a parole hearing in a correctional facility.\", \"A life sentence typically implies a sentence of imprisonment for the remainder of a person's natural life, subject to potential parole eligibility.\", \"The use of handcuffs on <character_0> during the transfer indicates a focus on safety and control within the prison environment.\", \"The formal attire of the men in suits at the table reflects the professional and official nature of the parole hearing process.\", \"The presence of documents and papers on the table suggests a structured evaluation process, likely involving <character_0>'s criminal record, rehabilitation progress, and other relevant information.\", \"The blinds and curtains in the conference room suggest a need for privacy and security during the sensitive discussion of <character_0>'s case.\", \"The numbered uniform of <character_0> signifies the prison's system of identifying and managing inmates.\"]}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>.\n(The Action of this round must be [Answer]. If there is insufficient information, you can make reasonable guesses.)"
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Answer]\nContent: 根据检索到的电影记忆，Brooks 获假释后无法适应监狱外生活，主要因为他已被“体制化”：他在假释后住进中途之家，面对外面“变得匆忙”的世界感到疏离、疲惫和不适应；片中还明确把这种状态概括为“我现在是个体制化的人，就像 Brooks 一样”。不过，检索到的 CLIP 并没有直接展示 Brooks 的最终结局，因此不能据这些记忆确认他最终具体发生了什么；只能说他被呈现为典型的“体制化”囚犯，且“Brooks Hatlen 知道这一点”。支持回答的 CLIP：CLIP_124、CLIP_209、CLIP_261、CLIP_105、CLIP_114。"
+      }
+    ]
+  },
+  "error_type": null,
+  "seconds": 23.265414251975017,
+  "condition": "memory",
+  "tools": {
+    "Search": 4,
+    "Answer": 1,
+    "other": 0,
+    "retrieved_unique_clips": [
+      "CLIP_104",
+      "CLIP_105",
+      "CLIP_114",
+      "CLIP_115",
+      "CLIP_116",
+      "CLIP_124",
+      "CLIP_130",
+      "CLIP_140",
+      "CLIP_146",
+      "CLIP_147",
+      "CLIP_155",
+      "CLIP_209",
+      "CLIP_215",
+      "CLIP_226",
+      "CLIP_259",
+      "CLIP_261",
+      "CLIP_6"
+    ],
+    "empty_searches": 1
+  }
+}

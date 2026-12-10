@@ -1,0 +1,2243 @@
+{
+  "policy": "whisperx-bounds-v1",
+  "decode_policy": "segment-vad/word-no-vad/word-vad-v1",
+  "audio_seconds": 30.03,
+  "attempts": [
+    {
+      "vad_filter": true,
+      "word_timestamps": false,
+      "hallucination_silence_threshold": null,
+      "started_at_unix": 1796570593.3445597,
+      "raw_segments": [
+        {
+          "start": 0.0,
+          "end": 4.38,
+          "text": " You have to wear the hat if you're gonna blow my mind you have to wear the mind-blowing hat",
+          "words": []
+        },
+        {
+          "start": 4.38,
+          "end": 12.5,
+          "text": " Heads up gang you long timers know that we had a bit of a rough go during the pandemic all of a",
+          "words": []
+        },
+        {
+          "start": 12.5,
+          "end": 16.96,
+          "text": " sudden we couldn't shoot at the bar and suddenly this channel became about a dad teaching his",
+          "words": []
+        },
+        {
+          "start": 16.96,
+          "end": 22.14,
+          "text": " daughter how to do some magic in a garage and then Disney reached out and wanted to license",
+          "words": []
+        },
+        {
+          "start": 22.14,
+          "end": 27.48,
+          "text": " a whole bunch of scam nation clips we are now regulars one might say one of the stars",
+          "words": []
+        },
+        {
+          "start": 27.48,
+          "end": 30.0,
+          "text": " of the new Disney Plus original, I.",
+          "words": []
+        }
+      ],
+      "whisper_segment_output_tokens": 122,
+      "pre_alignment_corrections": [],
+      "aligned_segments": [
+        {
+          "start": 0.1,
+          "end": 4.199,
+          "text": " You have to wear the hat if you're gonna blow my mind you have to wear the mind-blowing hat",
+          "words": [
+            {
+              "word": "You",
+              "start": 0.1,
+              "end": 0.201,
+              "score": 0.644
+            },
+            {
+              "word": "have",
+              "start": 0.221,
+              "end": 0.342,
+              "score": 0.75
+            },
+            {
+              "word": "to",
+              "start": 0.362,
+              "end": 0.422,
+              "score": 0.782
+            },
+            {
+              "word": "wear",
+              "start": 0.442,
+              "end": 0.583,
+              "score": 0.767
+            },
+            {
+              "word": "the",
+              "start": 0.603,
+              "end": 0.683,
+              "score": 0.907
+            },
+            {
+              "word": "hat",
+              "start": 0.723,
+              "end": 1.025,
+              "score": 0.761
+            },
+            {
+              "word": "if",
+              "start": 1.587,
+              "end": 1.648,
+              "score": 0.77
+            },
+            {
+              "word": "you're",
+              "start": 1.668,
+              "end": 1.889,
+              "score": 0.472
+            },
+            {
+              "word": "gonna",
+              "start": 1.969,
+              "end": 2.19,
+              "score": 0.267
+            },
+            {
+              "word": "blow",
+              "start": 2.23,
+              "end": 2.431,
+              "score": 0.743
+            },
+            {
+              "word": "my",
+              "start": 2.471,
+              "end": 2.592,
+              "score": 0.911
+            },
+            {
+              "word": "mind",
+              "start": 2.632,
+              "end": 2.873,
+              "score": 0.934
+            },
+            {
+              "word": "you",
+              "start": 2.893,
+              "end": 2.953,
+              "score": 0.0
+            },
+            {
+              "word": "have",
+              "start": 3.094,
+              "end": 3.235,
+              "score": 0.293
+            },
+            {
+              "word": "to",
+              "start": 3.255,
+              "end": 3.335,
+              "score": 0.776
+            },
+            {
+              "word": "wear",
+              "start": 3.355,
+              "end": 3.476,
+              "score": 0.537
+            },
+            {
+              "word": "the",
+              "start": 3.496,
+              "end": 3.556,
+              "score": 0.993
+            },
+            {
+              "word": "mind-blowing",
+              "start": 3.596,
+              "end": 4.119,
+              "score": 0.724
+            },
+            {
+              "word": "hat",
+              "start": 4.139,
+              "end": 4.199,
+              "score": 0.021
+            }
+          ]
+        },
+        {
+          "start": 7.728,
+          "end": 12.44,
+          "text": " Heads up gang you long timers know that we had a bit of a rough go during the pandemic all of a",
+          "words": [
+            {
+              "word": "Heads",
+              "start": 7.728,
+              "end": 7.909,
+              "score": 0.718
+            },
+            {
+              "word": "up",
+              "start": 7.969,
+              "end": 8.049,
+              "score": 0.709
+            },
+            {
+              "word": "gang",
+              "start": 8.089,
+              "end": 8.37,
+              "score": 0.82
+            },
+            {
+              "word": "you",
+              "start": 8.39,
+              "end": 8.53,
+              "score": 0.912
+            },
+            {
+              "word": "long",
+              "start": 8.57,
+              "end": 8.791,
+              "score": 0.853
+            },
+            {
+              "word": "timers",
+              "start": 8.851,
+              "end": 9.252,
+              "score": 0.842
+            },
+            {
+              "word": "know",
+              "start": 9.312,
+              "end": 9.573,
+              "score": 0.572
+            },
+            {
+              "word": "that",
+              "start": 9.653,
+              "end": 9.753,
+              "score": 0.998
+            },
+            {
+              "word": "we",
+              "start": 9.793,
+              "end": 9.934,
+              "score": 0.905
+            },
+            {
+              "word": "had",
+              "start": 9.974,
+              "end": 10.154,
+              "score": 0.912
+            },
+            {
+              "word": "a",
+              "start": 10.194,
+              "end": 10.234,
+              "score": 0.497
+            },
+            {
+              "word": "bit",
+              "start": 10.275,
+              "end": 10.435,
+              "score": 0.854
+            },
+            {
+              "word": "of",
+              "start": 10.455,
+              "end": 10.535,
+              "score": 0.67
+            },
+            {
+              "word": "a",
+              "start": 10.575,
+              "end": 10.615,
+              "score": 0.465
+            },
+            {
+              "word": "rough",
+              "start": 10.676,
+              "end": 10.896,
+              "score": 0.901
+            },
+            {
+              "word": "go",
+              "start": 10.956,
+              "end": 11.217,
+              "score": 0.947
+            },
+            {
+              "word": "during",
+              "start": 11.257,
+              "end": 11.457,
+              "score": 0.906
+            },
+            {
+              "word": "the",
+              "start": 11.477,
+              "end": 11.558,
+              "score": 0.823
+            },
+            {
+              "word": "pandemic",
+              "start": 11.598,
+              "end": 12.179,
+              "score": 0.959
+            },
+            {
+              "word": "all",
+              "start": 12.239,
+              "end": 12.34,
+              "score": 0.945
+            },
+            {
+              "word": "of",
+              "start": 12.36,
+              "end": 12.4,
+              "score": 0.882
+            },
+            {
+              "word": "a",
+              "start": 12.42,
+              "end": 12.44,
+              "score": 0.011
+            }
+          ]
+        },
+        {
+          "start": 12.5,
+          "end": 16.88,
+          "text": " sudden we couldn't shoot at the bar and suddenly this channel became about a dad teaching his",
+          "words": [
+            {
+              "word": "sudden",
+              "start": 12.5,
+              "end": 12.681,
+              "score": 0.73
+            },
+            {
+              "word": "we",
+              "start": 12.701,
+              "end": 12.781,
+              "score": 0.828
+            },
+            {
+              "word": "couldn't",
+              "start": 12.801,
+              "end": 13.063,
+              "score": 0.828
+            },
+            {
+              "word": "shoot",
+              "start": 13.103,
+              "end": 13.284,
+              "score": 0.833
+            },
+            {
+              "word": "at",
+              "start": 13.324,
+              "end": 13.384,
+              "score": 0.744
+            },
+            {
+              "word": "the",
+              "start": 13.404,
+              "end": 13.505,
+              "score": 0.598
+            },
+            {
+              "word": "bar",
+              "start": 13.525,
+              "end": 13.826,
+              "score": 0.639
+            },
+            {
+              "word": "and",
+              "start": 14.127,
+              "end": 14.248,
+              "score": 0.866
+            },
+            {
+              "word": "suddenly",
+              "start": 14.288,
+              "end": 14.67,
+              "score": 0.625
+            },
+            {
+              "word": "this",
+              "start": 14.71,
+              "end": 14.851,
+              "score": 0.75
+            },
+            {
+              "word": "channel",
+              "start": 14.891,
+              "end": 15.172,
+              "score": 0.85
+            },
+            {
+              "word": "became",
+              "start": 15.212,
+              "end": 15.493,
+              "score": 0.91
+            },
+            {
+              "word": "about",
+              "start": 15.534,
+              "end": 15.755,
+              "score": 0.829
+            },
+            {
+              "word": "a",
+              "start": 15.795,
+              "end": 15.815,
+              "score": 0.985
+            },
+            {
+              "word": "dad",
+              "start": 15.895,
+              "end": 16.237,
+              "score": 0.766
+            },
+            {
+              "word": "teaching",
+              "start": 16.498,
+              "end": 16.799,
+              "score": 0.928
+            },
+            {
+              "word": "his",
+              "start": 16.819,
+              "end": 16.88,
+              "score": 0.396
+            }
+          ]
+        },
+        {
+          "start": 17.04,
+          "end": 22.12,
+          "text": " daughter how to do some magic in a garage and then Disney reached out and wanted to license",
+          "words": [
+            {
+              "word": "daughter",
+              "start": 17.04,
+              "end": 17.422,
+              "score": 0.857
+            },
+            {
+              "word": "how",
+              "start": 17.723,
+              "end": 17.843,
+              "score": 0.899
+            },
+            {
+              "word": "to",
+              "start": 17.884,
+              "end": 17.924,
+              "score": 0.996
+            },
+            {
+              "word": "do",
+              "start": 17.964,
+              "end": 18.084,
+              "score": 0.869
+            },
+            {
+              "word": "some",
+              "start": 18.104,
+              "end": 18.245,
+              "score": 0.868
+            },
+            {
+              "word": "magic",
+              "start": 18.285,
+              "end": 18.626,
+              "score": 0.992
+            },
+            {
+              "word": "in",
+              "start": 18.787,
+              "end": 18.867,
+              "score": 0.964
+            },
+            {
+              "word": "a",
+              "start": 18.887,
+              "end": 18.928,
+              "score": 0.884
+            },
+            {
+              "word": "garage",
+              "start": 18.968,
+              "end": 19.47,
+              "score": 0.912
+            },
+            {
+              "word": "and",
+              "start": 19.791,
+              "end": 19.891,
+              "score": 0.793
+            },
+            {
+              "word": "then",
+              "start": 19.931,
+              "end": 20.092,
+              "score": 0.829
+            },
+            {
+              "word": "Disney",
+              "start": 20.253,
+              "end": 20.674,
+              "score": 0.93
+            },
+            {
+              "word": "reached",
+              "start": 20.714,
+              "end": 20.976,
+              "score": 0.897
+            },
+            {
+              "word": "out",
+              "start": 21.076,
+              "end": 21.196,
+              "score": 0.954
+            },
+            {
+              "word": "and",
+              "start": 21.317,
+              "end": 21.417,
+              "score": 0.669
+            },
+            {
+              "word": "wanted",
+              "start": 21.457,
+              "end": 21.698,
+              "score": 0.808
+            },
+            {
+              "word": "to",
+              "start": 21.718,
+              "end": 21.759,
+              "score": 0.008
+            },
+            {
+              "word": "license",
+              "start": 21.819,
+              "end": 22.12,
+              "score": 0.545
+            }
+          ]
+        },
+        {
+          "start": 22.501,
+          "end": 27.48,
+          "text": " a whole bunch of scam nation clips we are now regulars one might say one of the stars",
+          "words": [
+            {
+              "word": "a",
+              "start": 22.501,
+              "end": 22.562,
+              "score": 0.897
+            },
+            {
+              "word": "whole",
+              "start": 22.622,
+              "end": 22.823,
+              "score": 0.783
+            },
+            {
+              "word": "bunch",
+              "start": 22.863,
+              "end": 23.063,
+              "score": 0.876
+            },
+            {
+              "word": "of",
+              "start": 23.104,
+              "end": 23.164,
+              "score": 0.75
+            },
+            {
+              "word": "scam",
+              "start": 23.224,
+              "end": 23.425,
+              "score": 0.962
+            },
+            {
+              "word": "nation",
+              "start": 23.465,
+              "end": 23.746,
+              "score": 0.853
+            },
+            {
+              "word": "clips",
+              "start": 23.826,
+              "end": 24.107,
+              "score": 0.867
+            },
+            {
+              "word": "we",
+              "start": 24.328,
+              "end": 24.469,
+              "score": 0.955
+            },
+            {
+              "word": "are",
+              "start": 24.529,
+              "end": 24.669,
+              "score": 0.657
+            },
+            {
+              "word": "now",
+              "start": 24.77,
+              "end": 25.051,
+              "score": 0.752
+            },
+            {
+              "word": "regulars",
+              "start": 25.272,
+              "end": 25.834,
+              "score": 0.877
+            },
+            {
+              "word": "one",
+              "start": 25.994,
+              "end": 26.115,
+              "score": 0.527
+            },
+            {
+              "word": "might",
+              "start": 26.155,
+              "end": 26.336,
+              "score": 0.816
+            },
+            {
+              "word": "say",
+              "start": 26.396,
+              "end": 26.557,
+              "score": 0.841
+            },
+            {
+              "word": "one",
+              "start": 26.697,
+              "end": 26.797,
+              "score": 0.67
+            },
+            {
+              "word": "of",
+              "start": 26.818,
+              "end": 26.878,
+              "score": 0.748
+            },
+            {
+              "word": "the",
+              "start": 26.918,
+              "end": 27.018,
+              "score": 0.895
+            },
+            {
+              "word": "stars",
+              "start": 27.078,
+              "end": 27.48,
+              "score": 0.911
+            }
+          ]
+        },
+        {
+          "start": 27.863,
+          "end": 30.0,
+          "text": " of the new Disney Plus original, I.",
+          "words": [
+            {
+              "word": "of",
+              "start": 27.863,
+              "end": 27.944,
+              "score": 0.874
+            },
+            {
+              "word": "the",
+              "start": 27.984,
+              "end": 28.065,
+              "score": 0.836
+            },
+            {
+              "word": "new",
+              "start": 28.125,
+              "end": 28.327,
+              "score": 0.883
+            },
+            {
+              "word": "Disney",
+              "start": 28.428,
+              "end": 28.77,
+              "score": 0.844
+            },
+            {
+              "word": "Plus",
+              "start": 28.811,
+              "end": 29.052,
+              "score": 0.858
+            },
+            {
+              "word": "original,",
+              "start": 29.113,
+              "end": 29.617,
+              "score": 0.935
+            },
+            {
+              "word": "I.",
+              "start": 29.94,
+              "end": 30.0,
+              "score": 0.76
+            }
+          ]
+        }
+      ],
+      "post_alignment_corrections": [],
+      "diarization_segments": [
+        {
+          "start": 0.03096875,
+          "end": 1.27971875,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start": 1.3303437500000002,
+          "end": 5.80221875,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start": 4.77284375,
+          "end": 5.6334687500000005,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start": 7.658468750000001,
+          "end": 30.38909375,
+          "speaker": "SPEAKER_00"
+        }
+      ],
+      "speaker_segments_before_gap_fill": [
+        {
+          "start": 0.1,
+          "end": 4.199,
+          "text": " You have to wear the hat if you're gonna blow my mind you have to wear the mind-blowing hat",
+          "words": [
+            {
+              "word": "You",
+              "start": 0.1,
+              "end": 0.201,
+              "score": 0.644,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "have",
+              "start": 0.221,
+              "end": 0.342,
+              "score": 0.75,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "to",
+              "start": 0.362,
+              "end": 0.422,
+              "score": 0.782,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "wear",
+              "start": 0.442,
+              "end": 0.583,
+              "score": 0.767,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "the",
+              "start": 0.603,
+              "end": 0.683,
+              "score": 0.907,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "hat",
+              "start": 0.723,
+              "end": 1.025,
+              "score": 0.761,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "if",
+              "start": 1.587,
+              "end": 1.648,
+              "score": 0.77,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "you're",
+              "start": 1.668,
+              "end": 1.889,
+              "score": 0.472,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "gonna",
+              "start": 1.969,
+              "end": 2.19,
+              "score": 0.267,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "blow",
+              "start": 2.23,
+              "end": 2.431,
+              "score": 0.743,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "my",
+              "start": 2.471,
+              "end": 2.592,
+              "score": 0.911,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "mind",
+              "start": 2.632,
+              "end": 2.873,
+              "score": 0.934,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "you",
+              "start": 2.893,
+              "end": 2.953,
+              "score": 0.0,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "have",
+              "start": 3.094,
+              "end": 3.235,
+              "score": 0.293,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "to",
+              "start": 3.255,
+              "end": 3.335,
+              "score": 0.776,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "wear",
+              "start": 3.355,
+              "end": 3.476,
+              "score": 0.537,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "the",
+              "start": 3.496,
+              "end": 3.556,
+              "score": 0.993,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "mind-blowing",
+              "start": 3.596,
+              "end": 4.119,
+              "score": 0.724,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "hat",
+              "start": 4.139,
+              "end": 4.199,
+              "score": 0.021,
+              "speaker": "SPEAKER_00"
+            }
+          ],
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start": 7.728,
+          "end": 12.44,
+          "text": " Heads up gang you long timers know that we had a bit of a rough go during the pandemic all of a",
+          "words": [
+            {
+              "word": "Heads",
+              "start": 7.728,
+              "end": 7.909,
+              "score": 0.718,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "up",
+              "start": 7.969,
+              "end": 8.049,
+              "score": 0.709,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "gang",
+              "start": 8.089,
+              "end": 8.37,
+              "score": 0.82,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "you",
+              "start": 8.39,
+              "end": 8.53,
+              "score": 0.912,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "long",
+              "start": 8.57,
+              "end": 8.791,
+              "score": 0.853,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "timers",
+              "start": 8.851,
+              "end": 9.252,
+              "score": 0.842,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "know",
+              "start": 9.312,
+              "end": 9.573,
+              "score": 0.572,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "that",
+              "start": 9.653,
+              "end": 9.753,
+              "score": 0.998,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "we",
+              "start": 9.793,
+              "end": 9.934,
+              "score": 0.905,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "had",
+              "start": 9.974,
+              "end": 10.154,
+              "score": 0.912,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "a",
+              "start": 10.194,
+              "end": 10.234,
+              "score": 0.497,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "bit",
+              "start": 10.275,
+              "end": 10.435,
+              "score": 0.854,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "of",
+              "start": 10.455,
+              "end": 10.535,
+              "score": 0.67,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "a",
+              "start": 10.575,
+              "end": 10.615,
+              "score": 0.465,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "rough",
+              "start": 10.676,
+              "end": 10.896,
+              "score": 0.901,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "go",
+              "start": 10.956,
+              "end": 11.217,
+              "score": 0.947,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "during",
+              "start": 11.257,
+              "end": 11.457,
+              "score": 0.906,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "the",
+              "start": 11.477,
+              "end": 11.558,
+              "score": 0.823,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "pandemic",
+              "start": 11.598,
+              "end": 12.179,
+              "score": 0.959,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "all",
+              "start": 12.239,
+              "end": 12.34,
+              "score": 0.945,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "of",
+              "start": 12.36,
+              "end": 12.4,
+              "score": 0.882,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "a",
+              "start": 12.42,
+              "end": 12.44,
+              "score": 0.011,
+              "speaker": "SPEAKER_00"
+            }
+          ],
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start": 12.5,
+          "end": 16.88,
+          "text": " sudden we couldn't shoot at the bar and suddenly this channel became about a dad teaching his",
+          "words": [
+            {
+              "word": "sudden",
+              "start": 12.5,
+              "end": 12.681,
+              "score": 0.73,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "we",
+              "start": 12.701,
+              "end": 12.781,
+              "score": 0.828,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "couldn't",
+              "start": 12.801,
+              "end": 13.063,
+              "score": 0.828,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "shoot",
+              "start": 13.103,
+              "end": 13.284,
+              "score": 0.833,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "at",
+              "start": 13.324,
+              "end": 13.384,
+              "score": 0.744,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "the",
+              "start": 13.404,
+              "end": 13.505,
+              "score": 0.598,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "bar",
+              "start": 13.525,
+              "end": 13.826,
+              "score": 0.639,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "and",
+              "start": 14.127,
+              "end": 14.248,
+              "score": 0.866,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "suddenly",
+              "start": 14.288,
+              "end": 14.67,
+              "score": 0.625,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "this",
+              "start": 14.71,
+              "end": 14.851,
+              "score": 0.75,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "channel",
+              "start": 14.891,
+              "end": 15.172,
+              "score": 0.85,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "became",
+              "start": 15.212,
+              "end": 15.493,
+              "score": 0.91,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "about",
+              "start": 15.534,
+              "end": 15.755,
+              "score": 0.829,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "a",
+              "start": 15.795,
+              "end": 15.815,
+              "score": 0.985,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "dad",
+              "start": 15.895,
+              "end": 16.237,
+              "score": 0.766,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "teaching",
+              "start": 16.498,
+              "end": 16.799,
+              "score": 0.928,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "his",
+              "start": 16.819,
+              "end": 16.88,
+              "score": 0.396,
+              "speaker": "SPEAKER_00"
+            }
+          ],
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start": 17.04,
+          "end": 22.12,
+          "text": " daughter how to do some magic in a garage and then Disney reached out and wanted to license",
+          "words": [
+            {
+              "word": "daughter",
+              "start": 17.04,
+              "end": 17.422,
+              "score": 0.857,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "how",
+              "start": 17.723,
+              "end": 17.843,
+              "score": 0.899,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "to",
+              "start": 17.884,
+              "end": 17.924,
+              "score": 0.996,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "do",
+              "start": 17.964,
+              "end": 18.084,
+              "score": 0.869,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "some",
+              "start": 18.104,
+              "end": 18.245,
+              "score": 0.868,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "magic",
+              "start": 18.285,
+              "end": 18.626,
+              "score": 0.992,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "in",
+              "start": 18.787,
+              "end": 18.867,
+              "score": 0.964,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "a",
+              "start": 18.887,
+              "end": 18.928,
+              "score": 0.884,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "garage",
+              "start": 18.968,
+              "end": 19.47,
+              "score": 0.912,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "and",
+              "start": 19.791,
+              "end": 19.891,
+              "score": 0.793,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "then",
+              "start": 19.931,
+              "end": 20.092,
+              "score": 0.829,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "Disney",
+              "start": 20.253,
+              "end": 20.674,
+              "score": 0.93,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "reached",
+              "start": 20.714,
+              "end": 20.976,
+              "score": 0.897,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "out",
+              "start": 21.076,
+              "end": 21.196,
+              "score": 0.954,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "and",
+              "start": 21.317,
+              "end": 21.417,
+              "score": 0.669,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "wanted",
+              "start": 21.457,
+              "end": 21.698,
+              "score": 0.808,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "to",
+              "start": 21.718,
+              "end": 21.759,
+              "score": 0.008,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "license",
+              "start": 21.819,
+              "end": 22.12,
+              "score": 0.545,
+              "speaker": "SPEAKER_00"
+            }
+          ],
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start": 22.501,
+          "end": 27.48,
+          "text": " a whole bunch of scam nation clips we are now regulars one might say one of the stars",
+          "words": [
+            {
+              "word": "a",
+              "start": 22.501,
+              "end": 22.562,
+              "score": 0.897,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "whole",
+              "start": 22.622,
+              "end": 22.823,
+              "score": 0.783,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "bunch",
+              "start": 22.863,
+              "end": 23.063,
+              "score": 0.876,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "of",
+              "start": 23.104,
+              "end": 23.164,
+              "score": 0.75,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "scam",
+              "start": 23.224,
+              "end": 23.425,
+              "score": 0.962,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "nation",
+              "start": 23.465,
+              "end": 23.746,
+              "score": 0.853,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "clips",
+              "start": 23.826,
+              "end": 24.107,
+              "score": 0.867,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "we",
+              "start": 24.328,
+              "end": 24.469,
+              "score": 0.955,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "are",
+              "start": 24.529,
+              "end": 24.669,
+              "score": 0.657,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "now",
+              "start": 24.77,
+              "end": 25.051,
+              "score": 0.752,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "regulars",
+              "start": 25.272,
+              "end": 25.834,
+              "score": 0.877,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "one",
+              "start": 25.994,
+              "end": 26.115,
+              "score": 0.527,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "might",
+              "start": 26.155,
+              "end": 26.336,
+              "score": 0.816,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "say",
+              "start": 26.396,
+              "end": 26.557,
+              "score": 0.841,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "one",
+              "start": 26.697,
+              "end": 26.797,
+              "score": 0.67,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "of",
+              "start": 26.818,
+              "end": 26.878,
+              "score": 0.748,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "the",
+              "start": 26.918,
+              "end": 27.018,
+              "score": 0.895,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "stars",
+              "start": 27.078,
+              "end": 27.48,
+              "score": 0.911,
+              "speaker": "SPEAKER_00"
+            }
+          ],
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start": 27.863,
+          "end": 30.0,
+          "text": " of the new Disney Plus original, I.",
+          "words": [
+            {
+              "word": "of",
+              "start": 27.863,
+              "end": 27.944,
+              "score": 0.874,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "the",
+              "start": 27.984,
+              "end": 28.065,
+              "score": 0.836,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "new",
+              "start": 28.125,
+              "end": 28.327,
+              "score": 0.883,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "Disney",
+              "start": 28.428,
+              "end": 28.77,
+              "score": 0.844,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "Plus",
+              "start": 28.811,
+              "end": 29.052,
+              "score": 0.858,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "original,",
+              "start": 29.113,
+              "end": 29.617,
+              "score": 0.935,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "I.",
+              "start": 29.94,
+              "end": 30.0,
+              "score": 0.76,
+              "speaker": "SPEAKER_00"
+            }
+          ],
+          "speaker": "SPEAKER_00"
+        }
+      ],
+      "duration_filtered_unlabelled": [],
+      "speaker_gap_corrections": [],
+      "speaker_segments": [
+        {
+          "start": 0.1,
+          "end": 4.199,
+          "text": " You have to wear the hat if you're gonna blow my mind you have to wear the mind-blowing hat",
+          "words": [
+            {
+              "word": "You",
+              "start": 0.1,
+              "end": 0.201,
+              "score": 0.644,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "have",
+              "start": 0.221,
+              "end": 0.342,
+              "score": 0.75,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "to",
+              "start": 0.362,
+              "end": 0.422,
+              "score": 0.782,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "wear",
+              "start": 0.442,
+              "end": 0.583,
+              "score": 0.767,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "the",
+              "start": 0.603,
+              "end": 0.683,
+              "score": 0.907,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "hat",
+              "start": 0.723,
+              "end": 1.025,
+              "score": 0.761,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "if",
+              "start": 1.587,
+              "end": 1.648,
+              "score": 0.77,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "you're",
+              "start": 1.668,
+              "end": 1.889,
+              "score": 0.472,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "gonna",
+              "start": 1.969,
+              "end": 2.19,
+              "score": 0.267,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "blow",
+              "start": 2.23,
+              "end": 2.431,
+              "score": 0.743,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "my",
+              "start": 2.471,
+              "end": 2.592,
+              "score": 0.911,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "mind",
+              "start": 2.632,
+              "end": 2.873,
+              "score": 0.934,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "you",
+              "start": 2.893,
+              "end": 2.953,
+              "score": 0.0,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "have",
+              "start": 3.094,
+              "end": 3.235,
+              "score": 0.293,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "to",
+              "start": 3.255,
+              "end": 3.335,
+              "score": 0.776,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "wear",
+              "start": 3.355,
+              "end": 3.476,
+              "score": 0.537,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "the",
+              "start": 3.496,
+              "end": 3.556,
+              "score": 0.993,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "mind-blowing",
+              "start": 3.596,
+              "end": 4.119,
+              "score": 0.724,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "hat",
+              "start": 4.139,
+              "end": 4.199,
+              "score": 0.021,
+              "speaker": "SPEAKER_00"
+            }
+          ],
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start": 7.728,
+          "end": 12.44,
+          "text": " Heads up gang you long timers know that we had a bit of a rough go during the pandemic all of a",
+          "words": [
+            {
+              "word": "Heads",
+              "start": 7.728,
+              "end": 7.909,
+              "score": 0.718,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "up",
+              "start": 7.969,
+              "end": 8.049,
+              "score": 0.709,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "gang",
+              "start": 8.089,
+              "end": 8.37,
+              "score": 0.82,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "you",
+              "start": 8.39,
+              "end": 8.53,
+              "score": 0.912,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "long",
+              "start": 8.57,
+              "end": 8.791,
+              "score": 0.853,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "timers",
+              "start": 8.851,
+              "end": 9.252,
+              "score": 0.842,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "know",
+              "start": 9.312,
+              "end": 9.573,
+              "score": 0.572,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "that",
+              "start": 9.653,
+              "end": 9.753,
+              "score": 0.998,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "we",
+              "start": 9.793,
+              "end": 9.934,
+              "score": 0.905,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "had",
+              "start": 9.974,
+              "end": 10.154,
+              "score": 0.912,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "a",
+              "start": 10.194,
+              "end": 10.234,
+              "score": 0.497,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "bit",
+              "start": 10.275,
+              "end": 10.435,
+              "score": 0.854,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "of",
+              "start": 10.455,
+              "end": 10.535,
+              "score": 0.67,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "a",
+              "start": 10.575,
+              "end": 10.615,
+              "score": 0.465,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "rough",
+              "start": 10.676,
+              "end": 10.896,
+              "score": 0.901,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "go",
+              "start": 10.956,
+              "end": 11.217,
+              "score": 0.947,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "during",
+              "start": 11.257,
+              "end": 11.457,
+              "score": 0.906,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "the",
+              "start": 11.477,
+              "end": 11.558,
+              "score": 0.823,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "pandemic",
+              "start": 11.598,
+              "end": 12.179,
+              "score": 0.959,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "all",
+              "start": 12.239,
+              "end": 12.34,
+              "score": 0.945,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "of",
+              "start": 12.36,
+              "end": 12.4,
+              "score": 0.882,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "a",
+              "start": 12.42,
+              "end": 12.44,
+              "score": 0.011,
+              "speaker": "SPEAKER_00"
+            }
+          ],
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start": 12.5,
+          "end": 16.88,
+          "text": " sudden we couldn't shoot at the bar and suddenly this channel became about a dad teaching his",
+          "words": [
+            {
+              "word": "sudden",
+              "start": 12.5,
+              "end": 12.681,
+              "score": 0.73,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "we",
+              "start": 12.701,
+              "end": 12.781,
+              "score": 0.828,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "couldn't",
+              "start": 12.801,
+              "end": 13.063,
+              "score": 0.828,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "shoot",
+              "start": 13.103,
+              "end": 13.284,
+              "score": 0.833,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "at",
+              "start": 13.324,
+              "end": 13.384,
+              "score": 0.744,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "the",
+              "start": 13.404,
+              "end": 13.505,
+              "score": 0.598,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "bar",
+              "start": 13.525,
+              "end": 13.826,
+              "score": 0.639,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "and",
+              "start": 14.127,
+              "end": 14.248,
+              "score": 0.866,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "suddenly",
+              "start": 14.288,
+              "end": 14.67,
+              "score": 0.625,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "this",
+              "start": 14.71,
+              "end": 14.851,
+              "score": 0.75,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "channel",
+              "start": 14.891,
+              "end": 15.172,
+              "score": 0.85,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "became",
+              "start": 15.212,
+              "end": 15.493,
+              "score": 0.91,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "about",
+              "start": 15.534,
+              "end": 15.755,
+              "score": 0.829,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "a",
+              "start": 15.795,
+              "end": 15.815,
+              "score": 0.985,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "dad",
+              "start": 15.895,
+              "end": 16.237,
+              "score": 0.766,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "teaching",
+              "start": 16.498,
+              "end": 16.799,
+              "score": 0.928,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "his",
+              "start": 16.819,
+              "end": 16.88,
+              "score": 0.396,
+              "speaker": "SPEAKER_00"
+            }
+          ],
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start": 17.04,
+          "end": 22.12,
+          "text": " daughter how to do some magic in a garage and then Disney reached out and wanted to license",
+          "words": [
+            {
+              "word": "daughter",
+              "start": 17.04,
+              "end": 17.422,
+              "score": 0.857,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "how",
+              "start": 17.723,
+              "end": 17.843,
+              "score": 0.899,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "to",
+              "start": 17.884,
+              "end": 17.924,
+              "score": 0.996,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "do",
+              "start": 17.964,
+              "end": 18.084,
+              "score": 0.869,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "some",
+              "start": 18.104,
+              "end": 18.245,
+              "score": 0.868,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "magic",
+              "start": 18.285,
+              "end": 18.626,
+              "score": 0.992,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "in",
+              "start": 18.787,
+              "end": 18.867,
+              "score": 0.964,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "a",
+              "start": 18.887,
+              "end": 18.928,
+              "score": 0.884,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "garage",
+              "start": 18.968,
+              "end": 19.47,
+              "score": 0.912,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "and",
+              "start": 19.791,
+              "end": 19.891,
+              "score": 0.793,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "then",
+              "start": 19.931,
+              "end": 20.092,
+              "score": 0.829,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "Disney",
+              "start": 20.253,
+              "end": 20.674,
+              "score": 0.93,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "reached",
+              "start": 20.714,
+              "end": 20.976,
+              "score": 0.897,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "out",
+              "start": 21.076,
+              "end": 21.196,
+              "score": 0.954,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "and",
+              "start": 21.317,
+              "end": 21.417,
+              "score": 0.669,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "wanted",
+              "start": 21.457,
+              "end": 21.698,
+              "score": 0.808,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "to",
+              "start": 21.718,
+              "end": 21.759,
+              "score": 0.008,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "license",
+              "start": 21.819,
+              "end": 22.12,
+              "score": 0.545,
+              "speaker": "SPEAKER_00"
+            }
+          ],
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start": 22.501,
+          "end": 27.48,
+          "text": " a whole bunch of scam nation clips we are now regulars one might say one of the stars",
+          "words": [
+            {
+              "word": "a",
+              "start": 22.501,
+              "end": 22.562,
+              "score": 0.897,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "whole",
+              "start": 22.622,
+              "end": 22.823,
+              "score": 0.783,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "bunch",
+              "start": 22.863,
+              "end": 23.063,
+              "score": 0.876,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "of",
+              "start": 23.104,
+              "end": 23.164,
+              "score": 0.75,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "scam",
+              "start": 23.224,
+              "end": 23.425,
+              "score": 0.962,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "nation",
+              "start": 23.465,
+              "end": 23.746,
+              "score": 0.853,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "clips",
+              "start": 23.826,
+              "end": 24.107,
+              "score": 0.867,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "we",
+              "start": 24.328,
+              "end": 24.469,
+              "score": 0.955,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "are",
+              "start": 24.529,
+              "end": 24.669,
+              "score": 0.657,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "now",
+              "start": 24.77,
+              "end": 25.051,
+              "score": 0.752,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "regulars",
+              "start": 25.272,
+              "end": 25.834,
+              "score": 0.877,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "one",
+              "start": 25.994,
+              "end": 26.115,
+              "score": 0.527,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "might",
+              "start": 26.155,
+              "end": 26.336,
+              "score": 0.816,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "say",
+              "start": 26.396,
+              "end": 26.557,
+              "score": 0.841,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "one",
+              "start": 26.697,
+              "end": 26.797,
+              "score": 0.67,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "of",
+              "start": 26.818,
+              "end": 26.878,
+              "score": 0.748,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "the",
+              "start": 26.918,
+              "end": 27.018,
+              "score": 0.895,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "stars",
+              "start": 27.078,
+              "end": 27.48,
+              "score": 0.911,
+              "speaker": "SPEAKER_00"
+            }
+          ],
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start": 27.863,
+          "end": 30.0,
+          "text": " of the new Disney Plus original, I.",
+          "words": [
+            {
+              "word": "of",
+              "start": 27.863,
+              "end": 27.944,
+              "score": 0.874,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "the",
+              "start": 27.984,
+              "end": 28.065,
+              "score": 0.836,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "new",
+              "start": 28.125,
+              "end": 28.327,
+              "score": 0.883,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "Disney",
+              "start": 28.428,
+              "end": 28.77,
+              "score": 0.844,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "Plus",
+              "start": 28.811,
+              "end": 29.052,
+              "score": 0.858,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "original,",
+              "start": 29.113,
+              "end": 29.617,
+              "score": 0.935,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "I.",
+              "start": 29.94,
+              "end": 30.0,
+              "score": 0.76,
+              "speaker": "SPEAKER_00"
+            }
+          ],
+          "speaker": "SPEAKER_00"
+        }
+      ]
+    }
+  ],
+  "status": "complete"
+}

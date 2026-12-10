@@ -1,0 +1,77 @@
+{
+  "id": "MCQ03",
+  "type": "mcq",
+  "prompt": "Andy 最初向 Red 提出购买石锤（Rock Hammer）时，声称的主要用途是什么？\nA. 用来修理牢房中的墙壁。\nB. 用来雕刻石头，制作小型石雕。\nC. 用来挖掘监狱的地下通道。\nD. 用来修理监狱中的排水管道。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+  "options": {
+    "A": "用来修理牢房中的墙壁。",
+    "B": "用来雕刻石头，制作小型石雕。",
+    "C": "用来挖掘监狱的地下通道。",
+    "D": "用来修理监狱中的排水管道。"
+  },
+  "reference": {
+    "id": "MCQ03",
+    "answer": "B",
+    "evidence": "Andy 购买石锤时以岩石和石雕兴趣解释用途；与后来挖掘通道的用途区分。",
+    "dimensions": [
+      "物体与行为",
+      "跨事件关联"
+    ],
+    "original_question": "Andy 最初向 Red 购买石锤（Rock Hammer）的主要理由是什么？"
+  },
+  "time_reference": null,
+  "answer": "B",
+  "predicted": "B",
+  "result_valid": true,
+  "correct": true,
+  "grade_status": "automatic_option_comparison",
+  "trace": {
+    "status": "answered",
+    "question": "Andy 最初向 Red 提出购买石锤（Rock Hammer）时，声称的主要用途是什么？\nA. 用来修理牢房中的墙壁。\nB. 用来雕刻石头，制作小型石雕。\nC. 用来挖掘监狱的地下通道。\nD. 用来修理监狱中的排水管道。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+    "answer": "B",
+    "trace": [
+      {
+        "round": 1,
+        "action": "Search",
+        "content": "In The Shawshank Redemption, what reason does Andy give Red for wanting to buy a rock hammer?",
+        "retrieved_memories": {}
+      },
+      {
+        "round": 2,
+        "action": "Answer",
+        "content": "B"
+      }
+    ],
+    "conversations": [
+      {
+        "role": "system",
+        "content": "You are given a question and some relevant knowledge. Your task is to reason about whether the provided knowledge is sufficient to answer the question. If it is sufficient, output [Answer] followed by the answer. If it is not sufficient, output [Search] and generate a query that will be encoded into embeddings for a vector similarity search. The query will help retrieve additional information from a memory bank.\n\nQuestion: Andy 最初向 Red 提出购买石锤（Rock Hammer）时，声称的主要用途是什么？\nA. 用来修理牢房中的墙壁。\nB. 用来雕刻石头，制作小型石雕。\nC. 用来挖掘监狱的地下通道。\nD. 用来修理监狱中的排水管道。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: In The Shawshank Redemption, what reason does Andy give Red for wanting to buy a rock hammer?"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n(The search result is empty. Please try searching from another perspective.)\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Answer]\nContent: B"
+      }
+    ]
+  },
+  "error_type": null,
+  "seconds": 4.575664481992135,
+  "condition": "no-memory-empty-search",
+  "tools": {
+    "Search": 1,
+    "Answer": 1,
+    "other": 0,
+    "retrieved_unique_clips": [],
+    "empty_searches": 1
+  }
+}

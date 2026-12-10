@@ -1,0 +1,138 @@
+{
+  "id": "lvbench-5078",
+  "type": "mcq",
+  "prompt": "How do we understand Keisha's angry expression?\n(A) She agitates to cover up her secret\n(B) She feels humiliated\n(C) Her husband is very irresponsible\n(D) She is really misunderstood and is angry about it\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D.",
+  "options": null,
+  "reference": {
+    "answer": "A"
+  },
+  "time_reference": "06:30-09:00",
+  "answer": "C",
+  "predicted": "C",
+  "result_valid": true,
+  "correct": false,
+  "grade_status": "automatic_option_comparison",
+  "trace": {
+    "status": "answered",
+    "question": "How do we understand Keisha's angry expression?\n(A) She agitates to cover up her secret\n(B) She feels humiliated\n(C) Her husband is very irresponsible\n(D) She is really misunderstood and is angry about it\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D.",
+    "answer": "C",
+    "trace": [
+      {
+        "round": 1,
+        "action": "Search",
+        "content": "Why is Keisha angry and what does her angry expression reveal about her feelings?",
+        "retrieved_memories": {
+          "CLIP_13": [
+            "<character_1> welcomes Keisha to the show.",
+            "The audience applauds.",
+            "<character_1> introduces Mario, Keisha's boyfriend, who is backstage.",
+            "<character_1> introduces Keisha, Mario, and their one-year-old son, Trenton.",
+            "Trenton is shown being held by a woman wearing a pink shirt.",
+            "<character_1> points out Trenton's light complexion.",
+            "<character_1> says that Keisha claims Trenton's skin color has destroyed her and Mario's relationship.",
+            "<character_1>'s name is Mario.",
+            "<character_14>'s name is Trenton.",
+            "Keisha is experiencing relationship problems due to the perceived complexion of her child.",
+            "<character_1> facilitates a discussion about a sensitive family issue.",
+            "The interaction between <character_1> and Keisha suggests a supportive dynamic, with <character_1> acting as a listener and facilitator.",
+            "The audience's applause indicates a supportive environment and possibly a shared understanding of the challenges faced by Keisha.",
+            "The video presents a personal story within the context of a talk show, focusing on a family dispute.",
+            "The narrative unfolds by introducing the family members, showcasing their child, and then delving into the conflict surrounding the child's complexion.",
+            "The video maintains a balanced tone, blending personal narrative with a touch of humor and audience engagement.",
+            "The perceived difference in skin complexion is presented as the primary driver of the conflict within the family.",
+            "The talk show setting facilitates a discussion of sensitive family issues, providing a platform for personal stories and audience interaction.",
+            "The show likely belongs to a daytime talk show genre, focusing on personal stories and audience interaction.",
+            "The show incorporates elements of reality TV, featuring personal disputes and audience reactions.",
+            "The use of a studio audience is a common practice in talk shows to create a lively and engaging atmosphere.",
+            "The show's format involves introducing a guest, discussing their personal story, and sometimes involving other family members.",
+            "The show leverages emotional storytelling and personal conflicts to resonate with viewers.",
+            "The show's title, 'm', likely represents a brand identity or a specific segment within a larger network.",
+            "The show's set design, including a brick wall and a large screen, is typical of talk show studios.",
+            "The on-screen graphics and captions provide context and information to the viewers.",
+            "The show's format encourages emotional expression and audience participation."
+          ],
+          "CLIP_18": [
+            "<character_1> sits in a chair on a talk show set, wearing a black long-sleeved shirt.",
+            "<character_1> gestures with his hands while speaking.",
+            "<character_1> sits in a chair on the same talk show set, wearing a black jacket and jeans.",
+            "<character_1> wears dangling earrings.",
+            "A banner at the bottom of the screen reads: 'WE'RE BLACK...THE BABY IS WHITE...AM I THE DAD?'",
+            "The background features a brick wall and a large screen displaying images related to the discussion.",
+            "<character_1> says, 'Yes, I do.'",
+            "<character_1> says, 'Yes, I do.'",
+            "<character_1> says, 'I heard Mario spends more time with the three-year-old than he does Trenton.'",
+            "<character_1> responds, 'He does! I can't even ask Mario to go and get Trenton no milk from the store. He tells me, Coke, the other guy to go get it. Are you serious?'",
+            "The audience reacts with surprise and gasps.",
+            "<character_1> gestures towards a picture of <character_1> on the screen.",
+            "<character_1> appears on the screen, wearing a green shirt.",
+            "<character_1> says, 'I'm black. My girlfriend Keshia is black. But the baby she's saying is mine, he looks white.'",
+            "<character_1> is shown holding a baby, who is wearing a red shirt.",
+            "The baby smiles at the camera.",
+            "<character_1> appears on the screen again, now wearing a black shirt.",
+            "The background behind <character_1> is pink.",
+            "<character_1> appears defensive and concerned about the paternity of his child.",
+            "<character_1> seems to prioritize his relationship with his girlfriend over his son.",
+            "<character_1>'s name is Keshia.",
+            "<character_1> is assertive and direct in expressing her concerns and observations.",
+            "<character_1> appears to prioritize her relationship with Mario despite his perceived lack of involvement with their child.",
+            "The interaction between <character_1> and <character_1> suggests a supportive dynamic, with <character_1> facilitating <character_1>'s expression of concerns.",
+            "The relationship between <character_1> and <character_1> is strained, marked by conflict and a perceived imbalance in responsibility.",
+            "<character_1> appears to prioritize his relationship with <character_1> over his involvement with their child, creating tension and distrust.",
+            "The central theme revolves around a paternity dispute within a family context.",
+            "The narrative unfolds through a combination of personal testimonies, audience reactions, and visual aids, creating a dynamic and engaging presentation.",
+            "The overall tone is emotionally charged, marked by tension, defensiveness, and a sense of unresolved conflict.",
+            "A power imbalance is evident, with one party appearing to have more control over decision-making and responsibility within the family.",
+            "The video likely comes from a daytime talk show, given its conversational format, audience presence, and focus on personal relationships.",
+            "The show uses a common talk show convention of addressing sensitive or controversial topics in a public forum.",
+            "The use of visual aids, such as photos and on-screen graphics, is a standard practice in talk shows to enhance storytelling and audience engagement.",
+            "The audience's reactions serve as a form of feedback and emotional reinforcement for the show's narrative.",
+            "The show's format encourages personal disclosure and emotional expression, often for entertainment or informational purposes.",
+            "The topic of paternity disputes is a common theme in media, often explored for its social and emotional impact.",
+            "The casual attire of the participants suggests a relaxed atmosphere, typical of daytime talk shows.",
+            "The show's use of humor and dramatic tension is a common strategy to maintain audience interest."
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "action": "Answer",
+        "content": "C"
+      }
+    ],
+    "conversations": [
+      {
+        "role": "system",
+        "content": "You are given a question and some relevant knowledge. Your task is to reason about whether the provided knowledge is sufficient to answer the question. If it is sufficient, output [Answer] followed by the answer. If it is not sufficient, output [Search] and generate a query that will be encoded into embeddings for a vector similarity search. The query will help retrieve additional information from a memory bank.\n\nQuestion: How do we understand Keisha's angry expression?\n(A) She agitates to cover up her secret\n(B) She feels humiliated\n(C) Her husband is very irresponsible\n(D) She is really misunderstood and is angry about it\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D."
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: Why is Keisha angry and what does her angry expression reveal about her feelings?"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {\"CLIP_13\": [\"<character_1> welcomes Keisha to the show.\", \"The audience applauds.\", \"<character_1> introduces Mario, Keisha's boyfriend, who is backstage.\", \"<character_1> introduces Keisha, Mario, and their one-year-old son, Trenton.\", \"Trenton is shown being held by a woman wearing a pink shirt.\", \"<character_1> points out Trenton's light complexion.\", \"<character_1> says that Keisha claims Trenton's skin color has destroyed her and Mario's relationship.\", \"<character_1>'s name is Mario.\", \"<character_14>'s name is Trenton.\", \"Keisha is experiencing relationship problems due to the perceived complexion of her child.\", \"<character_1> facilitates a discussion about a sensitive family issue.\", \"The interaction between <character_1> and Keisha suggests a supportive dynamic, with <character_1> acting as a listener and facilitator.\", \"The audience's applause indicates a supportive environment and possibly a shared understanding of the challenges faced by Keisha.\", \"The video presents a personal story within the context of a talk show, focusing on a family dispute.\", \"The narrative unfolds by introducing the family members, showcasing their child, and then delving into the conflict surrounding the child's complexion.\", \"The video maintains a balanced tone, blending personal narrative with a touch of humor and audience engagement.\", \"The perceived difference in skin complexion is presented as the primary driver of the conflict within the family.\", \"The talk show setting facilitates a discussion of sensitive family issues, providing a platform for personal stories and audience interaction.\", \"The show likely belongs to a daytime talk show genre, focusing on personal stories and audience interaction.\", \"The show incorporates elements of reality TV, featuring personal disputes and audience reactions.\", \"The use of a studio audience is a common practice in talk shows to create a lively and engaging atmosphere.\", \"The show's format involves introducing a guest, discussing their personal story, and sometimes involving other family members.\", \"The show leverages emotional storytelling and personal conflicts to resonate with viewers.\", \"The show's title, 'm', likely represents a brand identity or a specific segment within a larger network.\", \"The show's set design, including a brick wall and a large screen, is typical of talk show studios.\", \"The on-screen graphics and captions provide context and information to the viewers.\", \"The show's format encourages emotional expression and audience participation.\"], \"CLIP_18\": [\"<character_1> sits in a chair on a talk show set, wearing a black long-sleeved shirt.\", \"<character_1> gestures with his hands while speaking.\", \"<character_1> sits in a chair on the same talk show set, wearing a black jacket and jeans.\", \"<character_1> wears dangling earrings.\", \"A banner at the bottom of the screen reads: 'WE'RE BLACK...THE BABY IS WHITE...AM I THE DAD?'\", \"The background features a brick wall and a large screen displaying images related to the discussion.\", \"<character_1> says, 'Yes, I do.'\", \"<character_1> says, 'Yes, I do.'\", \"<character_1> says, 'I heard Mario spends more time with the three-year-old than he does Trenton.'\", \"<character_1> responds, 'He does! I can't even ask Mario to go and get Trenton no milk from the store. He tells me, Coke, the other guy to go get it. Are you serious?'\", \"The audience reacts with surprise and gasps.\", \"<character_1> gestures towards a picture of <character_1> on the screen.\", \"<character_1> appears on the screen, wearing a green shirt.\", \"<character_1> says, 'I'm black. My girlfriend Keshia is black. But the baby she's saying is mine, he looks white.'\", \"<character_1> is shown holding a baby, who is wearing a red shirt.\", \"The baby smiles at the camera.\", \"<character_1> appears on the screen again, now wearing a black shirt.\", \"The background behind <character_1> is pink.\", \"<character_1> appears defensive and concerned about the paternity of his child.\", \"<character_1> seems to prioritize his relationship with his girlfriend over his son.\", \"<character_1>'s name is Keshia.\", \"<character_1> is assertive and direct in expressing her concerns and observations.\", \"<character_1> appears to prioritize her relationship with Mario despite his perceived lack of involvement with their child.\", \"The interaction between <character_1> and <character_1> suggests a supportive dynamic, with <character_1> facilitating <character_1>'s expression of concerns.\", \"The relationship between <character_1> and <character_1> is strained, marked by conflict and a perceived imbalance in responsibility.\", \"<character_1> appears to prioritize his relationship with <character_1> over his involvement with their child, creating tension and distrust.\", \"The central theme revolves around a paternity dispute within a family context.\", \"The narrative unfolds through a combination of personal testimonies, audience reactions, and visual aids, creating a dynamic and engaging presentation.\", \"The overall tone is emotionally charged, marked by tension, defensiveness, and a sense of unresolved conflict.\", \"A power imbalance is evident, with one party appearing to have more control over decision-making and responsibility within the family.\", \"The video likely comes from a daytime talk show, given its conversational format, audience presence, and focus on personal relationships.\", \"The show uses a common talk show convention of addressing sensitive or controversial topics in a public forum.\", \"The use of visual aids, such as photos and on-screen graphics, is a standard practice in talk shows to enhance storytelling and audience engagement.\", \"The audience's reactions serve as a form of feedback and emotional reinforcement for the show's narrative.\", \"The show's format encourages personal disclosure and emotional expression, often for entertainment or informational purposes.\", \"The topic of paternity disputes is a common theme in media, often explored for its social and emotional impact.\", \"The casual attire of the participants suggests a relaxed atmosphere, typical of daytime talk shows.\", \"The show's use of humor and dramatic tension is a common strategy to maintain audience interest.\"]}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Answer]\nContent: C"
+      }
+    ]
+  },
+  "error_type": null,
+  "seconds": 3.472990107984515,
+  "condition": "memory",
+  "tools": {
+    "Search": 1,
+    "Answer": 1,
+    "other": 0,
+    "retrieved_unique_clips": [
+      "CLIP_13",
+      "CLIP_18"
+    ],
+    "empty_searches": 0
+  }
+}

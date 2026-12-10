@@ -1,0 +1,19 @@
+{
+  "event_id": "d6606252875e43479e8c481df7bc0c21",
+  "request_id": "9f99b928f42b45c9a1a093f5dd0d6e89",
+  "span_id": "9f99b928f42b45c9a1a093f5dd0d6e89",
+  "parent_span_id": null,
+  "event_type": "pipeline_stage_end",
+  "experiment_id": "m3-rebench-profiler-voice",
+  "run_id": "run-001",
+  "session_id": "3019d638c49840fb898ffb37637c1f5b",
+  "stage": "profiler-voice",
+  "start_time_utc": "2026-12-07T04:59:50.249030+00:00",
+  "monotonic_start_s": 158019.835381556,
+  "status": "success",
+  "log": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/profiler/profiler-voice.3019d638c49840fb898ffb37637c1f5b.log",
+  "pid": 191620,
+  "end_time_utc": "2026-12-07T04:59:55.016180+00:00",
+  "seconds": 4.767191417980939,
+  "exit_code": 0
+}

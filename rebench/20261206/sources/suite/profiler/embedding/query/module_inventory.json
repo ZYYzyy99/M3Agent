@@ -1,0 +1,15 @@
+{
+  "embedding_query": {
+    "class": "transformers.models.qwen3.modeling_qwen3.Qwen3Model",
+    "parameter_elements": 595776512,
+    "requires_grad_parameter_elements": 595776512,
+    "buffer_elements": 64,
+    "parameter_dtype_elements": {
+      "torch.float32": 595776512
+    },
+    "parameter_devices": [
+      "cpu"
+    ],
+    "scope": "loaded nn.Module tensors; requires_grad describes flags, not a training run"
+  }
+}

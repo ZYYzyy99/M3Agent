@@ -1,0 +1,19 @@
+{
+  "event_id": "d0c709c92db44452ba6159771c956b8a",
+  "request_id": "ece01fb0b6bb41e6a1a0b790da12156c",
+  "span_id": "ece01fb0b6bb41e6a1a0b790da12156c",
+  "parent_span_id": null,
+  "event_type": "pipeline_stage_end",
+  "experiment_id": "m3-rebench-profiler-text-major-ops",
+  "run_id": "run-001",
+  "session_id": "f2864f45a188479d946223f37de71faa",
+  "stage": "profiler-text-major-ops",
+  "start_time_utc": "2026-12-07T05:00:25.445567+00:00",
+  "monotonic_start_s": 158055.0319206,
+  "status": "success",
+  "log": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/profiler/profiler-text-major-ops.f2864f45a188479d946223f37de71faa.log",
+  "pid": 192786,
+  "end_time_utc": "2026-12-07T05:00:36.485870+00:00",
+  "seconds": 11.040335106983548,
+  "exit_code": 0
+}

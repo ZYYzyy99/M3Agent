@@ -1,0 +1,3878 @@
+{
+  "phase": "audio",
+  "shapes": {
+    "feature_lens": [
+      1
+    ],
+    "aftercnn_lens": [
+      1
+    ],
+    "arg0": [
+      128,
+      3001
+    ]
+  },
+  "output_shapes": {
+    "last_hidden_state": [
+      750,
+      3584
+    ]
+  },
+  "supported_operator_flops": 1896258805776,
+  "operators": [
+    {
+      "operator": "aten::to",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          128,
+          3001
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 2.6219999999999573,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::to",
+      "count": 4,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 185.60100000000057,
+      "device_total_us": 2.7520000000058644
+    },
+    {
+      "operator": "aten::div",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1
+        ],
+        []
+      ],
+      "cpu_total_us": 4594.331,
+      "device_total_us": 5.504000000000815
+    },
+    {
+      "operator": "cudaLaunchKernel",
+      "count": 703,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 37504.67700000034,
+      "device_total_us": 566.3249999999898
+    },
+    {
+      "operator": "Unrecognized",
+      "count": 490,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 57323.84800000004,
+      "device_total_us": 21699.83399999256
+    },
+    {
+      "operator": "void at::native::unrolled_elementwise_kernel<at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 1.3760000000002037
+    },
+    {
+      "operator": "aten::ceil",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1
+        ]
+      ],
+      "cpu_total_us": 3275.4850000000006,
+      "device_total_us": 4.736000000004424
+    },
+    {
+      "operator": "void at::native::vectorized_elementwise_kernel<4, at::native::ceil_kernel_cuda(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::ceil_kernel_cuda(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>)",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 1.184000000001106
+    },
+    {
+      "operator": "aten::to",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 438.89899999999943,
+      "device_total_us": 1.5360000000000582
+    },
+    {
+      "operator": "aten::_to_copy",
+      "count": 4,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 460.47600000000057,
+      "device_total_us": 4.672000000005937
+    },
+    {
+      "operator": "aten::empty_strided",
+      "count": 105,
+      "flops": 0,
+      "input_shapes": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 474.8600000000861,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::copy_",
+      "count": 4,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        []
+      ],
+      "cpu_total_us": 225.45000000000073,
+      "device_total_us": 4.672000000005937
+    },
+    {
+      "operator": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+      "count": 3,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 5.055000000000291
+    },
+    {
+      "operator": "aten::sum",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1
+        ],
+        []
+      ],
+      "cpu_total_us": 58.615999999999985,
+      "device_total_us": 2.3359999999993306
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 35,
+      "flops": 0,
+      "input_shapes": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 24.157000000088374,
+      "device_total_us": 0
+    },
+    {
+      "operator": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<long, at::native::func_wrapper_t<long, at::native::sum_functor<long, long, long>::operator()(at::TensorIterator&)::{lambda(long, long)#1}>, unsigned int, long, 4> >(at::native::ReduceOp<long, at::native::func_wrapper_t<long, at::native::sum_functor<long, long, long>::operator()(at::TensorIterator&)::{lambda(long, long)#1}>, unsigned int, long, 4>)",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 5.11899999999514
+    },
+    {
+      "operator": "aten::item",
+      "count": 116,
+      "flops": 0,
+      "input_shapes": [
+        []
+      ],
+      "cpu_total_us": 1743.2789999999004,
+      "device_total_us": 106.43100000002778
+    },
+    {
+      "operator": "aten::_local_scalar_dense",
+      "count": 116,
+      "flops": 0,
+      "input_shapes": [
+        []
+      ],
+      "cpu_total_us": 1544.7130000000834,
+      "device_total_us": 106.43100000002778
+    },
+    {
+      "operator": "cudaMemcpyAsync",
+      "count": 156,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 1646.6079999999583,
+      "device_total_us": 0
+    },
+    {
+      "operator": "Memcpy DtoH (Device -> Pinned)",
+      "count": 85,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 107.90300000003663
+    },
+    {
+      "operator": "cudaStreamSynchronize",
+      "count": 154,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 502.9169999999576,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::empty",
+      "count": 337,
+      "flops": 0,
+      "input_shapes": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 1783.8349999998954,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::to",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 36.97199999999975,
+      "device_total_us": 0.4169999999994616
+    },
+    {
+      "operator": "aten::_to_copy",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 83.57999999999993,
+      "device_total_us": 1.5689999999976862
+    },
+    {
+      "operator": "aten::copy_",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ],
+        [
+          16
+        ],
+        []
+      ],
+      "cpu_total_us": 53.146999999999025,
+      "device_total_us": 1.5689999999976862
+    },
+    {
+      "operator": "Memcpy HtoD (Pageable -> Device)",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 0.8009999999994761
+    },
+    {
+      "operator": "aten::lift_fresh",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ]
+      ],
+      "cpu_total_us": 0.43299999999908323,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::detach_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ]
+      ],
+      "cpu_total_us": 7.175999999999476,
+      "device_total_us": 0
+    },
+    {
+      "operator": "detach_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ]
+      ],
+      "cpu_total_us": 2.475000000000364,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::resolve_conj",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1
+        ]
+      ],
+      "cpu_total_us": 1.1079999999910797,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::resolve_neg",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1
+        ]
+      ],
+      "cpu_total_us": 0.8730000000014115,
+      "device_total_us": 0
+    },
+    {
+      "operator": "Memcpy DtoH (Device -> Pageable)",
+      "count": 67,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 81.65800000004856
+    },
+    {
+      "operator": "aten::remainder",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1
+        ],
+        []
+      ],
+      "cpu_total_us": 6060.395,
+      "device_total_us": 4.99199999999837
+    },
+    {
+      "operator": "void at::native::vectorized_elementwise_kernel<4, at::native::BUnaryFunctor<long, long, long, at::native::remainder_kernel_cuda(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(long, long)#1}>, std::array<char*, 2ul> >(int, at::native::BUnaryFunctor<long, long, long, at::native::remainder_kernel_cuda(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(long, long)#1}>, std::array<char*, 2ul>)",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 1.2479999999995925
+    },
+    {
+      "operator": "aten::to",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 45.6979999999985,
+      "device_total_us": 0.38400000000001455
+    },
+    {
+      "operator": "aten::lift_fresh",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1
+        ]
+      ],
+      "cpu_total_us": 0.33400000000074215,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::view",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1
+        ],
+        []
+      ],
+      "cpu_total_us": 10.41700000000128,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::index_put_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 71.39300000000003,
+      "device_total_us": 2.4320000000006985
+    },
+    {
+      "operator": "aten::_index_put_impl_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 54.80000000000109,
+      "device_total_us": 2.4320000000006985
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 34,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 16.75000000001637,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::reshape",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1
+        ],
+        []
+      ],
+      "cpu_total_us": 3.481999999999971,
+      "device_total_us": 0
+    },
+    {
+      "operator": "void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_put_kernel_impl<at::native::OpaqueType<8> >(at::TensorIterator&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_put_kernel_impl<at::native::OpaqueType<8> >(at::TensorIterator&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_put_kernel_impl<at::native::OpaqueType<8> >(at::TensorIterator&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_put_kernel_impl<at::native::OpaqueType<8> >(at::TensorIterator&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&)::{lambda(int)#1})",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 2.4320000000006985
+    },
+    {
+      "operator": "aten::eq",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ],
+        []
+      ],
+      "cpu_total_us": 33.91600000000108,
+      "device_total_us": 1.1200000000008004
+    },
+    {
+      "operator": "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<long, long, bool, at::native::(anonymous namespace)::CompareEqFunctor<long> >, std::array<char*, 2ul> >(int, at::native::AUnaryFunctor<long, long, bool, at::native::(anonymous namespace)::CompareEqFunctor<long> >, std::array<char*, 2ul>)",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 1.1200000000008004
+    },
+    {
+      "operator": "aten::where",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ],
+        [],
+        [
+          16
+        ]
+      ],
+      "cpu_total_us": 10036.804000000002,
+      "device_total_us": 12.952000000004773
+    },
+    {
+      "operator": "aten::scalar_tensor",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 38.349999999998545,
+      "device_total_us": 0.9279999999998836
+    },
+    {
+      "operator": "aten::fill_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [],
+        []
+      ],
+      "cpu_total_us": 21.264999999999418,
+      "device_total_us": 0.9279999999998836
+    },
+    {
+      "operator": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<long>, std::array<char*, 1ul> >(int, at::native::FillFunctor<long>, std::array<char*, 1ul>)",
+      "count": 35,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 31.48300000001109
+    },
+    {
+      "operator": "aten::to",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 0.591999999993277,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::resize_",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          0
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 15.684999999994034,
+      "device_total_us": 0
+    },
+    {
+      "operator": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::(anonymous namespace)::where_kernel_impl(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(bool, long, long)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::where_kernel_impl(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(bool, long, long)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::(anonymous namespace)::where_kernel_impl(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(bool, long, long)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::where_kernel_impl(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(bool, long, long)#1} const&)::{lambda(int)#1})",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 1.5030000000006112
+    },
+    {
+      "operator": "aten::resolve_conj",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ]
+      ],
+      "cpu_total_us": 0.6290000000008149,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::resolve_neg",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ]
+      ],
+      "cpu_total_us": 0.3569999999999709,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::to",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 51.456999999998516,
+      "device_total_us": 1.1519999999982247
+    },
+    {
+      "operator": "aten::split_with_sizes",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          128,
+          3001
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 61.505999999997584,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 16,
+      "flops": 0,
+      "input_shapes": [
+        [
+          128,
+          3001
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 10.543000000005122,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::max",
+      "count": 34,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ]
+      ],
+      "cpu_total_us": 4712.874999999993,
+      "device_total_us": 87.48499999992782
+    },
+    {
+      "operator": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<long, at::native::func_wrapper_t<long, at::native::MaxNanFunctor<long> >, unsigned int, long, 4> >(at::native::ReduceOp<long, at::native::func_wrapper_t<long, at::native::MaxNanFunctor<long> >, unsigned int, long, 4>)",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 4.385000000002037
+    },
+    {
+      "operator": "aten::full",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 71.56999999999971,
+      "device_total_us": 2.368000000002212
+    },
+    {
+      "operator": "aten::fill_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          128,
+          200
+        ],
+        []
+      ],
+      "cpu_total_us": 51.955000000001746,
+      "device_total_us": 2.368000000002212
+    },
+    {
+      "operator": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul> >(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 1.184000000001106
+    },
+    {
+      "operator": "aten::zeros",
+      "count": 3,
+      "flops": 0,
+      "input_shapes": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 133.38099999999395,
+      "device_total_us": 3.743999999955122
+    },
+    {
+      "operator": "aten::zero_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          200
+        ]
+      ],
+      "cpu_total_us": 21.541000000001077,
+      "device_total_us": 0.9919999999983702
+    },
+    {
+      "operator": "aten::fill_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          200
+        ],
+        []
+      ],
+      "cpu_total_us": 17.278999999998632,
+      "device_total_us": 0.9919999999983702
+    },
+    {
+      "operator": "aten::unbind",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ],
+        []
+      ],
+      "cpu_total_us": 287.21600000000035,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::select",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 95.6469999999972,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::lift_fresh",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [
+        []
+      ],
+      "cpu_total_us": 4.996000000010099,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::select",
+      "count": 16,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          200
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 80.32099999999627,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 17,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          200
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 9.837000000003172,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::fill_",
+      "count": 15,
+      "flops": 0,
+      "input_shapes": [
+        [
+          200
+        ],
+        []
+      ],
+      "cpu_total_us": 225.19500000000335,
+      "device_total_us": 13.502000000007683
+    },
+    {
+      "operator": "aten::select",
+      "count": 16,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          128,
+          200
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 70.96200000000317,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 17,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          128,
+          200
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 11.890999999988708,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::slice",
+      "count": 17,
+      "flops": 0,
+      "input_shapes": [
+        [
+          128,
+          200
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 80.64900000000489,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 17,
+      "flops": 0,
+      "input_shapes": [
+        [
+          128,
+          200
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 7.388000000006286,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::copy_",
+      "count": 15,
+      "flops": 0,
+      "input_shapes": [
+        [
+          128,
+          200
+        ],
+        [
+          128,
+          200
+        ],
+        []
+      ],
+      "cpu_total_us": 266.97499999999854,
+      "device_total_us": 33.24399999999514
+    },
+    {
+      "operator": "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1})",
+      "count": 18,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 77.8489999999947
+    },
+    {
+      "operator": "aten::slice",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          200
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 5.084999999999127,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          200
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 0.5080000000016298,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::fill_",
+      "count": 3,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1
+        ],
+        []
+      ],
+      "cpu_total_us": 71.528999999995,
+      "device_total_us": 3.551999999959662
+    },
+    {
+      "operator": "aten::copy_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          128,
+          1
+        ],
+        [
+          128,
+          1
+        ],
+        []
+      ],
+      "cpu_total_us": 15.400000000001455,
+      "device_total_us": 1.503999999997177
+    },
+    {
+      "operator": "aten::sub",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 28.317000000002736,
+      "device_total_us": 1.087999999999738
+    },
+    {
+      "operator": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<long>, std::array<char*, 2ul> >(int, at::native::CUDAFunctorOnSelf_add<long>, std::array<char*, 2ul>)",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 2.144000000000233
+    },
+    {
+      "operator": "aten::floor_divide",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ],
+        []
+      ],
+      "cpu_total_us": 32.977999999999156,
+      "device_total_us": 1.2800000000024738
+    },
+    {
+      "operator": "void at::native::vectorized_elementwise_kernel<4, at::native::BUnaryFunctor<long, long, long, at::native::binary_internal::div_floor_kernel_cuda(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(long, long)#1}>, std::array<char*, 2ul> >(int, at::native::BUnaryFunctor<long, long, long, at::native::binary_internal::div_floor_kernel_cuda(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(long, long)#1}>, std::array<char*, 2ul>)",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 1.2800000000024738
+    },
+    {
+      "operator": "aten::add",
+      "count": 1,
+      "flops": 16,
+      "input_shapes": [
+        [
+          16
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 21.950000000000728,
+      "device_total_us": 1.0560000000004948
+    },
+    {
+      "operator": "aten::zero_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          100
+        ]
+      ],
+      "cpu_total_us": 16.34100000000035,
+      "device_total_us": 0.9599999999991269
+    },
+    {
+      "operator": "aten::fill_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          100
+        ],
+        []
+      ],
+      "cpu_total_us": 12.458999999998923,
+      "device_total_us": 0.9599999999991269
+    },
+    {
+      "operator": "aten::select",
+      "count": 16,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          100
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 71.07400000001144,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 16,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          100
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 8.399999999997817,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::fill_",
+      "count": 15,
+      "flops": 0,
+      "input_shapes": [
+        [
+          100
+        ],
+        []
+      ],
+      "cpu_total_us": 202.52299999999013,
+      "device_total_us": 13.341000000003987
+    },
+    {
+      "operator": "aten::slice",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          100
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 6.082999999998719,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          100
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 0.4609999999993306,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::unsqueeze",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          200
+        ],
+        []
+      ],
+      "cpu_total_us": 8.359000000000378,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::to",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          100
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 84.44199999999546,
+      "device_total_us": 4.736000000004424
+    },
+    {
+      "operator": "aten::_to_copy",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          100
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 78.54300000000148,
+      "device_total_us": 4.736000000004424
+    },
+    {
+      "operator": "aten::copy_",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          100
+        ],
+        [
+          16,
+          100
+        ],
+        []
+      ],
+      "cpu_total_us": 44.949000000000524,
+      "device_total_us": 4.736000000004424
+    },
+    {
+      "operator": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#11}::operator()() const::{lambda(bool)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#11}::operator()() const::{lambda(bool)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 2.4320000000006985
+    },
+    {
+      "operator": "aten::to",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          128,
+          200
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 0.4930000000022119,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::conv1d",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          128,
+          200
+        ],
+        [
+          1280,
+          128,
+          3
+        ],
+        [
+          1280
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 101275.602,
+      "device_total_us": 6358.267999999633
+    },
+    {
+      "operator": "aten::convolution",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          128,
+          200
+        ],
+        [
+          1280,
+          128,
+          3
+        ],
+        [
+          1280
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 101238.72899999999,
+      "device_total_us": 6358.267999999633
+    },
+    {
+      "operator": "aten::_convolution",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          128,
+          200
+        ],
+        [
+          1280,
+          128,
+          3
+        ],
+        [
+          1280
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 101210.465,
+      "device_total_us": 6358.267999999633
+    },
+    {
+      "operator": "aten::unsqueeze",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          128,
+          200
+        ],
+        []
+      ],
+      "cpu_total_us": 5.054000000000087,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::unsqueeze",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          128,
+          3
+        ],
+        []
+      ],
+      "cpu_total_us": 3.936999999998079,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          128,
+          3
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 0.5789999999979045,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::cudnn_convolution",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          128,
+          1,
+          200
+        ],
+        [
+          1280,
+          128,
+          1,
+          3
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 100961.617,
+      "device_total_us": 6338.429999999644
+    },
+    {
+      "operator": "cudaGetDeviceCount",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 3.0339999999996508,
+      "device_total_us": 0
+    },
+    {
+      "operator": "cudaDriverGetVersion",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0.2860000000000582,
+      "device_total_us": 0
+    },
+    {
+      "operator": "cudaDeviceGetAttribute",
+      "count": 140,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 1136.8209999999526,
+      "device_total_us": 0
+    },
+    {
+      "operator": "cudaGetDeviceProperties_v2",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 1090.7690000000002,
+      "device_total_us": 0
+    },
+    {
+      "operator": "cudaStreamCreateWithFlags",
+      "count": 16,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 234.46400000002905,
+      "device_total_us": 0
+    },
+    {
+      "operator": "cudaMalloc",
+      "count": 4,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 242.02900000000227,
+      "device_total_us": 0
+    },
+    {
+      "operator": "cudaMemsetAsync",
+      "count": 34,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 307.46899999993184,
+      "device_total_us": 0
+    },
+    {
+      "operator": "Memset (Device)",
+      "count": 34,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 20.77000000003318
+    },
+    {
+      "operator": "cudaHostAlloc",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 24.69499999999971,
+      "device_total_us": 0
+    },
+    {
+      "operator": "cudaHostGetDevicePointer",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 1.187999999994645,
+      "device_total_us": 0
+    },
+    {
+      "operator": "cudaFree",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 1823.9819999999963,
+      "device_total_us": 0
+    },
+    {
+      "operator": "cudaEventRecord",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 8.016999999985273,
+      "device_total_us": 0
+    },
+    {
+      "operator": "cudaStreamIsCapturing",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 1.9640000000144937,
+      "device_total_us": 0
+    },
+    {
+      "operator": "cudaStreamGetPriority",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 1.7829999999739812,
+      "device_total_us": 0
+    },
+    {
+      "operator": "cudaDeviceGetStreamPriorityRange",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 1.6180000000094878,
+      "device_total_us": 0
+    },
+    {
+      "operator": "cudaFuncGetAttributes",
+      "count": 170,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 11629.116000000024,
+      "device_total_us": 5493.305999999691
+    },
+    {
+      "operator": "cudaGetDriverEntryPoint",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 1.5209999999788124,
+      "device_total_us": 0
+    },
+    {
+      "operator": "cudaGetSymbolAddress",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 10362.126000000004,
+      "device_total_us": 140.85399999999208
+    },
+    {
+      "operator": "cudaPeekAtLastError",
+      "count": 20,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 4.217000000033295,
+      "device_total_us": 0
+    },
+    {
+      "operator": "void cudnn::engines_precompiled::nchwToNhwcKernel<__nv_bfloat16, __nv_bfloat16, float, false, true, (cudnnKernelDataType_t)0>(cudnn::engines_precompiled::nchw2nhwc_params_t<float>, __nv_bfloat16 const*, __nv_bfloat16*)",
+      "count": 4,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 83.0970000000234
+    },
+    {
+      "operator": "cudaFuncSetAttribute",
+      "count": 384,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 22433.727000000275,
+      "device_total_us": 15168.269999992917
+    },
+    {
+      "operator": "cudaLaunchKernelExC",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 14.84100000000035,
+      "device_total_us": 0
+    },
+    {
+      "operator": "sm86_xmma_fprop_implicit_gemm_bf16bf16_bf16f32_f32_nhwckrsc_nhwc_tilesize256x128x64_stage2_warpsize4x2x1_g1_tensor16x8x16_execute_kernel__5x_cudnn",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 50.1079999999929
+    },
+    {
+      "operator": "void cudnn::engines_precompiled::nhwcToNchwKernel<__nv_bfloat16, __nv_bfloat16, float, true, false, (cudnnKernelDataType_t)0>(cudnn::engines_precompiled::nhwc2nchw_params_t<float>, __nv_bfloat16 const*, __nv_bfloat16*)",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 14.366999999983818
+    },
+    {
+      "operator": "aten::reshape",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280
+        ],
+        []
+      ],
+      "cpu_total_us": 21.779999999984284,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::view",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280
+        ],
+        []
+      ],
+      "cpu_total_us": 11.286000000007334,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::add_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          1280,
+          1,
+          200
+        ],
+        [
+          1,
+          1280,
+          1,
+          1
+        ],
+        []
+      ],
+      "cpu_total_us": 104.6979999999894,
+      "device_total_us": 19.837999999988824
+    },
+    {
+      "operator": "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<c10::BFloat16> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<c10::BFloat16> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<c10::BFloat16> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<c10::BFloat16> const&)::{lambda(int)#1})",
+      "count": 163,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 1204.2269999999844
+    },
+    {
+      "operator": "aten::squeeze",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          1280,
+          1,
+          200
+        ],
+        []
+      ],
+      "cpu_total_us": 13.819000000003143,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          1280,
+          1,
+          200
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 2.963999999992666,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::gelu",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          1280,
+          200
+        ],
+        []
+      ],
+      "cpu_total_us": 2403.800000000003,
+      "device_total_us": 25.34000000008382
+    },
+    {
+      "operator": "void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::GeluType)::{lambda()#2}::operator()() const::{lambda()#4}::operator()() const::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul> >(int, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::GeluType)::{lambda()#2}::operator()() const::{lambda()#4}::operator()() const::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul>)",
+      "count": 34,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 353.9550000000163
+    },
+    {
+      "operator": "aten::mul",
+      "count": 1,
+      "flops": 4096000,
+      "input_shapes": [
+        [
+          16,
+          1280,
+          200
+        ],
+        [
+          16,
+          1,
+          200
+        ]
+      ],
+      "cpu_total_us": 130.50599999999395,
+      "device_total_us": 33.97999999998137
+    },
+    {
+      "operator": "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl<at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, c10::BFloat16, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, c10::BFloat16, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, c10::BFloat16, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, c10::BFloat16, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1})",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 16.989999999990687
+    },
+    {
+      "operator": "aten::to",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          1280,
+          200
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 1.2229999999981374,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::conv1d",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          1280,
+          200
+        ],
+        [
+          1280,
+          1280,
+          3
+        ],
+        [
+          1280
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 1609.8399999999965,
+      "device_total_us": 195.34500000000116
+    },
+    {
+      "operator": "aten::convolution",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          1280,
+          200
+        ],
+        [
+          1280,
+          1280,
+          3
+        ],
+        [
+          1280
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 1601.744000000006,
+      "device_total_us": 195.34500000000116
+    },
+    {
+      "operator": "aten::_convolution",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          1280,
+          200
+        ],
+        [
+          1280,
+          1280,
+          3
+        ],
+        [
+          1280
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 1590.5190000000002,
+      "device_total_us": 195.34500000000116
+    },
+    {
+      "operator": "aten::unsqueeze",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          1280,
+          200
+        ],
+        []
+      ],
+      "cpu_total_us": 7.727000000013504,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          1280,
+          200
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 2.462999999988824,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::unsqueeze",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          1280,
+          3
+        ],
+        []
+      ],
+      "cpu_total_us": 2.592000000004191,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          1280,
+          3
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 0.514999999984866,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::cudnn_convolution",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          1280,
+          1,
+          200
+        ],
+        [
+          1280,
+          1280,
+          1,
+          3
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 1492.451000000001,
+      "device_total_us": 189.77700000000186
+    },
+    {
+      "operator": "void cutlass__5x_cudnn::Kernel<cutlass_tensorop_bf16_s16816fprop_optimized_bf16_64x64_64x5_nhwc_align8>(cutlass_tensorop_bf16_s16816fprop_optimized_bf16_64x64_64x5_nhwc_align8::Params)",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 111.25599999999395
+    },
+    {
+      "operator": "aten::add_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          1280,
+          1,
+          100
+        ],
+        [
+          1,
+          1280,
+          1,
+          1
+        ],
+        []
+      ],
+      "cpu_total_us": 26.74299999998766,
+      "device_total_us": 5.5679999999993015
+    },
+    {
+      "operator": "aten::squeeze",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          1280,
+          1,
+          100
+        ],
+        []
+      ],
+      "cpu_total_us": 6.698999999993248,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          1280,
+          1,
+          100
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 1.6339999999909196,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::gelu",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          1280,
+          100
+        ],
+        []
+      ],
+      "cpu_total_us": 24.84200000000419,
+      "device_total_us": 3.646999999997206
+    },
+    {
+      "operator": "aten::transpose",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          1280,
+          100
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 13.855999999999767,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          1280,
+          100
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 2.4800000000104774,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::slice",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1500,
+          1280
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 11.324000000022352,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1500,
+          1280
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 0.9649999999965075,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::slice",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          100,
+          1280
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 5.49900000001071,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          100,
+          1280
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 1.040999999968335,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::unsqueeze",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          100,
+          1280
+        ],
+        []
+      ],
+      "cpu_total_us": 6.566999999980908,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::to",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1,
+          100,
+          1280
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 0.3060000000114087,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::add",
+      "count": 1,
+      "flops": 2048000,
+      "input_shapes": [
+        [
+          16,
+          100,
+          1280
+        ],
+        [
+          1,
+          100,
+          1280
+        ],
+        []
+      ],
+      "cpu_total_us": 31.005999999993946,
+      "device_total_us": 11.679000000003725
+    },
+    {
+      "operator": "aten::index",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          100,
+          1280
+        ],
+        []
+      ],
+      "cpu_total_us": 444.2160000000149,
+      "device_total_us": 48.41000000000349
+    },
+    {
+      "operator": "aten::nonzero",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          100
+        ]
+      ],
+      "cpu_total_us": 362.61000000001513,
+      "device_total_us": 18.17200000002049
+    },
+    {
+      "operator": "void at_cuda_detail::cub::DeviceReduceSingleTileKernel<at_cuda_detail::cub::DeviceReducePolicy<int, unsigned long long, cuda::std::__4::plus<void> >::Policy600, at_cuda_detail::cub::TransformInputIterator<bool, at::native::(anonymous namespace)::NonZeroOp<bool>, bool const*, long>, int*, unsigned long long, cuda::std::__4::plus<void>, int, int>(at_cuda_detail::cub::TransformInputIterator<bool, at::native::(anonymous namespace)::NonZeroOp<bool>, bool const*, long>, int*, unsigned long long, cuda::std::__4::plus<void>, int)",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 1.6959999999962747
+    },
+    {
+      "operator": "void at_cuda_detail::cub::DeviceCompactInitKernel<at_cuda_detail::cub::ScanTileState<int, true>, int*>(at_cuda_detail::cub::ScanTileState<int, true>, int, int*)",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 0.9280000000144355
+    },
+    {
+      "operator": "void at_cuda_detail::cub::DeviceSelectSweepKernel<at_cuda_detail::cub::detail::device_select_policy_hub<long, bool, int, false, false>::Policy900, at_cuda_detail::cub::CountingInputIterator<long, long>, at_cuda_detail::cub::TransformInputIterator<bool, at::native::(anonymous namespace)::NonZeroOp<bool>, bool const*, long>, long*, int*, at_cuda_detail::cub::ScanTileState<int, true>, at_cuda_detail::cub::NullType, at_cuda_detail::cub::NullType, int, false>(at_cuda_detail::cub::CountingInputIterator<long, long>, at_cuda_detail::cub::TransformInputIterator<bool, at::native::(anonymous namespace)::NonZeroOp<bool>, bool const*, long>, long*, int*, at_cuda_detail::cub::ScanTileState<int, true>, at_cuda_detail::cub::NullType, at_cuda_detail::cub::NullType, int, int)",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 2.239000000001397
+    },
+    {
+      "operator": "void at::native::(anonymous namespace)::write_indices<long>(long*, at::native::(anonymous namespace)::TensorDims<long>, int, long, long*, long)",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 2.75099999998929
+    },
+    {
+      "operator": "aten::t",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          2,
+          1501
+        ]
+      ],
+      "cpu_total_us": 7.489000000001397,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::transpose",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          2,
+          1501
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 4.717999999993481,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          2,
+          1501
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 1.3800000000046566,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::set_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          2,
+          1501
+        ],
+        [
+          1501,
+          2
+        ]
+      ],
+      "cpu_total_us": 179.65400000000955,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::select",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          2
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 11.915000000008149,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          2
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 1.4820000000181608,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          100,
+          1280
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 0.5960000000195578,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::reshape",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501
+        ],
+        []
+      ],
+      "cpu_total_us": 5.801000000006752,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::view",
+      "count": 130,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501
+        ],
+        []
+      ],
+      "cpu_total_us": 120.68100000001141,
+      "device_total_us": 0
+    },
+    {
+      "operator": "void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<2> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<2> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<2> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<2> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&)::{lambda(int)#1})",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 30.237999999983003
+    },
+    {
+      "operator": "aten::zero_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1
+        ]
+      ],
+      "cpu_total_us": 49.109000000025844,
+      "device_total_us": 1.7919999999576248
+    },
+    {
+      "operator": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul> >(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 0.8959999999788124
+    },
+    {
+      "operator": "aten::sum",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16,
+          100
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 88.38199999998324,
+      "device_total_us": 5.086999999999534
+    },
+    {
+      "operator": "aten::cumsum",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 53.780999999988126,
+      "device_total_us": 2.495999999984633
+    },
+    {
+      "operator": "void at_cuda_detail::cub::DeviceScanInitKernel<at_cuda_detail::cub::ScanTileState<long, true> >(at_cuda_detail::cub::ScanTileState<long, true>, int)",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 0.9279999999853317
+    },
+    {
+      "operator": "cudaOccupancyMaxActiveBlocksPerMultiprocessorWithFlags",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 2.5709999999962747,
+      "device_total_us": 0
+    },
+    {
+      "operator": "void at_cuda_detail::cub::DeviceScanKernel<at_cuda_detail::cub::DeviceScanPolicy<long, std::plus<long> >::Policy900, long const*, long*, at_cuda_detail::cub::ScanTileState<long, true>, std::plus<long>, at_cuda_detail::cub::NullType, int, long>(long const*, long*, at_cuda_detail::cub::ScanTileState<long, true>, int, std::plus<long>, at_cuda_detail::cub::NullType, int)",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 1.5679999999993015
+    },
+    {
+      "operator": "aten::cat",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [],
+        []
+      ],
+      "cpu_total_us": 172.12299999999232,
+      "device_total_us": 8.254000000015367
+    },
+    {
+      "operator": "aten::narrow",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          17
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 16.81099999998696,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::slice",
+      "count": 66,
+      "flops": 0,
+      "input_shapes": [
+        [
+          17
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 328.6010000000533,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 66,
+      "flops": 0,
+      "input_shapes": [
+        [
+          17
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 45.781999999977415,
+      "device_total_us": 0
+    },
+    {
+      "operator": "Memcpy DtoD (Device -> Device)",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 7.039000000018859
+    },
+    {
+      "operator": "aten::to",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          17
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 75.85000000000582,
+      "device_total_us": 2.368000000016764
+    },
+    {
+      "operator": "aten::_to_copy",
+      "count": 65,
+      "flops": 0,
+      "input_shapes": [
+        [
+          17
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 1785.9969999998866,
+      "device_total_us": 80.12200000006123
+    },
+    {
+      "operator": "aten::copy_",
+      "count": 65,
+      "flops": 0,
+      "input_shapes": [
+        [
+          17
+        ],
+        [
+          17
+        ],
+        []
+      ],
+      "cpu_total_us": 1282.8560000000289,
+      "device_total_us": 80.12200000006123
+    },
+    {
+      "operator": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#3}::operator()() const::{lambda(int)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#3}::operator()() const::{lambda(int)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 1.184000000008382
+    },
+    {
+      "operator": "aten::to",
+      "count": 128,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          1280
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 36.18100000004051,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::to",
+      "count": 128,
+      "flops": 0,
+      "input_shapes": [
+        [
+          17
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 1837.1330000002054,
+      "device_total_us": 77.75400000004447
+    },
+    {
+      "operator": "aten::layer_norm",
+      "count": 64,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          1280
+        ],
+        [],
+        [
+          1280
+        ],
+        [
+          1280
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 3920.7219999999215,
+      "device_total_us": 367.90299999984563
+    },
+    {
+      "operator": "aten::native_layer_norm",
+      "count": 64,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          1280
+        ],
+        [],
+        [
+          1280
+        ],
+        [
+          1280
+        ],
+        []
+      ],
+      "cpu_total_us": 3624.4550000000454,
+      "device_total_us": 367.90299999984563
+    },
+    {
+      "operator": "void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<c10::BFloat16, float>(int, float, c10::BFloat16 const*, c10::BFloat16 const*, c10::BFloat16 const*, float*, float*, c10::BFloat16*)",
+      "count": 65,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 355.9669999998878
+    },
+    {
+      "operator": "aten::t",
+      "count": 128,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          1280
+        ]
+      ],
+      "cpu_total_us": 902.2639999999665,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::transpose",
+      "count": 128,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          1280
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 484.64400000011665,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 128,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          1280
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 143.72899999987567,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::matmul",
+      "count": 128,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          1280
+        ],
+        [
+          1280,
+          1280
+        ]
+      ],
+      "cpu_total_us": 70105.5950000002,
+      "device_total_us": 20005.56099999271
+    },
+    {
+      "operator": "aten::mm",
+      "count": 128,
+      "flops": 629565030400,
+      "input_shapes": [
+        [
+          1501,
+          1280
+        ],
+        [
+          1280,
+          1280
+        ]
+      ],
+      "cpu_total_us": 69445.45100000006,
+      "device_total_us": 20005.56099999271
+    },
+    {
+      "operator": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+      "count": 162,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 408.04799999980605,
+      "device_total_us": 186.12999999997555
+    },
+    {
+      "operator": "ampere_bf16_s1688gemm_bf16_128x128_ldg8_f2f_stages_32x1_tn",
+      "count": 128,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 5058.716999999771
+    },
+    {
+      "operator": "aten::add",
+      "count": 128,
+      "flops": 245923840,
+      "input_shapes": [
+        [
+          1501,
+          1280
+        ],
+        [
+          1280
+        ],
+        []
+      ],
+      "cpu_total_us": 2682.591999999946,
+      "device_total_us": 699.3999999999069
+    },
+    {
+      "operator": "aten::reshape",
+      "count": 96,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          1280
+        ],
+        []
+      ],
+      "cpu_total_us": 463.88100000002305,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::view",
+      "count": 96,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          1280
+        ],
+        []
+      ],
+      "cpu_total_us": 225.60299999988638,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::add",
+      "count": 32,
+      "flops": 61480960,
+      "input_shapes": [
+        [
+          1501,
+          1280
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 655.6229999999923,
+      "device_total_us": 102.42299999992247
+    },
+    {
+      "operator": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<c10::BFloat16>, std::array<char*, 2ul> >(int, at::native::CUDAFunctorOnSelf_add<c10::BFloat16>, std::array<char*, 2ul>)",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 99.35199999992619
+    },
+    {
+      "operator": "aten::sub",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [
+        [
+          16
+        ],
+        [
+          16
+        ],
+        []
+      ],
+      "cpu_total_us": 642.73199999996,
+      "device_total_us": 38.62099999995553
+    },
+    {
+      "operator": "void at::native::unrolled_elementwise_kernel<at::native::CUDAFunctor_add<int>, std::array<char*, 3ul>, 4, TrivialOffsetCalculator<2, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast>(int, at::native::CUDAFunctor_add<int>, std::array<char*, 3ul>, TrivialOffsetCalculator<2, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast)",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 37.43699999997625
+    },
+    {
+      "operator": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<int, at::native::func_wrapper_t<int, at::native::MaxNanFunctor<int> >, unsigned int, int, 4> >(at::native::ReduceOp<int, at::native::func_wrapper_t<int, at::native::MaxNanFunctor<int> >, unsigned int, int, 4>)",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 74.94099999993341
+    },
+    {
+      "operator": "aten::resolve_conj",
+      "count": 64,
+      "flops": 0,
+      "input_shapes": [
+        [
+          17
+        ]
+      ],
+      "cpu_total_us": 17.216999999945983,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::resolve_neg",
+      "count": 64,
+      "flops": 0,
+      "input_shapes": [
+        [
+          17
+        ]
+      ],
+      "cpu_total_us": 10.904999999940628,
+      "device_total_us": 0
+    },
+    {
+      "operator": "FlashAttnVarlenFunc",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          20,
+          64
+        ],
+        [
+          1501,
+          20,
+          64
+        ],
+        [
+          1501,
+          20,
+          64
+        ],
+        [
+          17
+        ],
+        [
+          17
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 8336.102999999974,
+      "device_total_us": 599.9550000000163
+    },
+    {
+      "operator": "flash_attn::_flash_attn_varlen_forward",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          20,
+          64
+        ],
+        [
+          1501,
+          20,
+          64
+        ],
+        [
+          1501,
+          20,
+          64
+        ],
+        [
+          17
+        ],
+        [
+          17
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 6516.170999999915,
+      "device_total_us": 599.9550000000163
+    },
+    {
+      "operator": "aten::empty_like",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          20,
+          64
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 427.40200000000186,
+      "device_total_us": 0
+    },
+    {
+      "operator": "void flash::flash_fwd_kernel<Flash_fwd_kernel_traits<64, 128, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<64, 128, 128, 4, cutlass::bfloat16_t> >, false, false, false, false, false, true, false, false>(flash::Flash_fwd_params)",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 548.4060000000463
+    },
+    {
+      "operator": "aten::alias",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          20,
+          64
+        ]
+      ],
+      "cpu_total_us": 146.0800000000745,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::reshape",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          20,
+          64
+        ],
+        []
+      ],
+      "cpu_total_us": 163.51400000005378,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::view",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          20,
+          64
+        ],
+        []
+      ],
+      "cpu_total_us": 96.25299999990966,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::add",
+      "count": 64,
+      "flops": 122961920,
+      "input_shapes": [
+        [
+          1501,
+          1280
+        ],
+        [
+          1501,
+          1280
+        ],
+        []
+      ],
+      "cpu_total_us": 977.0270000000601,
+      "device_total_us": 251.75900000004913
+    },
+    {
+      "operator": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<c10::BFloat16>, std::array<char*, 3ul> >(int, at::native::CUDAFunctor_add<c10::BFloat16>, std::array<char*, 3ul>)",
+      "count": 64,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 248.14300000004005
+    },
+    {
+      "operator": "aten::t",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [
+        [
+          5120,
+          1280
+        ]
+      ],
+      "cpu_total_us": 249.0569999999716,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::transpose",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [
+        [
+          5120,
+          1280
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 132.91400000001886,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [
+        [
+          5120,
+          1280
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 40.54899999994086,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::matmul",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          1280
+        ],
+        [
+          1280,
+          5120
+        ]
+      ],
+      "cpu_total_us": 1763.7449999999953,
+      "device_total_us": 4858.002999999968
+    },
+    {
+      "operator": "aten::mm",
+      "count": 32,
+      "flops": 629565030400,
+      "input_shapes": [
+        [
+          1501,
+          1280
+        ],
+        [
+          1280,
+          5120
+        ]
+      ],
+      "cpu_total_us": 1607.5929999999935,
+      "device_total_us": 4858.002999999968
+    },
+    {
+      "operator": "cuLaunchKernel",
+      "count": 33,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 225.47299999991083,
+      "device_total_us": 0
+    },
+    {
+      "operator": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)",
+      "count": 33,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 4776.5689999999595
+    },
+    {
+      "operator": "aten::add",
+      "count": 32,
+      "flops": 245923840,
+      "input_shapes": [
+        [
+          1501,
+          5120
+        ],
+        [
+          5120
+        ],
+        []
+      ],
+      "cpu_total_us": 1248.2660000000615,
+      "device_total_us": 477.6610000000801
+    },
+    {
+      "operator": "aten::gelu",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          5120
+        ],
+        []
+      ],
+      "cpu_total_us": 584.0299999999988,
+      "device_total_us": 343.97299999999814
+    },
+    {
+      "operator": "aten::t",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          5120
+        ]
+      ],
+      "cpu_total_us": 246.76700000007986,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::transpose",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          5120
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 135.7049999999872,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          5120
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 41.406999999977415,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::matmul",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          5120
+        ],
+        [
+          5120,
+          1280
+        ]
+      ],
+      "cpu_total_us": 1510.9519999998738,
+      "device_total_us": 4669.57300000012
+    },
+    {
+      "operator": "aten::mm",
+      "count": 32,
+      "flops": 629565030400,
+      "input_shapes": [
+        [
+          1501,
+          5120
+        ],
+        [
+          5120,
+          1280
+        ]
+      ],
+      "cpu_total_us": 1371.6619999999239,
+      "device_total_us": 4669.57300000012
+    },
+    {
+      "operator": "ampere_bf16_s1688gemm_bf16_64x128_sliced1x2_ldg8_f2f_tn",
+      "count": 32,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 4506.157000000094
+    },
+    {
+      "operator": "aten::split_with_sizes",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          1280
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 10.279999999998836,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          1280
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 1.940999999991618,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::transpose",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1501,
+          1280
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 6.347999999998137,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::avg_pool1d",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          1501
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 900.2280000000028,
+      "device_total_us": 76.70200000001932
+    },
+    {
+      "operator": "aten::unsqueeze",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          1501
+        ],
+        []
+      ],
+      "cpu_total_us": 7.822000000014668,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          1501
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 0.8790000000153668,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::avg_pool2d",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          1,
+          1501
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 814.9739999999874,
+      "device_total_us": 76.70200000001932
+    },
+    {
+      "operator": "aten::contiguous",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          1,
+          1501
+        ],
+        []
+      ],
+      "cpu_total_us": 51.51800000001094,
+      "device_total_us": 29.72599999999511
+    },
+    {
+      "operator": "aten::clone",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          1,
+          1501
+        ],
+        []
+      ],
+      "cpu_total_us": 44.62599999998929,
+      "device_total_us": 29.72599999999511
+    },
+    {
+      "operator": "aten::empty_like",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          1,
+          1501
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 9.49199999999837,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::copy_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          1,
+          1501
+        ],
+        [
+          1280,
+          1,
+          1501
+        ],
+        []
+      ],
+      "cpu_total_us": 29.985000000015134,
+      "device_total_us": 29.72599999999511
+    },
+    {
+      "operator": "void at::native::(anonymous namespace)::avg_pool2d_out_cuda_frame<c10::BFloat16, float>(int, c10::BFloat16 const*, long, long, long, long, int, int, int, int, int, int, int, c10::BFloat16*, int, bool, bool)",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 0,
+      "device_total_us": 11.744000000006054
+    },
+    {
+      "operator": "aten::squeeze",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          1,
+          750
+        ],
+        []
+      ],
+      "cpu_total_us": 13.045000000012806,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          1,
+          750
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 1.7930000000051223,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::transpose_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          750
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 19.880000000004657,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          1280,
+          750
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 7.838000000017928,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::to",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          750,
+          1280
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 0.8239999999932479,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::layer_norm",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          750,
+          1280
+        ],
+        [],
+        [
+          1280
+        ],
+        [
+          1280
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 104.53199999997742,
+      "device_total_us": 19.743000000016764
+    },
+    {
+      "operator": "aten::native_layer_norm",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          750,
+          1280
+        ],
+        [],
+        [
+          1280
+        ],
+        [
+          1280
+        ],
+        []
+      ],
+      "cpu_total_us": 99.98199999998906,
+      "device_total_us": 19.743000000016764
+    },
+    {
+      "operator": "aten::contiguous",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          750,
+          1280
+        ],
+        []
+      ],
+      "cpu_total_us": 51.02400000000489,
+      "device_total_us": 15.551000000006752
+    },
+    {
+      "operator": "aten::clone",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          750,
+          1280
+        ],
+        []
+      ],
+      "cpu_total_us": 48.31999999997788,
+      "device_total_us": 15.551000000006752
+    },
+    {
+      "operator": "aten::empty_like",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          750,
+          1280
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 14.262999999977183,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::copy_",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          750,
+          1280
+        ],
+        [
+          750,
+          1280
+        ],
+        []
+      ],
+      "cpu_total_us": 29.086999999999534,
+      "device_total_us": 15.551000000006752
+    },
+    {
+      "operator": "aten::view",
+      "count": 2,
+      "flops": 0,
+      "input_shapes": [
+        [
+          750
+        ],
+        []
+      ],
+      "cpu_total_us": 2.0020000000076834,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::linear",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          750,
+          1280
+        ],
+        [
+          3584,
+          1280
+        ],
+        [
+          3584
+        ]
+      ],
+      "cpu_total_us": 214.4869999999937,
+      "device_total_us": 64.21899999998277
+    },
+    {
+      "operator": "aten::t",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          3584,
+          1280
+        ]
+      ],
+      "cpu_total_us": 9.513000000006286,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::transpose",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          3584,
+          1280
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 4.940999999991618,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          3584,
+          1280
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 1.5169999999925494,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::addmm",
+      "count": 1,
+      "flops": 6881280000,
+      "input_shapes": [
+        [
+          3584
+        ],
+        [
+          750,
+          1280
+        ],
+        [
+          1280,
+          3584
+        ],
+        [],
+        []
+      ],
+      "cpu_total_us": 180.53599999999278,
+      "device_total_us": 64.21899999998277
+    },
+    {
+      "operator": "aten::narrow",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          750,
+          3584
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 12.546000000002095,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::slice",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          750,
+          3584
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 6.1560000000172295,
+      "device_total_us": 0
+    },
+    {
+      "operator": "aten::as_strided",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [
+        [
+          750,
+          3584
+        ],
+        [],
+        [],
+        []
+      ],
+      "cpu_total_us": 1.4510000000009313,
+      "device_total_us": 0
+    },
+    {
+      "operator": "cudaDeviceSynchronize",
+      "count": 1,
+      "flops": 0,
+      "input_shapes": [],
+      "cpu_total_us": 8.35800000000745,
+      "device_total_us": 0
+    }
+  ],
+  "convention": "1 MAC=2 FLOPs; PyTorch operator formulas, not hardware instruction counts",
+  "coverage": "Nonzero profiler FLOPs only. Zero does not prove zero mathematical work; FlashAttention, activations, normalization, fused kernels and non-PyTorch backends may be uncovered."
+}

@@ -1,0 +1,519 @@
+{
+  "schema_version": 2,
+  "suite_id": "m3-rebench-20261206",
+  "experiment_id": "m3-rebench-20261206-lvbench",
+  "run_id": "run-001",
+  "video_id": "lvbench",
+  "input": {
+    "video_id": "lvbench",
+    "path": "/NVME2/liangh/datasets/zyy/LVBench/videos/vHlSoxg8WHo.mp4",
+    "exists": true,
+    "expected_clips": 110,
+    "bytes": 258467972,
+    "sha256": "b15798a24464f8ca181b647883db7b687d9100976ff36f0c44ee073f36d62c7a",
+    "ffprobe": {
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+          "profile": "Main",
+          "codec_type": "video",
+          "codec_tag_string": "avc1",
+          "codec_tag": "0x31637661",
+          "width": 1280,
+          "height": 720,
+          "coded_width": 1280,
+          "coded_height": 720,
+          "has_b_frames": 1,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "16:9",
+          "pix_fmt": "yuv420p",
+          "level": 31,
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "chroma_location": "left",
+          "field_order": "progressive",
+          "refs": 1,
+          "is_avc": "true",
+          "nal_length_size": "4",
+          "id": "0x1",
+          "r_frame_rate": "30000/1001",
+          "avg_frame_rate": "30000/1001",
+          "time_base": "1/30000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 98777679,
+          "duration": "3292.589300",
+          "bit_rate": "491814",
+          "bits_per_raw_sample": "8",
+          "nb_frames": "98679",
+          "extradata_size": 42,
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          },
+          "tags": {
+            "language": "und",
+            "handler_name": "ISO Media file produced by Google Inc.",
+            "vendor_id": "[0][0][0][0]"
+          }
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_long_name": "AAC (Advanced Audio Coding)",
+          "profile": "LC",
+          "codec_type": "audio",
+          "codec_tag_string": "mp4a",
+          "codec_tag": "0x6134706d",
+          "sample_fmt": "fltp",
+          "sample_rate": "44100",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "bits_per_sample": 0,
+          "initial_padding": 0,
+          "id": "0x2",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/44100",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 145205248,
+          "duration": "3292.636009",
+          "bit_rate": "128000",
+          "nb_frames": "141802",
+          "extradata_size": 16,
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          },
+          "tags": {
+            "language": "eng",
+            "handler_name": "ISO Media file produced by Google Inc.",
+            "vendor_id": "[0][0][0][0]"
+          }
+        }
+      ],
+      "format": {
+        "filename": "/NVME2/liangh/datasets/zyy/LVBench/videos/vHlSoxg8WHo.mp4",
+        "nb_streams": 2,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "3292.636009",
+        "size": "258467972",
+        "bit_rate": "627990",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "encoder": "Lavf62.12.100"
+        }
+      }
+    },
+    "actual_clips": 110
+  },
+  "configuration": {
+    "control": {
+      "provider": "openai_compatible",
+      "base_url": "https://api.deepseek.com",
+      "base_url_env": "DEEPSEEK_BASE_URL",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "model": "deepseek-flash",
+      "model_env": "DEEPSEEK_MODEL",
+      "thinking": true,
+      "reasoning_effort": "low",
+      "max_tokens": 4096,
+      "max_rounds": 5,
+      "timeout_seconds": 120,
+      "max_attempts": 3
+    },
+    "embedding": {
+      "provider": "local_qwen3",
+      "model": "Qwen/Qwen3-Embedding-0.6B",
+      "checkpoint": "/NVME2/liangh/models/Qwen3-Embedding-0.6B",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "python": "/NVME2/liangh/envs/qwen3-embedding/bin/python",
+      "device": "cpu",
+      "dimension": 1024,
+      "batch_size": 4,
+      "cpu_threads": 4,
+      "max_length": 8192,
+      "query_instruction": "Given a question about a video, retrieve relevant episodic or semantic memories that answer the question",
+      "timeout_seconds": 600
+    },
+    "embedding_profiles": {
+      "4b": {
+        "model": "Qwen/Qwen3-Embedding-4B",
+        "checkpoint": "/NVME2/liangh/models/Qwen3-Embedding-4B",
+        "revision": null,
+        "dimension": 2560,
+        "batch_size": 2
+      }
+    },
+    "evaluation": {
+      "provider": "openai_compatible",
+      "base_url": "https://api.openai.com/v1",
+      "base_url_env": "M3_EVAL_BASE_URL",
+      "api_key_env": "OPENAI_API_KEY",
+      "model": "gpt-4o-2024-11-20",
+      "temperature": 0,
+      "max_tokens": 256,
+      "max_attempts": 3
+    },
+    "asr": {
+      "provider": "whisperx",
+      "whisperx": {
+        "python": "/NVME2/liangh/envs/whisperx/bin/python",
+        "checkpoint": "/NVME2/liangh/models/faster-whisper-large-v3",
+        "alignment_checkpoint": "/NVME2/liangh/models/wav2vec2-base-960h",
+        "diarization_checkpoint": "/NVME2/liangh/models/speaker-diarization-community-1",
+        "device": "cuda",
+        "compute_type": "float16",
+        "language": "en",
+        "cpu_threads": 4,
+        "timeout_seconds": 600
+      },
+      "deepgram": {
+        "base_url": "https://api.deepgram.com",
+        "base_url_env": "DEEPGRAM_BASE_URL",
+        "api_key_env": "DEEPGRAM_API_KEY",
+        "model": "nova-3",
+        "language": "en",
+        "timeout_seconds": 120
+      },
+      "fun_asr": {
+        "base_url": "",
+        "base_url_env": "DASHSCOPE_BASE_URL",
+        "api_key_env": "DASHSCOPE_API_KEY",
+        "model": "fun-asr",
+        "language": "en",
+        "poll_timeout_seconds": 300
+      }
+    },
+    "memory": {
+      "checkpoint": "/NVME2/liangh/models/M3-Agent-Memorization",
+      "device_map": "balanced",
+      "max_memory_gib_per_gpu": 12,
+      "attention_implementation": "flash_attention_2",
+      "max_new_tokens": 4096
+    },
+    "paths": {
+      "speaker_checkpoint": "/NVME2/liangh/models/ERes2NetV2/pretrained_eres2netv2.ckpt",
+      "insightface_root": "/NVME2/liangh/models/insightface",
+      "ffmpeg_bin": "/NVME2/liangh/tools/ffmpeg/bin"
+    }
+  },
+  "processing": {
+    "video_paths": [],
+    "interval_seconds": 30,
+    "fps": 5,
+    "segment_limit": -1,
+    "cluster_size": 100,
+    "face_detection_score_threshold": 0.85,
+    "face_quality_score_threshold": 22,
+    "max_faces_per_character": 3,
+    "min_duration_for_audio": 2,
+    "history_length": 0,
+    "max_retries": 3,
+    "query_num": 10,
+    "topk": 2,
+    "max_retrieval_steps": 5,
+    "multiple_queries": false,
+    "route_switch": true,
+    "planning": true,
+    "retrieval_threshold": 0,
+    "logging": "INFO",
+    "save_dir": "data/mems",
+    "input_dir": "data/video_clips",
+    "max_parallel_videos": 32,
+    "log_dir": "output/runtime",
+    "temperature": 1e-06,
+    "train": false,
+    "ckpt": "/NVME2/liangh/models/M3-Agent-Memorization",
+    "model": "qwen2.5-omni",
+    "total_round": 5,
+    "batch_size": 1
+  },
+  "matching": {
+    "max_img_embeddings": 10,
+    "max_audio_embeddings": 20,
+    "img_matching_threshold": 0.3,
+    "audio_matching_threshold": 0.6
+  },
+  "model_manifests": {
+    "memory": {
+      "checkpoint": "/NVME2/liangh/models/M3-Agent-Memorization",
+      "revision": null,
+      "reason": "unavailable"
+    },
+    "embedding": {
+      "repo": "Qwen/Qwen3-Embedding-0.6B",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "source": "https://hf-mirror.com",
+      "files": [
+        {
+          "file": "1_Pooling/config.json",
+          "bytes": 313,
+          "sha256": "37bf193fa101f19101bfad9c31d3eb0f786e247b7b1e5cb7f007d730eed1ddbd",
+          "upstream_sha256_verified": false
+        },
+        {
+          "file": "config.json",
+          "bytes": 727,
+          "sha256": "b5bf1f51fc45be473a54718cef92448d90a1be001bf9b9a44b8c7f10a19feaa9",
+          "upstream_sha256_verified": false
+        },
+        {
+          "file": "config_sentence_transformers.json",
+          "bytes": 215,
+          "sha256": "10667c72ddb772627bf1780cb7f86af8e2ae0032b8c243c731172064105c6961",
+          "upstream_sha256_verified": false
+        },
+        {
+          "file": "generation_config.json",
+          "bytes": 117,
+          "sha256": "28396d421a2108acce96383f6a7de78008f7f1b17f807958f3c14c51dbfb65fb",
+          "upstream_sha256_verified": false
+        },
+        {
+          "file": "merges.txt",
+          "bytes": 1671853,
+          "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "upstream_sha256_verified": false
+        },
+        {
+          "file": "model.safetensors",
+          "bytes": 1191586416,
+          "sha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+          "upstream_sha256_verified": true
+        },
+        {
+          "file": "modules.json",
+          "bytes": 349,
+          "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+          "upstream_sha256_verified": false
+        },
+        {
+          "file": "tokenizer.json",
+          "bytes": 11423705,
+          "sha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a",
+          "upstream_sha256_verified": true
+        },
+        {
+          "file": "tokenizer_config.json",
+          "bytes": 9706,
+          "sha256": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0",
+          "upstream_sha256_verified": false
+        },
+        {
+          "file": "vocab.json",
+          "bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "upstream_sha256_verified": false
+        }
+      ]
+    },
+    "whisper": {
+      "repo": "Systran/faster-whisper-large-v3",
+      "revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+      "source": "https://hf-mirror.com",
+      "files": [
+        {
+          "file": "config.json",
+          "bytes": 2394,
+          "sha256": "a9306624f5ec14270a014b647e5c316b6e03a662c369758d1b90697a7b0655b9",
+          "upstream_sha256_verified": false
+        },
+        {
+          "file": "model.bin",
+          "bytes": 3087284237,
+          "sha256": "69f74147e3334731bc3a76048724833325d2ec74642fb52620eda87352e3d4f1",
+          "upstream_sha256_verified": true
+        },
+        {
+          "file": "preprocessor_config.json",
+          "bytes": 340,
+          "sha256": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711",
+          "upstream_sha256_verified": false
+        },
+        {
+          "file": "tokenizer.json",
+          "bytes": 2480617,
+          "sha256": "6d8cbd7cd0d8d5815e478dac67b85a26bbe77c1f5e0c6d76d1ce2abc0e5f21ca",
+          "upstream_sha256_verified": false
+        },
+        {
+          "file": "vocabulary.json",
+          "bytes": 1068114,
+          "sha256": "c69260f2ab26d659b7c398f9a2b2b48ed0df16c3b47d7326782fd9cba71690c1",
+          "upstream_sha256_verified": false
+        }
+      ]
+    },
+    "alignment": {
+      "repo": "facebook/wav2vec2-base-960h",
+      "revision": "22aad52d435eb6dbaf354bdad9b0da84ce7d6156",
+      "source": "https://hf-mirror.com",
+      "files": [
+        {
+          "file": "config.json",
+          "bytes": 1596,
+          "sha256": "d3ec255c063d9f95057b553b19c20135b259875834a4fe9deb218a6be25b4cf3",
+          "upstream_sha256_verified": false
+        },
+        {
+          "file": "feature_extractor_config.json",
+          "bytes": 158,
+          "sha256": "d3de0c797bf9b65f90bc65c30cb7b303ebeda341f6fc80af33628c4b26b95632",
+          "upstream_sha256_verified": false
+        },
+        {
+          "file": "model.safetensors",
+          "bytes": 377607901,
+          "sha256": "8aa76ab2243c81747a1f832954586bc566090c83a0ac167df6f31f0fa917d74a",
+          "upstream_sha256_verified": true
+        },
+        {
+          "file": "preprocessor_config.json",
+          "bytes": 159,
+          "sha256": "b225d617c025463b9e157e06afea8b90dc7078fc70b013c533328423e0486b4a",
+          "upstream_sha256_verified": false
+        },
+        {
+          "file": "special_tokens_map.json",
+          "bytes": 85,
+          "sha256": "bb7068de1150661a10b55f9e4b12a0e77af8bf91f5e45e1b58afaf1d0e17f675",
+          "upstream_sha256_verified": false
+        },
+        {
+          "file": "tokenizer_config.json",
+          "bytes": 163,
+          "sha256": "dc790594f5bc351a4311c6624f40acd95850d4aaf2a5cb3c656c9b610720b608",
+          "upstream_sha256_verified": false
+        },
+        {
+          "file": "vocab.json",
+          "bytes": 291,
+          "sha256": "19727f8944fe6459fc3f240ae2c198395b740f6a029bd23e06656266b83bcf64",
+          "upstream_sha256_verified": false
+        }
+      ]
+    },
+    "diarization": {
+      "repo": "pyannote/speaker-diarization-community-1",
+      "revision": "3533c8cf8e369892e6b79ff1bf80f7b0286a54ee",
+      "source": "https://huggingface.co",
+      "files": [
+        {
+          "file": "config.yaml",
+          "bytes": 444,
+          "sha256": "5ce2bfa9a938dc132cec1172592d65173cbb8f444ea1e4133f10f9391de155be",
+          "upstream_sha256_verified": false
+        },
+        {
+          "file": "embedding/pytorch_model.bin",
+          "bytes": 26646242,
+          "sha256": "6f10ff60898a1d185fa22e1d11e0bfa8a92efec811f11bca48cb8cafebefd929",
+          "upstream_sha256_verified": true
+        },
+        {
+          "file": "plda/plda.npz",
+          "bytes": 133852,
+          "sha256": "9b77bcd840692710dd3496f62ecfeed8d8e5f002fd991b785079b244eab7d255",
+          "upstream_sha256_verified": true
+        },
+        {
+          "file": "plda/xvec_transform.npz",
+          "bytes": 134376,
+          "sha256": "325f1ce8e48f7e55e9c8aa47e05d2766b7c48c4b25b8de8dd751e7a4cc5fbe8f",
+          "upstream_sha256_verified": true
+        },
+        {
+          "file": "segmentation/pytorch_model.bin",
+          "bytes": 5906507,
+          "sha256": "7ad24338d844fb95985486eb1a464e32d229f6d7a03c9abe60f978bacf3f816e",
+          "upstream_sha256_verified": true
+        }
+      ]
+    }
+  },
+  "frozen_sha256": "1876212d0587af1fa43aca404b103acc493148cf34f1d68eeaeaa0855e9f314b",
+  "prompt_file_sha256": "e9967c958b67481e5e0635dcaf3f16df52e1ead8d7433e32417f2c1932a93740",
+  "memory_prompt_text": "You will be given a video and a set of character features. Each feature is either a face (represented by a video frame with a bounding box) or a voice (represented by one or more speech segments, each with MM:SS start and end times, and transcript content). Each feature has a unique ID enclosed in angle brackets. Some features may belong to the same character.\n\nYour task consists of two parts:\n1.\tVideo Description:\nGenerate a detailed and cohesive description of the current video clip. Use the provided feature IDs as references to characters (when applicable). Your description should cover all observable and inferable events. Each description should focus on a single atomic event or fact.\n2.\tHigh-Level Conclusions:\nGenerate high-level reasoning-based conclusions that go beyond surface-level observations. Use logical inference to identify character intentions, relationships, and identities. If a face and a voice feature refer to the same character, indicate it using this exact format: Equivalence: <face_x>, <voice_y>\n\nOutput Format:\nYour output must be a JSON object with the following structure:\n\n{\n\t\"video_description\": [\n\t\t\"...\",  // each string is one atomic event description\n\t\t\"...\"\n\t],\n\t\"high_level_conclusions\": [\n\t\t\"...\",  // each string is one high-level inference or identity resolution\n\t\t\"Equivalence: <face_1>, <voice_2>\"\n\t]\n}\n\nPlease only return the valid JSON object, without any additional explanation or formatting.",
+  "memory_prompt_sha256": "75dd3021b9dc951e6b6f8c158f006eeafbc302045ad4bdce7b10ce44b3b687dc",
+  "gpu_group": "primary",
+  "gpu_uuids": [
+    "GPU-d7ce969b-ef5d-46ee-0137-55f2412435cc",
+    "GPU-82cd5a7f-7a07-fd45-6081-1d6aa2191dab"
+  ],
+  "python": "3.10.22 (main, Oct 29 2026, 20:33:25) [GCC 14.3.0]",
+  "packages": {
+    "torch": "2.6.0+cu124",
+    "transformers": "4.50.0.dev0",
+    "numpy": "1.26.4",
+    "qwen-omni-utils": "0.0.4",
+    "openai": "2.54.0",
+    "flash-attn": "2.7.4.post1",
+    "onnxruntime": "1.22.1",
+    "insightface": "0.7.3",
+    "moviepy": "2.1.2",
+    "psutil": "7.2.2"
+  },
+  "cpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           46 bits physical, 57 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  128\nOn-line CPU(s) list:                     0-127\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Xeon(R) Gold 6338N CPU @ 2.20GHz\nCPU family:                              6\nModel:                                   106\nThread(s) per core:                      2\nCore(s) per socket:                      32\nSocket(s):                               2\nStepping:                                6\nCPU max MHz:                             3500.0000\nCPU min MHz:                             800.0000\nBogoMIPS:                                4400.00\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l3 invpcid_single ssbd mba ibrs ibpb stibp ibrs_enhanced tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb intel_pt avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local split_lock_detect wbnoinvd dtherm ida arat pln pts avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg tme avx512_vpopcntdq la57 rdpid fsrm md_clear pconfig flush_l1d arch_capabilities\nVirtualization:                          VT-x\nL1d cache:                               3 MiB (64 instances)\nL1i cache:                               2 MiB (64 instances)\nL2 cache:                                80 MiB (64 instances)\nL3 cache:                                96 MiB (2 instances)\nNUMA node(s):                            2\nNUMA node0 CPU(s):                       0-31,64-95\nNUMA node1 CPU(s):                       32-63,96-127\nVulnerability Gather data sampling:      Mitigation; Microcode\nVulnerability Indirect target selection: Mitigation; Aligned branch/return thunks\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Mitigation; Clear CPU buffers; SMT vulnerable\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl and seccomp\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI SW loop, KVM SW loop\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected\n",
+  "physical_memory": "MemTotal:       1056252508 kB\nMemFree:        875745092 kB\nMemAvailable:   1035142008 kB\nBuffers:         4171252 kB\nCached:         155489568 kB\nSwapCached:            0 kB\nActive:         120877120 kB\nInactive:       49064236 kB\nActive(anon):      12140 kB\nInactive(anon): 10551984 kB\nActive(file):   120864980 kB\nInactive(file): 38512252 kB\nUnevictable:       27768 kB\nMlocked:           27768 kB\nSwapTotal:       8388604 kB\nSwapFree:        8388604 kB\nDirty:             90068 kB\nWriteback:             8 kB\nAnonPages:      10308412 kB\nMapped:          1757184 kB\nShmem:            274524 kB\nKReclaimable:    5900572 kB\nSlab:            6866508 kB\nSReclaimable:    5714412 kB\nSUnreclaim:      1152096 kB\nKernelStack:       43120 kB\nPageTables:        76268 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:    536514856 kB\nCommitted_AS:   56309704 kB\nVmallocTotal:   13743895347199 kB\nVmallocUsed:      675360 kB\nVmallocChunk:          0 kB\nPercpu:           206848 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:     4516096 kB\nDirectMap2M:    92440576 kB\nDirectMap1G:    978321408 kB\n",
+  "gpu_driver": "index, uuid, name, driver_version, memory.total [MiB]\n0, GPU-e4296004-8716-2dca-8612-875d0cdf33c9, NVIDIA GeForce RTX 4090, 595.112.07, 24564 MiB\n1, GPU-13493042-9061-84d1-d20d-27dbab70672c, NVIDIA GeForce RTX 4090, 595.112.07, 24564 MiB\n2, GPU-d7ce969b-ef5d-46ee-0137-55f2412435cc, NVIDIA GeForce RTX 4090, 595.112.07, 24564 MiB\n3, GPU-82cd5a7f-7a07-fd45-6081-1d6aa2191dab, NVIDIA GeForce RTX 4090, 595.112.07, 24564 MiB\n",
+  "random_seed": 42,
+  "cpu_threads": 4,
+  "repetitions": 1,
+  "cache_policy": "fresh from original media; only this experiment checkpoints allowed after interruption",
+  "measurement_windows": {
+    "pipeline": "outer stage process runtime incl cold load, I/O and retries; waits reported separately",
+    "end_to_end": "first formal stage start through question completion",
+    "generation": "loaded model input processing through decode/synchronization; raw observed tokens include EOS",
+    "api_ttft": null,
+    "api_ttft_reason": "not_recorded; existing non-streaming API retained, no duplicate paid suite"
+  },
+  "scheduling_amendment": "User authorized additional pair 0/1 when idle; videos can overlap across groups; one video per group; per-video device identity and overlaps retained",
+  "created_at_utc": "2026-12-06T19:44:49.069855+00:00"
+}

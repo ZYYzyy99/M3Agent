@@ -1,0 +1,19 @@
+{
+  "event_id": "75dc12947b9c4234b2a1b83572bc9b04",
+  "request_id": "ef882c7d6d8a41068e0b23dc16d4933b",
+  "span_id": "ef882c7d6d8a41068e0b23dc16d4933b",
+  "parent_span_id": null,
+  "event_type": "pipeline_stage_end",
+  "experiment_id": "m3-rebench-profiler-embedding",
+  "run_id": "run-001",
+  "session_id": "84b4bfdc2ea54af084d15505811f2e69",
+  "stage": "profiler-embedding",
+  "start_time_utc": "2026-12-07T05:00:02.256643+00:00",
+  "monotonic_start_s": 158031.842997622,
+  "status": "success",
+  "log": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/profiler/profiler-embedding.84b4bfdc2ea54af084d15505811f2e69.log",
+  "pid": 192078,
+  "end_time_utc": "2026-12-07T05:00:10.257175+00:00",
+  "seconds": 8.000555596983759,
+  "exit_code": 0
+}

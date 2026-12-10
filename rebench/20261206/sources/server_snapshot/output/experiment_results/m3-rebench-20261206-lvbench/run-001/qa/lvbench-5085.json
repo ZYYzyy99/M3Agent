@@ -1,0 +1,126 @@
+{
+  "id": "lvbench-5085",
+  "type": "mcq",
+  "prompt": "Do Sean and Tara have a good relationship?\n(A) Their relationship is complicated\n(B) Yes, they are very close\n(C) They have a professional relationship\n(D) No, they do not\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D.",
+  "options": null,
+  "reference": {
+    "answer": "C"
+  },
+  "time_reference": "34:49-37:54",
+  "answer": "D",
+  "predicted": "D",
+  "result_valid": true,
+  "correct": false,
+  "grade_status": "automatic_option_comparison",
+  "trace": {
+    "status": "answered",
+    "question": "Do Sean and Tara have a good relationship?\n(A) Their relationship is complicated\n(B) Yes, they are very close\n(C) They have a professional relationship\n(D) No, they do not\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D.",
+    "answer": "D",
+    "trace": [
+      {
+        "round": 1,
+        "action": "Search",
+        "content": "What is the relationship between Sean and Tara?",
+        "retrieved_memories": {
+          "CLIP_69": [
+            "Inside a vehicle, a young woman in a red shirt leans against the wall, visibly upset and crying.",
+            "Two men, one in a dark blue shirt and the other in a black sweater, comfort the young woman.",
+            "<character_23> tries to comfort the young woman, saying, 'Hey, it's going to be all right.'",
+            "The scene transitions to a talk show set.",
+            "<character_1> introduces a guest named Tara, saying, 'Everyone, this is Tara. Welcome, Tara.'",
+            "Tara, wearing a green shirt, sits on a blue couch and appears tearful as she listens to <character_1>.",
+            "The audience claps and cheers in support.",
+            "<character_1> says, 'Apparently, this is happening more and more in this country.'",
+            "<character_1> continues, 'Tara meets a man, Sean, on the Internet.'",
+            "A photo of a man named Sean is displayed on a screen behind <character_1>.",
+            "<character_23> displays empathy and a desire to comfort others.",
+            "The young woman in the red shirt appears to be experiencing emotional distress, possibly due to a personal crisis.",
+            "Tara, the talk show guest, is betrayed and questioning the paternity of her child.",
+            "The two men comforting the young woman in the vehicle demonstrate care and concern for her well-being.",
+            "<character_23> and the young woman in the red shirt share a supportive dynamic, characterized by care and reassurance.",
+            "The two men comforting the young woman in the vehicle demonstrate a collaborative effort to provide emotional support.",
+            "The video presents two distinct but thematically linked scenarios of betrayal and emotional distress.",
+            "The narrative progresses from a private moment of vulnerability in a vehicle to a public setting of emotional support and confrontation on a talk show.",
+            "The video's tone shifts from one of quiet sadness and discomfort to one of empathy and support as the setting changes.",
+            "The talk show segment aims to address and amplify the prevalence of emotional Betrayal in contemporary society.",
+            "The video depicts a common talk show format where personal stories of emotional distress and betrayal are shared with a live audience.",
+            "Talk shows often utilize audience reactions, such as clapping and cheering, to amplify the emotional impact of the guest's story.",
+            "The use of a vehicle setting for the initial emotional scene is a common technique in reality TV to create a sense of intimacy and vulnerability.",
+            "The display of personal photos on screen is a standard practice in talk shows to visually reinforce the narrative and connect with the audience.",
+            "The provision of tissues to the guest is a common courtesy in talk shows, anticipating and addressing the emotional nature of the discussion.",
+            "The talk show setting suggests a focus on providing a platform for individuals to share their experiences and seek emotional support or advice."
+          ],
+          "CLIP_70": [
+            "<character_3> sits in front of a blue backdrop with a wooden frame.",
+            "<character_3> wears a teal button-down shirt.",
+            "The on-screen text reads: 'MY BROTHER BETRAYED ME... IS HE MY BABY'S FATHER?'",
+            "<character_1> narrates a story about a brother who betrayed his sister.",
+            "<character_1> explains that the bond between <character_3> and Tara was so strong that <character_3> walked 250 miles to meet Tara.",
+            "<character_1> sits at a desk in front of a brick wall.",
+            "<character_1> wears a black sweater over a gray collared shirt.",
+            "A picture of <character_3> is displayed on a screen behind <character_1>.",
+            "<character_1> continues the story, saying that after meeting Tara, <character_3> abandoned her a month later when Tara became pregnant.",
+            "The audience reacts with gasps and gasps of surprise.",
+            "<character_1> concludes the story by saying that Tara has a three-month-old son named Brayden, and <character_3> is the child's father.",
+            "A baby, presumably Brayden, is shown sitting on someone's lap.",
+            "The baby wears a white onesie with dark trim.",
+            "<character_3> is a man who betrayed his sister.",
+            "Tara is a woman who became pregnant and was abandoned by <character_3>.",
+            "The relationship between <character_3> and Tara was characterized by a strong initial connection that quickly deteriorated into betrayal.",
+            "<character_3>'s decision to abandon Tara after learning of her pregnancy demonstrates a lack of commitment and responsibility within their relationship.",
+            "The talk show format uses a personal anecdote to engage the audience and elicit emotional responses.",
+            "The narrative structure follows a classic 'tragic love story' trope, emphasizing the swift rise and fall of a relationship.",
+            "The video's tone shifts from romantic idealization to betrayal and heartbreak, creating a dramatic contrast.",
+            "The audience's emotional reactions are a key element of the video's impact, highlighting the relatability of the situation.",
+            "The video likely comes from a daytime talk show, given its focus on personal stories and emotional reactions.",
+            "Talk shows often use personal anecdotes to connect with viewers and create a sense of community.",
+            "The format of the show, with a host (<character_1>), a guest (<character_3>), and an audience, is typical of talk show programs.",
+            "The on-screen text provides context and sets the stage for the story being told, a common practice in talk shows.",
+            "The inclusion of a baby in the video serves to personalize the story and emphasize the emotional stakes involved.",
+            "The audience's emotional responses, such as gasps and cries, are a standard element of talk show dynamics, used to amplify the narrative's impact."
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "action": "Answer",
+        "content": "D"
+      }
+    ],
+    "conversations": [
+      {
+        "role": "system",
+        "content": "You are given a question and some relevant knowledge. Your task is to reason about whether the provided knowledge is sufficient to answer the question. If it is sufficient, output [Answer] followed by the answer. If it is not sufficient, output [Search] and generate a query that will be encoded into embeddings for a vector similarity search. The query will help retrieve additional information from a memory bank.\n\nQuestion: Do Sean and Tara have a good relationship?\n(A) Their relationship is complicated\n(B) Yes, they are very close\n(C) They have a professional relationship\n(D) No, they do not\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D."
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: What is the relationship between Sean and Tara?"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {\"CLIP_69\": [\"Inside a vehicle, a young woman in a red shirt leans against the wall, visibly upset and crying.\", \"Two men, one in a dark blue shirt and the other in a black sweater, comfort the young woman.\", \"<character_23> tries to comfort the young woman, saying, 'Hey, it's going to be all right.'\", \"The scene transitions to a talk show set.\", \"<character_1> introduces a guest named Tara, saying, 'Everyone, this is Tara. Welcome, Tara.'\", \"Tara, wearing a green shirt, sits on a blue couch and appears tearful as she listens to <character_1>.\", \"The audience claps and cheers in support.\", \"<character_1> says, 'Apparently, this is happening more and more in this country.'\", \"<character_1> continues, 'Tara meets a man, Sean, on the Internet.'\", \"A photo of a man named Sean is displayed on a screen behind <character_1>.\", \"<character_23> displays empathy and a desire to comfort others.\", \"The young woman in the red shirt appears to be experiencing emotional distress, possibly due to a personal crisis.\", \"Tara, the talk show guest, is betrayed and questioning the paternity of her child.\", \"The two men comforting the young woman in the vehicle demonstrate care and concern for her well-being.\", \"<character_23> and the young woman in the red shirt share a supportive dynamic, characterized by care and reassurance.\", \"The two men comforting the young woman in the vehicle demonstrate a collaborative effort to provide emotional support.\", \"The video presents two distinct but thematically linked scenarios of betrayal and emotional distress.\", \"The narrative progresses from a private moment of vulnerability in a vehicle to a public setting of emotional support and confrontation on a talk show.\", \"The video's tone shifts from one of quiet sadness and discomfort to one of empathy and support as the setting changes.\", \"The talk show segment aims to address and amplify the prevalence of emotional Betrayal in contemporary society.\", \"The video depicts a common talk show format where personal stories of emotional distress and betrayal are shared with a live audience.\", \"Talk shows often utilize audience reactions, such as clapping and cheering, to amplify the emotional impact of the guest's story.\", \"The use of a vehicle setting for the initial emotional scene is a common technique in reality TV to create a sense of intimacy and vulnerability.\", \"The display of personal photos on screen is a standard practice in talk shows to visually reinforce the narrative and connect with the audience.\", \"The provision of tissues to the guest is a common courtesy in talk shows, anticipating and addressing the emotional nature of the discussion.\", \"The talk show setting suggests a focus on providing a platform for individuals to share their experiences and seek emotional support or advice.\"], \"CLIP_70\": [\"<character_3> sits in front of a blue backdrop with a wooden frame.\", \"<character_3> wears a teal button-down shirt.\", \"The on-screen text reads: 'MY BROTHER BETRAYED ME... IS HE MY BABY'S FATHER?'\", \"<character_1> narrates a story about a brother who betrayed his sister.\", \"<character_1> explains that the bond between <character_3> and Tara was so strong that <character_3> walked 250 miles to meet Tara.\", \"<character_1> sits at a desk in front of a brick wall.\", \"<character_1> wears a black sweater over a gray collared shirt.\", \"A picture of <character_3> is displayed on a screen behind <character_1>.\", \"<character_1> continues the story, saying that after meeting Tara, <character_3> abandoned her a month later when Tara became pregnant.\", \"The audience reacts with gasps and gasps of surprise.\", \"<character_1> concludes the story by saying that Tara has a three-month-old son named Brayden, and <character_3> is the child's father.\", \"A baby, presumably Brayden, is shown sitting on someone's lap.\", \"The baby wears a white onesie with dark trim.\", \"<character_3> is a man who betrayed his sister.\", \"Tara is a woman who became pregnant and was abandoned by <character_3>.\", \"The relationship between <character_3> and Tara was characterized by a strong initial connection that quickly deteriorated into betrayal.\", \"<character_3>'s decision to abandon Tara after learning of her pregnancy demonstrates a lack of commitment and responsibility within their relationship.\", \"The talk show format uses a personal anecdote to engage the audience and elicit emotional responses.\", \"The narrative structure follows a classic 'tragic love story' trope, emphasizing the swift rise and fall of a relationship.\", \"The video's tone shifts from romantic idealization to betrayal and heartbreak, creating a dramatic contrast.\", \"The audience's emotional reactions are a key element of the video's impact, highlighting the relatability of the situation.\", \"The video likely comes from a daytime talk show, given its focus on personal stories and emotional reactions.\", \"Talk shows often use personal anecdotes to connect with viewers and create a sense of community.\", \"The format of the show, with a host (<character_1>), a guest (<character_3>), and an audience, is typical of talk show programs.\", \"The on-screen text provides context and sets the stage for the story being told, a common practice in talk shows.\", \"The inclusion of a baby in the video serves to personalize the story and emphasize the emotional stakes involved.\", \"The audience's emotional responses, such as gasps and cries, are a standard element of talk show dynamics, used to amplify the narrative's impact.\"]}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Answer]\nContent: D"
+      }
+    ]
+  },
+  "error_type": null,
+  "seconds": 2.884706719982205,
+  "condition": "memory",
+  "tools": {
+    "Search": 1,
+    "Answer": 1,
+    "other": 0,
+    "retrieved_unique_clips": [
+      "CLIP_69",
+      "CLIP_70"
+    ],
+    "empty_searches": 0
+  }
+}

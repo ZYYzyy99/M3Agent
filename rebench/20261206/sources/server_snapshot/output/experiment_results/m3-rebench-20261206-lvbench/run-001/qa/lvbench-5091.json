@@ -1,0 +1,263 @@
+{
+  "id": "lvbench-5091",
+  "type": "mcq",
+  "prompt": "How many cases are there on the show where the biological fathers were not found?\n(A) 5\n(B) 10\n(C) 6\n(D) 7\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D.",
+  "options": null,
+  "reference": {
+    "answer": "B"
+  },
+  "time_reference": "00:00-54:52",
+  "answer": "C",
+  "predicted": "C",
+  "result_valid": true,
+  "correct": false,
+  "grade_status": "automatic_option_comparison",
+  "trace": {
+    "status": "answered",
+    "question": "How many cases are there on the show where the biological fathers were not found?\n(A) 5\n(B) 10\n(C) 6\n(D) 7\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D.",
+    "answer": "C",
+    "trace": [
+      {
+        "round": 1,
+        "action": "Search",
+        "content": "How many cases on the show had biological fathers that were not found?",
+        "retrieved_memories": {
+          "CLIP_46": [
+            "<character_23> and a woman in a purple shirt hug on a stage.",
+            "The stage has a brick wall backdrop and a large screen displaying a photo of a man and a baby.",
+            "The screen also displays the text: 'THESE 3 WOMEN ARE LYING... I'M NOT THEIR BABIES' FATHER!'",
+            "<character_23> says, 'If you're going to be there no matter what, why do we need the test?'",
+            "<character_1> says, 'Just to ease my mind, knowing that she is my biological daughter.'",
+            "The woman in the purple shirt says, 'What if she looks like you?'",
+            "The audience claps.",
+            "The screen displays the text: 'CHRIS IS ABOUT TO FIND OUT IF ANOTHER MAN IS THE FATHER OF HIS WIFE'S BABY'.",
+            "<character_23> displays a skeptical and questioning demeanor.",
+            "<character_1> expresses a desire for certainty and clarity regarding his familial relationship.",
+            "The woman in the purple shirt exhibits a playful and teasing approach in her interactions.",
+            "A power imbalance exists between <character_23> and the woman in the purple shirt, with <character_23> holding a position of authority or control.",
+            "The interaction between <character_1> and the woman in the purple shirt suggests a close, possibly familial, relationship characterized by a degree of vulnerability on the part of the woman in the purple shirt.",
+            "The central theme is a paternity dispute involving a potential biological father and three women claiming to be mothers.",
+            "The narrative unfolds through a staged reveal, building suspense towards a DNA test result that could settle the dispute.",
+            "The scene's tone shifts from emotional and intimate to tense and anticipatory as the test's implications become clear.",
+            "The audience's reaction suggests a shared emotional investment in the outcome of the DNA test.",
+            "The video likely comes from a daytime talk show, given its studio setting, audience, and focus on personal relationships.",
+            "The show uses dramatic reveals and emotional appeals to engage viewers, as seen with the staged paternity test reveal.",
+            "The on-screen text provides context and guides the narrative, typical of talk show formats.",
+            "The audience's applause and emotional reactions are part of the show's dynamic, contributing to the overall drama and creating a sense of shared experience.",
+            "The DNA test serves as a conflict resolution tool within the talk show's narrative structure."
+          ],
+          "CLIP_50": [
+            "The audience claps and cheers.",
+            "<character_1> introduces the next guests, Janice and Tom.",
+            "<character_1> explains that shortly after Janice and Tom split up, Janice had 'one more night of passion'.",
+            "<character_1> states that Janice now claims this night resulted in her getting pregnant.",
+            "<character_1> wears a black long-sleeved shirt with thin white stripes.",
+            "<character_1> sits in a chair in front of a brick wall backdrop with a large 'm' logo.",
+            "A woman with long brown hair and a teal and white striped shirt sits on a light blue couch.",
+            "Two women in the audience, one wearing a black shirt and yellow bracelet, and the other wearing a black shirt and black bracelet, react with surprise.",
+            "<character_6> wears a red and black striped button-down shirt.",
+            "<character_6> appears on a screen behind <character_1>.",
+            "<character_1> appears comfortable and experienced in a hosting role.",
+            "<character_6> is a guest on <character_1>'s talk show.",
+            "The woman with long brown hair is a guest on <character_1>'s talk show.",
+            "<character_1> facilitates a discussion about a sensitive personal matter involving <character_6> and the woman with long brown hair.",
+            "The interaction between <character_1>, <character_6>, and the woman with long brown hair suggests a structured setting where personal stories are shared for public consumption.",
+            "The video presents a dramatic reveal within a talk show format, focusing on a disputed paternity case.",
+            "The narrative unfolds through a structured sequence: introduction of the topic, presentation of the guests, and a brief overview of the central conflict.",
+            "The overall tone is a blend of lighthearted entertainment and serious discussion, characteristic of daytime talk shows.",
+            "The audience's reactions contribute to the dramatic tension, highlighting the emotional impact of the story.",
+            "The video likely comes from a daytime talk show, given its focus on personal stories and audience reactions.",
+            "Talk shows often use dramatic reveals and emotional storytelling to engage viewers.",
+            "The 'm' logo likely represents the talk show's branding or network.",
+            "The format of the show involves introducing a topic, bringing in guests to discuss it, and eliciting audience reactions.",
+            "Guests on talk shows typically share personal experiences for entertainment and informational purposes.",
+            "The audience serves as a live reaction group, providing emotional support and adding to the show's atmosphere."
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "action": "Search",
+        "content": "Count of paternity cases on the show where the biological father was not identified or found",
+        "retrieved_memories": {
+          "CLIP_4": [
+            "<character_1> expresses difficulty in trusting someone again, mentioning a prolonged issue in their house.",
+            "<character_1> states, 'It's gonna be hard for me to trust her again because, okay, I mean, it was going on for too long in my house, and, I mean, it was, it was, it was crazy.'",
+            "<character_1> asks if both individuals are out of <character_1>'s life.",
+            "<character_1> confirms, stating that since their baby was born, Jason has done nothing for them.",
+            "<character_1> says, 'Yes, well, um, since my baby's been born, Jay- Jason, he ain't done nothing for my baby.'",
+            "<character_1> clarifies that Jason, <character_1>'s ex-boyfriend, has done nothing.",
+            "<character_1> mentions that Raymond, Jason's cousin, has bought their baby diapers, clothes, and formula.",
+            "<character_1> says, 'But Raymond, his cousin, he's actually bought my baby diapers, clothes, formula. He's like-'",
+            "<character_1> wears a red shirt.",
+            "<character_0> wears a yellow and white striped polo shirt.",
+            "<character_1> and <character_0> stand side-by-side on a stage in front of a red backdrop with the 'Maury' logo.",
+            "<character_1> appears to be emotionally affected by a past relationship.",
+            "<character_1> prioritizes the well-being of their child.",
+            "<character_1> demonstrates a proactive and caring approach towards their child.",
+            "<character_1> acts as a neutral facilitator in the situation.",
+            "A strained relationship exists between <character_1> and Jason, characterized by a lack of support from Jason towards <character_1> and their child.",
+            "Raymond, Jason's cousin, has taken on a paternal role towards <character_1>'s child, providing essential items like diapers, clothes, and formula.",
+            "The scene revolves around a paternity dispute and the emotional impact of the situation.",
+            "The narrative unfolds through a personal account of the situation, followed by a DNA test request and the introduction of potential fathers.",
+            "The scene's tone is emotionally charged, marked by vulnerability and a search for truth.",
+            "The lack of support from one alleged father has led to a strained relationship and a need for a DNA test to resolve the paternity issue.",
+            "The video likely comes from a daytime talk show, given its conversational format, studio setting, and focus on personal relationships and emotional stories.",
+            "The show follows a common talk show structure, featuring personal narratives, guest appearances, and emotional confrontations.",
+            "The 'Maury' logo displayed on the backdrop indicates the show's branding and association with the Maury Povich brand.",
+            "The presence of a studio audience suggests a live recording format, common in talk shows for creating an interactive and engaging atmosphere.",
+            "The use of a DNA test is a common practice in paternity disputes, reflecting the increasing acceptance of scientific methods in resolving personal and legal issues.",
+            "The show's focus on family relationships and personal conflicts aligns with the common themes explored in daytime talk shows."
+          ]
+        }
+      },
+      {
+        "round": 3,
+        "action": "Search",
+        "content": "How many Maury paternity test cases resulted in the biological father not being found?",
+        "retrieved_memories": {
+          "CLIP_14": [
+            "<character_1> sits in a chair on a talk show set, wearing a black long-sleeved shirt.",
+            "Behind <character_1>, a large screen displays two individuals: a man (<character_1>) and a child (<character_4>).",
+            "<character_4> wears a red shirt and holds a small football.",
+            "The screen displays the text: 'WE'RE BLACK...THE BABY IS WHITE...AM I THE DAD?'",
+            "<character_1> gestures with his hands while speaking.",
+            "<character_1> states that Mario's family is desperate for a paternity test.",
+            "<character_1> explains that Mario believes his son, Trenton, is too white to be his child and wants answers.",
+            "<character_4> is shown in a close-up shot against a pink and black checkered background.",
+            "<character_1>, wearing a red shirt, expresses love for Mario but acknowledges a past mistake that could affect their future.",
+            "<character_1> is shown in a black and white close-up shot.",
+            "<character_1> reveals that Mario does not believe he is the father of their one-year-old son, Trenton.",
+            "<character_1> asserts her certainty that Mario is the father.",
+            "<character_1> admits to cheating on Mario once, but claims to have been pregnant beforehand.",
+            "A split-screen shows <character_4> being held by a man in a red shirt and a young boy (<character_1>) in a yellow shirt.",
+            "<character_1> states that Trenton looks just like her three-year-old son with Mario.",
+            "<character_1> is named Keshia.",
+            "<character_4> is named Trenton.",
+            "<character_1> expresses a strong emotional investment in the relationship with Mario, despite acknowledging past mistakes.",
+            "<character_1> displays a sense of urgency and desperation in seeking answers regarding the paternity of her child.",
+            "<character_1> acts as a neutral facilitator in the conflict between <character_1> and <character_1>.",
+            "The relationship between <character_1> and <character_1> is strained due to <character_1>'s disbelief in <character_1>'s claim of paternity.",
+            "<character_1>'s desperation for a paternity test suggests a desire to maintain the relationship with <character_1> and secure parental rights for Trenton.",
+            "The video presents a conflict centered around paternity and the implications of a perceived racial discrepancy.",
+            "The narrative unfolds through a structured sequence: introduction of the conflict, personal testimonies, and visual comparison of individuals.",
+            "The overall tone is emotionally charged, marked by desperation, uncertainty, and a sense of urgency.",
+            "The perceived racial disparity between the parents and the child serves as the primary driver of the conflict and the central theme of the video.",
+            "The video likely comes from a daytime talk show, given its conversational format, emotional content, and focus on personal relationships.",
+            "The show uses visual aids, such as split-screen comparisons and background graphics, which is a common practice in talk shows to enhance storytelling.",
+            "The topic of paternity and its potential implications for family relationships is a common subject of discussion on talk shows.",
+            "The use of a paternity test is a culturally accepted method for determining parentage and resolving related disputes.",
+            "The emotional display by <character_1> is consistent with the heightened emotions often associated with personal conflicts and relationship challenges."
+          ]
+        }
+      },
+      {
+        "round": 4,
+        "action": "Search",
+        "content": "List of paternity cases featured on Maury where the DNA test result was \"not the father\" or no biological father was found",
+        "retrieved_memories": {
+          "CLIP_107": [
+            "<character_1> and <character_5> are seated on a beige couch in a studio setting with red walls and a brick backdrop.",
+            "<character_1> wears a purple v-neck shirt and a gold necklace with a heart-shaped pendant.",
+            "<character_5> wears a dark purple long-sleeved shirt.",
+            "<character_1> asserts that when the DNA test results confirm Mario's paternity, <character_5> will no longer receive child support.",
+            "<character_1> gestures emphatically while speaking.",
+            "The audience reacts with surprise and gasps as <character_1> delivers this statement.",
+            "A man in the audience, wearing a blue and white striped shirt, covers his mouth in shock.",
+            "Another audience member, wearing a purple shirt, claps and expresses excitement.",
+            "A woman in the audience, wearing a black top and jeans, claps and cheers.",
+            "The on-screen text reads: 'WE HAD A THREESOME...BUT I'M NOT YOUR BABY'S DAD!'",
+            "The scene transitions to a close-up of a baby's face on a large screen.",
+            "<character_1>, seated in a black jacket and gray pants, gestures towards the baby on the screen.",
+            "<character_1> says, 'Because I know, I know, you know about being a family.'",
+            "The on-screen text changes to: 'THE RESULTS ARE IN!'",
+            "<character_1> displays a confrontational and assertive personality.",
+            "<character_5> maintains a composed demeanor despite the emotional context.",
+            "<character_1> demonstrates familiarity with family dynamics.",
+            "<character_1> and <character_5> appear to be in a strained relationship, possibly due to a disputed paternity.",
+            "<character_1> asserts dominance over <character_5> in the context of child support.",
+            "<character_1> acts as a mediator or facilitator in the interaction between <character_1> and <character_5>.",
+            "The audience's reactions suggest a complex mix of anticipation, shock, and emotional investment in the outcome of the situation.",
+            "The video centers on a paternity dispute and the potential consequences for child support.",
+            "The narrative unfolds through a dramatic reveal of DNA test results, building suspense and culminating in a climactic moment.",
+            "The overall tone is emotionally charged, shifting from anticipation to surprise and tension.",
+            "The audience's reactions amplify the dramatic impact of the paternity reveal.",
+            "The video likely comes from a daytime talk show, given its studio setting, audience presence, and focus on personal relationships.",
+            "The show incorporates audience participation and reactions, a common element of talk show formats.",
+            "The use of a DNA test to resolve paternity is a procedural norm in some talk shows, adding a dramatic element to personal stories.",
+            "The on-screen text captions provide context and highlight key moments, a standard practice in televised programs.",
+            "The large screen displaying the baby's image serves to visually reinforce the central theme of the paternity dispute.",
+            "The emotional displays of the audience and <character_1> are part of the show's dramatic style, designed to engage viewers."
+          ]
+        }
+      },
+      {
+        "round": 5,
+        "action": "Answer",
+        "content": "C"
+      }
+    ],
+    "conversations": [
+      {
+        "role": "system",
+        "content": "You are given a question and some relevant knowledge. Your task is to reason about whether the provided knowledge is sufficient to answer the question. If it is sufficient, output [Answer] followed by the answer. If it is not sufficient, output [Search] and generate a query that will be encoded into embeddings for a vector similarity search. The query will help retrieve additional information from a memory bank.\n\nQuestion: How many cases are there on the show where the biological fathers were not found?\n(A) 5\n(B) 10\n(C) 6\n(D) 7\nSelect the best answer based on the video memories. For your final Action: [Answer], Content must be only one letter: A, B, C, or D."
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: How many cases on the show had biological fathers that were not found?"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {\"CLIP_46\": [\"<character_23> and a woman in a purple shirt hug on a stage.\", \"The stage has a brick wall backdrop and a large screen displaying a photo of a man and a baby.\", \"The screen also displays the text: 'THESE 3 WOMEN ARE LYING... I'M NOT THEIR BABIES' FATHER!'\", \"<character_23> says, 'If you're going to be there no matter what, why do we need the test?'\", \"<character_1> says, 'Just to ease my mind, knowing that she is my biological daughter.'\", \"The woman in the purple shirt says, 'What if she looks like you?'\", \"The audience claps.\", \"The screen displays the text: 'CHRIS IS ABOUT TO FIND OUT IF ANOTHER MAN IS THE FATHER OF HIS WIFE'S BABY'.\", \"<character_23> displays a skeptical and questioning demeanor.\", \"<character_1> expresses a desire for certainty and clarity regarding his familial relationship.\", \"The woman in the purple shirt exhibits a playful and teasing approach in her interactions.\", \"A power imbalance exists between <character_23> and the woman in the purple shirt, with <character_23> holding a position of authority or control.\", \"The interaction between <character_1> and the woman in the purple shirt suggests a close, possibly familial, relationship characterized by a degree of vulnerability on the part of the woman in the purple shirt.\", \"The central theme is a paternity dispute involving a potential biological father and three women claiming to be mothers.\", \"The narrative unfolds through a staged reveal, building suspense towards a DNA test result that could settle the dispute.\", \"The scene's tone shifts from emotional and intimate to tense and anticipatory as the test's implications become clear.\", \"The audience's reaction suggests a shared emotional investment in the outcome of the DNA test.\", \"The video likely comes from a daytime talk show, given its studio setting, audience, and focus on personal relationships.\", \"The show uses dramatic reveals and emotional appeals to engage viewers, as seen with the staged paternity test reveal.\", \"The on-screen text provides context and guides the narrative, typical of talk show formats.\", \"The audience's applause and emotional reactions are part of the show's dynamic, contributing to the overall drama and creating a sense of shared experience.\", \"The DNA test serves as a conflict resolution tool within the talk show's narrative structure.\"], \"CLIP_50\": [\"The audience claps and cheers.\", \"<character_1> introduces the next guests, Janice and Tom.\", \"<character_1> explains that shortly after Janice and Tom split up, Janice had 'one more night of passion'.\", \"<character_1> states that Janice now claims this night resulted in her getting pregnant.\", \"<character_1> wears a black long-sleeved shirt with thin white stripes.\", \"<character_1> sits in a chair in front of a brick wall backdrop with a large 'm' logo.\", \"A woman with long brown hair and a teal and white striped shirt sits on a light blue couch.\", \"Two women in the audience, one wearing a black shirt and yellow bracelet, and the other wearing a black shirt and black bracelet, react with surprise.\", \"<character_6> wears a red and black striped button-down shirt.\", \"<character_6> appears on a screen behind <character_1>.\", \"<character_1> appears comfortable and experienced in a hosting role.\", \"<character_6> is a guest on <character_1>'s talk show.\", \"The woman with long brown hair is a guest on <character_1>'s talk show.\", \"<character_1> facilitates a discussion about a sensitive personal matter involving <character_6> and the woman with long brown hair.\", \"The interaction between <character_1>, <character_6>, and the woman with long brown hair suggests a structured setting where personal stories are shared for public consumption.\", \"The video presents a dramatic reveal within a talk show format, focusing on a disputed paternity case.\", \"The narrative unfolds through a structured sequence: introduction of the topic, presentation of the guests, and a brief overview of the central conflict.\", \"The overall tone is a blend of lighthearted entertainment and serious discussion, characteristic of daytime talk shows.\", \"The audience's reactions contribute to the dramatic tension, highlighting the emotional impact of the story.\", \"The video likely comes from a daytime talk show, given its focus on personal stories and audience reactions.\", \"Talk shows often use dramatic reveals and emotional storytelling to engage viewers.\", \"The 'm' logo likely represents the talk show's branding or network.\", \"The format of the show involves introducing a topic, bringing in guests to discuss it, and eliciting audience reactions.\", \"Guests on talk shows typically share personal experiences for entertainment and informational purposes.\", \"The audience serves as a live reaction group, providing emotional support and adding to the show's atmosphere.\"]}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: Count of paternity cases on the show where the biological father was not identified or found"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {\"CLIP_4\": [\"<character_1> expresses difficulty in trusting someone again, mentioning a prolonged issue in their house.\", \"<character_1> states, 'It's gonna be hard for me to trust her again because, okay, I mean, it was going on for too long in my house, and, I mean, it was, it was, it was crazy.'\", \"<character_1> asks if both individuals are out of <character_1>'s life.\", \"<character_1> confirms, stating that since their baby was born, Jason has done nothing for them.\", \"<character_1> says, 'Yes, well, um, since my baby's been born, Jay- Jason, he ain't done nothing for my baby.'\", \"<character_1> clarifies that Jason, <character_1>'s ex-boyfriend, has done nothing.\", \"<character_1> mentions that Raymond, Jason's cousin, has bought their baby diapers, clothes, and formula.\", \"<character_1> says, 'But Raymond, his cousin, he's actually bought my baby diapers, clothes, formula. He's like-'\", \"<character_1> wears a red shirt.\", \"<character_0> wears a yellow and white striped polo shirt.\", \"<character_1> and <character_0> stand side-by-side on a stage in front of a red backdrop with the 'Maury' logo.\", \"<character_1> appears to be emotionally affected by a past relationship.\", \"<character_1> prioritizes the well-being of their child.\", \"<character_1> demonstrates a proactive and caring approach towards their child.\", \"<character_1> acts as a neutral facilitator in the situation.\", \"A strained relationship exists between <character_1> and Jason, characterized by a lack of support from Jason towards <character_1> and their child.\", \"Raymond, Jason's cousin, has taken on a paternal role towards <character_1>'s child, providing essential items like diapers, clothes, and formula.\", \"The scene revolves around a paternity dispute and the emotional impact of the situation.\", \"The narrative unfolds through a personal account of the situation, followed by a DNA test request and the introduction of potential fathers.\", \"The scene's tone is emotionally charged, marked by vulnerability and a search for truth.\", \"The lack of support from one alleged father has led to a strained relationship and a need for a DNA test to resolve the paternity issue.\", \"The video likely comes from a daytime talk show, given its conversational format, studio setting, and focus on personal relationships and emotional stories.\", \"The show follows a common talk show structure, featuring personal narratives, guest appearances, and emotional confrontations.\", \"The 'Maury' logo displayed on the backdrop indicates the show's branding and association with the Maury Povich brand.\", \"The presence of a studio audience suggests a live recording format, common in talk shows for creating an interactive and engaging atmosphere.\", \"The use of a DNA test is a common practice in paternity disputes, reflecting the increasing acceptance of scientific methods in resolving personal and legal issues.\", \"The show's focus on family relationships and personal conflicts aligns with the common themes explored in daytime talk shows.\"]}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: How many Maury paternity test cases resulted in the biological father not being found?"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {\"CLIP_14\": [\"<character_1> sits in a chair on a talk show set, wearing a black long-sleeved shirt.\", \"Behind <character_1>, a large screen displays two individuals: a man (<character_1>) and a child (<character_4>).\", \"<character_4> wears a red shirt and holds a small football.\", \"The screen displays the text: 'WE'RE BLACK...THE BABY IS WHITE...AM I THE DAD?'\", \"<character_1> gestures with his hands while speaking.\", \"<character_1> states that Mario's family is desperate for a paternity test.\", \"<character_1> explains that Mario believes his son, Trenton, is too white to be his child and wants answers.\", \"<character_4> is shown in a close-up shot against a pink and black checkered background.\", \"<character_1>, wearing a red shirt, expresses love for Mario but acknowledges a past mistake that could affect their future.\", \"<character_1> is shown in a black and white close-up shot.\", \"<character_1> reveals that Mario does not believe he is the father of their one-year-old son, Trenton.\", \"<character_1> asserts her certainty that Mario is the father.\", \"<character_1> admits to cheating on Mario once, but claims to have been pregnant beforehand.\", \"A split-screen shows <character_4> being held by a man in a red shirt and a young boy (<character_1>) in a yellow shirt.\", \"<character_1> states that Trenton looks just like her three-year-old son with Mario.\", \"<character_1> is named Keshia.\", \"<character_4> is named Trenton.\", \"<character_1> expresses a strong emotional investment in the relationship with Mario, despite acknowledging past mistakes.\", \"<character_1> displays a sense of urgency and desperation in seeking answers regarding the paternity of her child.\", \"<character_1> acts as a neutral facilitator in the conflict between <character_1> and <character_1>.\", \"The relationship between <character_1> and <character_1> is strained due to <character_1>'s disbelief in <character_1>'s claim of paternity.\", \"<character_1>'s desperation for a paternity test suggests a desire to maintain the relationship with <character_1> and secure parental rights for Trenton.\", \"The video presents a conflict centered around paternity and the implications of a perceived racial discrepancy.\", \"The narrative unfolds through a structured sequence: introduction of the conflict, personal testimonies, and visual comparison of individuals.\", \"The overall tone is emotionally charged, marked by desperation, uncertainty, and a sense of urgency.\", \"The perceived racial disparity between the parents and the child serves as the primary driver of the conflict and the central theme of the video.\", \"The video likely comes from a daytime talk show, given its conversational format, emotional content, and focus on personal relationships.\", \"The show uses visual aids, such as split-screen comparisons and background graphics, which is a common practice in talk shows to enhance storytelling.\", \"The topic of paternity and its potential implications for family relationships is a common subject of discussion on talk shows.\", \"The use of a paternity test is a culturally accepted method for determining parentage and resolving related disputes.\", \"The emotional display by <character_1> is consistent with the heightened emotions often associated with personal conflicts and relationship challenges.\"]}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: List of paternity cases featured on Maury where the DNA test result was \"not the father\" or no biological father was found"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {\"CLIP_107\": [\"<character_1> and <character_5> are seated on a beige couch in a studio setting with red walls and a brick backdrop.\", \"<character_1> wears a purple v-neck shirt and a gold necklace with a heart-shaped pendant.\", \"<character_5> wears a dark purple long-sleeved shirt.\", \"<character_1> asserts that when the DNA test results confirm Mario's paternity, <character_5> will no longer receive child support.\", \"<character_1> gestures emphatically while speaking.\", \"The audience reacts with surprise and gasps as <character_1> delivers this statement.\", \"A man in the audience, wearing a blue and white striped shirt, covers his mouth in shock.\", \"Another audience member, wearing a purple shirt, claps and expresses excitement.\", \"A woman in the audience, wearing a black top and jeans, claps and cheers.\", \"The on-screen text reads: 'WE HAD A THREESOME...BUT I'M NOT YOUR BABY'S DAD!'\", \"The scene transitions to a close-up of a baby's face on a large screen.\", \"<character_1>, seated in a black jacket and gray pants, gestures towards the baby on the screen.\", \"<character_1> says, 'Because I know, I know, you know about being a family.'\", \"The on-screen text changes to: 'THE RESULTS ARE IN!'\", \"<character_1> displays a confrontational and assertive personality.\", \"<character_5> maintains a composed demeanor despite the emotional context.\", \"<character_1> demonstrates familiarity with family dynamics.\", \"<character_1> and <character_5> appear to be in a strained relationship, possibly due to a disputed paternity.\", \"<character_1> asserts dominance over <character_5> in the context of child support.\", \"<character_1> acts as a mediator or facilitator in the interaction between <character_1> and <character_5>.\", \"The audience's reactions suggest a complex mix of anticipation, shock, and emotional investment in the outcome of the situation.\", \"The video centers on a paternity dispute and the potential consequences for child support.\", \"The narrative unfolds through a dramatic reveal of DNA test results, building suspense and culminating in a climactic moment.\", \"The overall tone is emotionally charged, shifting from anticipation to surprise and tension.\", \"The audience's reactions amplify the dramatic impact of the paternity reveal.\", \"The video likely comes from a daytime talk show, given its studio setting, audience presence, and focus on personal relationships.\", \"The show incorporates audience participation and reactions, a common element of talk show formats.\", \"The use of a DNA test to resolve paternity is a procedural norm in some talk shows, adding a dramatic element to personal stories.\", \"The on-screen text captions provide context and highlight key moments, a standard practice in televised programs.\", \"The large screen displaying the baby's image serves to visually reinforce the central theme of the paternity dispute.\", \"The emotional displays of the audience and <character_1> are part of the show's dramatic style, designed to engage viewers.\"]}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>.\n(The Action of this round must be [Answer]. If there is insufficient information, you can make reasonable guesses.)"
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Answer]\nContent: C"
+      }
+    ]
+  },
+  "error_type": null,
+  "seconds": 8.246559698018245,
+  "condition": "memory",
+  "tools": {
+    "Search": 4,
+    "Answer": 1,
+    "other": 0,
+    "retrieved_unique_clips": [
+      "CLIP_107",
+      "CLIP_14",
+      "CLIP_4",
+      "CLIP_46",
+      "CLIP_50"
+    ],
+    "empty_searches": 0
+  }
+}

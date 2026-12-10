@@ -1,0 +1,62 @@
+{
+  "id": "MCQ01",
+  "type": "mcq",
+  "prompt": "电影《肖申克的救赎》主要讲述了什么故事？\nA. 一名银行家在监狱中帮助狱警管理财务，最终成为监狱管理者。\nB. 一名被判谋杀罪的银行家在监狱中度过多年，最终通过精心策划成功越狱，并重新获得自由。\nC. 一名警察潜入监狱调查一宗谋杀案，并揭露监狱内部的犯罪组织。\nD. 一名监狱长帮助囚犯改善生活，最终使监狱实现全面改革。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+  "options": {
+    "A": "一名银行家在监狱中帮助狱警管理财务，最终成为监狱管理者。",
+    "B": "一名被判谋杀罪的银行家在监狱中度过多年，最终通过精心策划成功越狱，并重新获得自由。",
+    "C": "一名警察潜入监狱调查一宗谋杀案，并揭露监狱内部的犯罪组织。",
+    "D": "一名监狱长帮助囚犯改善生活，最终使监狱实现全面改革。"
+  },
+  "reference": {
+    "id": "MCQ01",
+    "answer": "B",
+    "evidence": "Andy 入狱、建立人际关系、秘密挖掘通道并最终逃离监狱的完整剧情。",
+    "dimensions": [
+      "视频概括"
+    ],
+    "original_question": null
+  },
+  "time_reference": null,
+  "answer": "B",
+  "predicted": "B",
+  "result_valid": true,
+  "correct": true,
+  "grade_status": "automatic_option_comparison",
+  "trace": {
+    "status": "answered",
+    "question": "电影《肖申克的救赎》主要讲述了什么故事？\nA. 一名银行家在监狱中帮助狱警管理财务，最终成为监狱管理者。\nB. 一名被判谋杀罪的银行家在监狱中度过多年，最终通过精心策划成功越狱，并重新获得自由。\nC. 一名警察潜入监狱调查一宗谋杀案，并揭露监狱内部的犯罪组织。\nD. 一名监狱长帮助囚犯改善生活，最终使监狱实现全面改革。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+    "answer": "B",
+    "trace": [
+      {
+        "round": 1,
+        "action": "Answer",
+        "content": "B"
+      }
+    ],
+    "conversations": [
+      {
+        "role": "system",
+        "content": "You are given a question and some relevant knowledge. Your task is to reason about whether the provided knowledge is sufficient to answer the question. If it is sufficient, output [Answer] followed by the answer. If it is not sufficient, output [Search] and generate a query that will be encoded into embeddings for a vector similarity search. The query will help retrieve additional information from a memory bank.\n\nQuestion: 电影《肖申克的救赎》主要讲述了什么故事？\nA. 一名银行家在监狱中帮助狱警管理财务，最终成为监狱管理者。\nB. 一名被判谋杀罪的银行家在监狱中度过多年，最终通过精心策划成功越狱，并重新获得自由。\nC. 一名警察潜入监狱调查一宗谋杀案，并揭露监狱内部的犯罪组织。\nD. 一名监狱长帮助囚犯改善生活，最终使监狱实现全面改革。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Answer]\nContent: B"
+      }
+    ]
+  },
+  "error_type": null,
+  "seconds": 2.265841513988562,
+  "condition": "no-memory-empty-search",
+  "tools": {
+    "Search": 0,
+    "Answer": 1,
+    "other": 0,
+    "retrieved_unique_clips": [],
+    "empty_searches": 0
+  }
+}

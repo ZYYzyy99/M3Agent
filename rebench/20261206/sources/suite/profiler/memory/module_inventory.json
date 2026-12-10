@@ -1,0 +1,55 @@
+{
+  "visual": {
+    "class": "transformers.models.qwen2_5_omni.modeling_qwen2_5_omni.Qwen2_5OmniVisionEncoder",
+    "parameter_elements": 676550144,
+    "requires_grad_parameter_elements": 676550144,
+    "buffer_elements": 20,
+    "parameter_dtype_elements": {
+      "torch.bfloat16": 676550144
+    },
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "scope": "loaded nn.Module tensors; requires_grad describes flags, not a training run"
+  },
+  "audio": {
+    "class": "transformers.models.qwen2_5_omni.modeling_qwen2_5_omni.Qwen2_5OmniAudioEncoder",
+    "parameter_elements": 639647232,
+    "requires_grad_parameter_elements": 639647232,
+    "buffer_elements": 1920000,
+    "parameter_dtype_elements": {
+      "torch.bfloat16": 639647232
+    },
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "scope": "loaded nn.Module tensors; requires_grad describes flags, not a training run"
+  },
+  "text": {
+    "class": "transformers.models.qwen2_5_omni.modeling_qwen2_5_omni.Qwen2_5OmniThinkerModel",
+    "parameter_elements": 7070619136,
+    "requires_grad_parameter_elements": 7070619136,
+    "buffer_elements": 1856,
+    "parameter_dtype_elements": {
+      "torch.bfloat16": 7070619136
+    },
+    "parameter_devices": [
+      "cuda:0",
+      "cuda:1"
+    ],
+    "scope": "loaded nn.Module tensors; requires_grad describes flags, not a training run"
+  },
+  "lm_head": {
+    "class": "torch.nn.modules.linear.Linear",
+    "parameter_elements": 544997376,
+    "requires_grad_parameter_elements": 544997376,
+    "buffer_elements": 0,
+    "parameter_dtype_elements": {
+      "torch.bfloat16": 544997376
+    },
+    "parameter_devices": [
+      "cuda:1"
+    ],
+    "scope": "loaded nn.Module tensors; requires_grad describes flags, not a training run"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "source": "/NVME2/liangh/datasets/zyy/m3-agent/shawshank-1994/The.Shawshank.Redemption.1994.REMASTERED.720p.BluRay.H264.AAC-RARBG.mp4",
+  "source_bytes": 1850201612,
+  "source_mtime_ns": 1796315429923928313,
+  "source_start_seconds": 0,
+  "duration_seconds": 8552.552553,
+  "clips": 286,
+  "full_video": true,
+  "face_sampling_fps": 5,
+  "memorization_video_sampling": "qwen_omni_utils defaults, unmodified",
+  "audio_export": "16kHz mono PCM WAV",
+  "source_modified": false,
+  "code_commit": "0e3e41939bd8a0b66d756e7b7eb8d5fe9992da5c"
+}

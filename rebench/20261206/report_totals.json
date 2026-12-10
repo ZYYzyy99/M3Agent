@@ -1,0 +1,18 @@
+{
+  "generated_at_utc": "2026-12-07T05:07:24.335766+00:00",
+  "successful_clips": 635,
+  "planned_clips": 635,
+  "main_qa_planned": 45,
+  "main_qa_valid": 45,
+  "no_memory_qa_planned": 10,
+  "main_mcq_correct": 28,
+  "main_mcq_planned": 35,
+  "weighted_mcq_accuracy": 0.8,
+  "equal_video_mcq_accuracy": 0.9078947368421053,
+  "formal_stage_execution_s": 49456.185589175,
+  "formal_ingest_execution_s": 48873.838248013984,
+  "formal_calendar_window_s": 49526.267586,
+  "full_runs_per_video": 1,
+  "metrics_all_complete_claimed": false,
+  "independent_flops_status": "complete"
+}

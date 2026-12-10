@@ -1,0 +1,186 @@
+{
+  "status": "passed",
+  "rows": [
+    {
+      "video_id": "796",
+      "graph_sha256": "cf618090e546ffce61246087d222fee37d1dea2904bf1ebd50bc9b3b3ed98919",
+      "nodes": 46,
+      "types": {
+        "voice": 1,
+        "episodic": 22,
+        "semantic": 23
+      },
+      "embedding_signature": {
+        "schema_version": 1,
+        "model": "Qwen/Qwen3-Embedding-0.6B",
+        "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+        "dimension": 1024,
+        "pooling": "last_non_padding_token",
+        "normalization": "l2",
+        "max_length": 8192,
+        "query_instruction": "Given a question about a video, retrieve relevant episodic or semantic memories that answer the question"
+      },
+      "face_clusters": [
+        -1
+      ],
+      "voice_segments": 5,
+      "voice_asr": [
+        "Far and away our most immersive, best storytelling puzzle",
+        "Pick up the Kraken right now at scamstuff.com.",
+        "we're giving away 10 of these bad boys over $2,000 retail.",
+        "You can sign up at gimme.scamstuff.com.",
+        "Get on that list and while you're doing that, enjoy the best of the Josie era of Scam Nation."
+      ],
+      "success_attempts": 1,
+      "ttft_model_s": [
+        5.428082988000824
+      ],
+      "tpot_s": [
+        0.04646974412810605
+      ],
+      "input_tokens": [
+        22977
+      ],
+      "output_tokens": [
+        969
+      ],
+      "monitoring_incomplete": false
+    },
+    {
+      "video_id": "830",
+      "graph_sha256": "fc31efeb79806714d5750d1b1d7d204833f54f1ceb790a1b70a93b2b5ca8e661",
+      "nodes": 30,
+      "types": {
+        "episodic": 18,
+        "semantic": 12
+      },
+      "embedding_signature": {
+        "schema_version": 1,
+        "model": "Qwen/Qwen3-Embedding-0.6B",
+        "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+        "dimension": 1024,
+        "pooling": "last_non_padding_token",
+        "normalization": "l2",
+        "max_length": 8192,
+        "query_instruction": "Given a question about a video, retrieve relevant episodic or semantic memories that answer the question"
+      },
+      "face_clusters": [
+        -1
+      ],
+      "voice_segments": 0,
+      "voice_asr": [],
+      "success_attempts": 1,
+      "ttft_model_s": [
+        5.374889250000706
+      ],
+      "tpot_s": [
+        0.04607711868873574
+      ],
+      "input_tokens": [
+        22711
+      ],
+      "output_tokens": [
+        560
+      ],
+      "monitoring_incomplete": false
+    },
+    {
+      "video_id": "lvbench",
+      "graph_sha256": "7b6ea757626611e0059cba521eb2f3b48ab590f35a5e9cc8eaaec4f2a15a6e01",
+      "nodes": 50,
+      "types": {
+        "voice": 2,
+        "img": 5,
+        "episodic": 22,
+        "semantic": 21
+      },
+      "embedding_signature": {
+        "schema_version": 1,
+        "model": "Qwen/Qwen3-Embedding-0.6B",
+        "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+        "dimension": 1024,
+        "pooling": "last_non_padding_token",
+        "normalization": "l2",
+        "max_length": 8192,
+        "query_instruction": "Given a question about a video, retrieve relevant episodic or semantic memories that answer the question"
+      },
+      "face_clusters": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "voice_segments": 3,
+      "voice_asr": [
+        "you're kind of like an add-on lips a little bit in the lips a little bit just",
+        "a little bit but okay Vincent y'all were together right",
+        "not me that's not mine it's not yours boy it's not mine"
+      ],
+      "success_attempts": 1,
+      "ttft_model_s": [
+        5.338298451999435
+      ],
+      "tpot_s": [
+        0.045735783491808
+      ],
+      "input_tokens": [
+        22326
+      ],
+      "output_tokens": [
+        977
+      ],
+      "monitoring_incomplete": false
+    },
+    {
+      "video_id": "shawshank",
+      "graph_sha256": "3dfd2893ee90ed9eb558e902f60b71dfd4b672600e5005067927e206687102a5",
+      "nodes": 16,
+      "types": {
+        "voice": 1,
+        "episodic": 3,
+        "semantic": 12
+      },
+      "embedding_signature": {
+        "schema_version": 1,
+        "model": "Qwen/Qwen3-Embedding-0.6B",
+        "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+        "dimension": 1024,
+        "pooling": "last_non_padding_token",
+        "normalization": "l2",
+        "max_length": 8192,
+        "query_instruction": "Given a question about a video, retrieve relevant episodic or semantic memories that answer the question"
+      },
+      "face_clusters": [
+        -1
+      ],
+      "voice_segments": 5,
+      "voice_asr": [
+        "you know all the facts we have the accused at the scene of the crime we have footprints",
+        "tire tracks we have bullets strewn on the ground which bear his fingerprints",
+        "the broken bourbon bottle likewise with fingerprints and most of all we have a",
+        "beautiful young woman and her lover lying dead in each other's arms they had sinned",
+        "but was their crime so great as to merit a death sentence now while you think"
+      ],
+      "success_attempts": 1,
+      "ttft_model_s": [
+        5.581948046004982
+      ],
+      "tpot_s": [
+        0.04709922422194025
+      ],
+      "input_tokens": [
+        23580
+      ],
+      "output_tokens": [
+        429
+      ],
+      "monitoring_incomplete": false
+    }
+  ],
+  "formal_cache_reuse": false,
+  "initial_failed_load_session": "8eb4b7ef7ae04080a72ae4a41ae450ca; failed before generation; retained separately",
+  "source_32_policy": "All clip IDs have baseline first in rebench v3; LVBench source interval 960–990s passed real preflight",
+  "content_category_note": "voice ASR and face cluster counts retained; cluster labels are automatic, not ground-truth speaker/person annotations"
+}

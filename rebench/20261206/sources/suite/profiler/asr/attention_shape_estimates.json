@@ -1,0 +1,47 @@
+{
+  "forward_calls": {
+    "wav2vec2_alignment": 6,
+    "pyannote_segmentation": 2,
+    "pyannote_embedding": 3
+  },
+  "attention": {
+    "wav2vec2_alignment": {
+      "calls": 72,
+      "dense_shape_qk_av_flops": 15081431040,
+      "noncausal_qk_av_flops": 15081431040
+    }
+  },
+  "examples": {
+    "wav2vec2_alignment": {
+      "q": [
+        1,
+        12,
+        299,
+        64
+      ],
+      "k": [
+        1,
+        12,
+        299,
+        64
+      ],
+      "v": [
+        1,
+        12,
+        299,
+        64
+      ],
+      "causal": false,
+      "backend": "torch_sdpa",
+      "mask_shape": null,
+      "window_size": null,
+      "sequence_lengths_first_call": [
+        [
+          299,
+          299
+        ]
+      ]
+    }
+  },
+  "scope": "Theoretical QK and AV arithmetic from actual forward shapes. Softmax, masking, rotary, dropout and tile padding excluded. Explicit/window masks are flagged; dense count is an upper shape bound there, not an assertion of hardware-executed FLOPs."
+}

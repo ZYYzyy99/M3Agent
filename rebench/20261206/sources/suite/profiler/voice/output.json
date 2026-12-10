@@ -1,0 +1,8 @@
+{
+  "output_shape": [
+    192
+  ],
+  "source_file": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/runs/m3-rebench-20261206-lvbench/intermediate_outputs/clip_0_voices.json",
+  "source": "actual formal voice segment",
+  "dtype": "torch.float32"
+}

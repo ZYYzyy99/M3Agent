@@ -1,0 +1,2200 @@
+{
+  "utc": "2026-12-06T13:08:56.439830+00:00",
+  "root": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro",
+  "gpu": {
+    "exit_code": 0,
+    "stdout": "index, uuid, name, driver_version, memory.total [MiB], memory.used [MiB], utilization.gpu [%]\n0, GPU-e4296004-8716-2dca-8612-875d0cdf33c9, NVIDIA GeForce RTX 4090, 595.112.07, 24564 MiB, 15608 MiB, 95 %\n1, GPU-13493042-9061-84d1-d20d-27dbab70672c, NVIDIA GeForce RTX 4090, 595.112.07, 24564 MiB, 15562 MiB, 99 %\n2, GPU-d7ce969b-ef5d-46ee-0137-55f2412435cc, NVIDIA GeForce RTX 4090, 595.112.07, 24564 MiB, 22600 MiB, 100 %\n3, GPU-82cd5a7f-7a07-fd45-6081-1d6aa2191dab, NVIDIA GeForce RTX 4090, 595.112.07, 24564 MiB, 22600 MiB, 100 %\n",
+    "stderr": ""
+  },
+  "processes": {
+    "exit_code": 0,
+    "stdout": "    PID    PPID                  STARTED     ELAPSED COMMAND\n 935065  934892 Sun Dec  6 10:16:56 2026    10:52:00 /NVME3/qwen3/conda_envs/qwen3/bin/python /NVME3/qwen3/singlectadd_lab/training_runs/OSE_MainShort_drop_attribute_pair_01_20261206_021656_445918Z_ub-server3_s42/source/lab.py _execute --settings /NVME3/qwen3/singlectadd_lab/training_runs/OSE_MainShort_drop_attribute_pair_01_20261206_021656_445918Z_ub-server3_s42/execution_config.json --directory /NVME3/qwen3/singlectadd_lab/training_runs/OSE_MainShort_drop_attribute_pair_01_20261206_021656_445918Z_ub-server3_s42 --code-id 84b46e6f7049603a1313315c24fa20b6073872992c1a7aa357204cef36482381\n 935164  934964 Sun Dec  6 10:16:56 2026    10:52:00 /NVME3/qwen3/conda_envs/qwen3/bin/python /NVME3/qwen3/singlectadd_lab/training_runs/OSE_MainShort_drop_global_pair_01_20261206_021657_168404Z_ub-server3_s42/source/lab.py _execute --settings /NVME3/qwen3/singlectadd_lab/training_runs/OSE_MainShort_drop_global_pair_01_20261206_021657_168404Z_ub-server3_s42/execution_config.json --directory /NVME3/qwen3/singlectadd_lab/training_runs/OSE_MainShort_drop_global_pair_01_20261206_021657_168404Z_ub-server3_s42 --code-id 84b46e6f7049603a1313315c24fa20b6073872992c1a7aa357204cef36482381\n1106398 1105567 Sun Dec  6 11:53:41 2026    09:15:15 VLLM::EngineCore\n1106848 1106398 Sun Dec  6 11:53:47 2026    09:15:09 VLLM::Worker_TP0\n1106849 1106398 Sun Dec  6 11:53:47 2026    09:15:09 VLLM::Worker_TP1\n",
+    "stderr": ""
+  },
+  "git_status": {
+    "exit_code": 0,
+    "stdout": " M .gitignore\n M README.md\n M configs/processing_config.json\n M m3_agent/memorization_intermediate_outputs.py\n M m3_agent/memorization_memory_graphs.py\n M mmagent/__init__.py\n M mmagent/face_processing.py\n M mmagent/memory_processing.py\n M mmagent/memory_processing_qwen.py\n M mmagent/retrieve.py\n M mmagent/utils/__init__.py\n M mmagent/utils/chat_api.py\n M mmagent/utils/chat_qwen.py\n M mmagent/voice_processing.py\n?? DEPLOYMENT.md\n?? FULL_MOVIE_RUN.md\n?? LOCAL_MODELS_IMPLEMENTATION.md\n?? configs/.env.example\n?? configs/repro.json\n?? data/assessments/\n?? deployment/\n?? m3_repro/\n?? run.sh\n?? tests/\n",
+    "stderr": ""
+  },
+  "commit": {
+    "exit_code": 0,
+    "stdout": "0e3e41939bd8a0b66d756e7b7eb8d5fe9992da5c\n",
+    "stderr": ""
+  },
+  "cpu": {
+    "exit_code": 0,
+    "stdout": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           46 bits physical, 57 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  128\nOn-line CPU(s) list:                     0-127\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Xeon(R) Gold 6338N CPU @ 2.20GHz\nCPU family:                              6\nModel:                                   106\nThread(s) per core:                      2\nCore(s) per socket:                      32\nSocket(s):                               2\nStepping:                                6\nCPU max MHz:                             3500.0000\nCPU min MHz:                             800.0000\nBogoMIPS:                                4400.00\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l3 invpcid_single ssbd mba ibrs ibpb stibp ibrs_enhanced tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb intel_pt avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local split_lock_detect wbnoinvd dtherm ida arat pln pts avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg tme avx512_vpopcntdq la57 rdpid fsrm md_clear pconfig flush_l1d arch_capabilities\nVirtualization:                          VT-x\nL1d cache:                               3 MiB (64 instances)\nL1i cache:                               2 MiB (64 instances)\nL2 cache:                                80 MiB (64 instances)\nL3 cache:                                96 MiB (2 instances)\nNUMA node(s):                            2\nNUMA node0 CPU(s):                       0-31,64-95\nNUMA node1 CPU(s):                       32-63,96-127\nVulnerability Gather data sampling:      Mitigation; Microcode\nVulnerability Indirect target selection: Mitigation; Aligned branch/return thunks\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Mitigation; Clear CPU buffers; SMT vulnerable\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl and seccomp\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI SW loop, KVM SW loop\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected\n",
+    "stderr": ""
+  },
+  "memory": "MemTotal:       1056252508 kB\nMemFree:        890127764 kB\nMemAvailable:   1025244280 kB\nBuffers:         4005208 kB\nCached:         131757076 kB\nSwapCached:            0 kB\nActive:         108806592 kB\nInactive:       46722388 kB\nActive(anon):      10720 kB\nInactive(anon): 20124680 kB\nActive(file):   108795872 kB\nInactive(file): 26597708 kB\nUnevictable:       27864 kB\nMlocked:           27864 kB\nSwapTotal:       8388604 kB\nSwapFree:        8388604 kB\nDirty:               520 kB\nWriteback:             0 kB\nAnonPages:      19794212 kB\nMapped:          2687424 kB\nShmem:            359640 kB\nKReclaimable:    5603824 kB\nSlab:            6662356 kB\nSReclaimable:    5515968 kB\nSUnreclaim:      1146388 kB\nKernelStack:       75152 kB\nPageTables:       138436 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:    536514856 kB\nCommitted_AS:   114686104 kB\nVmallocTotal:   13743895347199 kB\nVmallocUsed:      663288 kB\nVmallocChunk:          0 kB\nPercpu:           179200 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:     47104 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:     4088064 kB\nDirectMap2M:    81334272 kB\nDirectMap1G:    989855744 kB\n",
+  "media": [
+    {
+      "video_id": "796",
+      "path": "/NVME2/liangh/datasets/zyy/Video-MME/videos/_eJsOYC8SVU.mp4",
+      "exists": true,
+      "expected_clips": 120,
+      "bytes": 432194690,
+      "sha256": "57bb13c656e63fe1015d3d4a136089e7eb5f14773dd55e0b56bda5fb7b55fd7b",
+      "ffprobe": {
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+            "profile": "Main",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "codec_tag": "0x31637661",
+            "width": 1280,
+            "height": 720,
+            "coded_width": 1280,
+            "coded_height": 720,
+            "has_b_frames": 1,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "16:9",
+            "pix_fmt": "yuv420p",
+            "level": 31,
+            "color_range": "tv",
+            "color_space": "bt709",
+            "color_transfer": "bt709",
+            "color_primaries": "bt709",
+            "chroma_location": "left",
+            "field_order": "progressive",
+            "refs": 1,
+            "is_avc": "true",
+            "nal_length_size": "4",
+            "id": "0x1",
+            "r_frame_rate": "24000/1001",
+            "avg_frame_rate": "24000/1001",
+            "time_base": "1/24000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 85906821,
+            "duration": "3579.450875",
+            "bit_rate": "834396",
+            "bits_per_raw_sample": "8",
+            "nb_frames": "85821",
+            "extradata_size": 42,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "creation_time": "2022-04-20T13:29:55.000000Z",
+              "language": "und",
+              "handler_name": "ISO Media file produced by Google Inc. Created on: 04/20/2022.",
+              "vendor_id": "[0][0][0][0]"
+            }
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "initial_padding": 0,
+            "id": "0x2",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/44100",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 157854720,
+            "duration": "3579.472109",
+            "bit_rate": "128001",
+            "nb_frames": "154155",
+            "extradata_size": 16,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "creation_time": "2022-04-20T13:29:55.000000Z",
+              "language": "eng",
+              "handler_name": "ISO Media file produced by Google Inc. Created on: 04/20/2022.",
+              "vendor_id": "[0][0][0][0]"
+            }
+          }
+        ],
+        "format": {
+          "filename": "/NVME2/liangh/datasets/zyy/Video-MME/videos/_eJsOYC8SVU.mp4",
+          "nb_streams": 2,
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "format_long_name": "QuickTime / MOV",
+          "start_time": "0.000000",
+          "duration": "3579.472109",
+          "size": "432194690",
+          "bit_rate": "965940",
+          "probe_score": 100,
+          "tags": {
+            "major_brand": "mp42",
+            "minor_version": "0",
+            "compatible_brands": "isommp42",
+            "creation_time": "2022-04-20T13:29:55.000000Z"
+          }
+        }
+      },
+      "actual_clips": 120
+    },
+    {
+      "video_id": "830",
+      "path": "/NVME2/liangh/datasets/zyy/Video-MME/videos/yG0W82PGAcQ.mp4",
+      "exists": true,
+      "expected_clips": 119,
+      "bytes": 294526355,
+      "sha256": "b051a9e75681284758e32fb5d2d3f7430dee718d10c4a4433f9afb666ba9bc16",
+      "ffprobe": {
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+            "profile": "Main",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "codec_tag": "0x31637661",
+            "width": 1280,
+            "height": 720,
+            "coded_width": 1280,
+            "coded_height": 720,
+            "has_b_frames": 1,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "16:9",
+            "pix_fmt": "yuv420p",
+            "level": 31,
+            "color_range": "tv",
+            "color_space": "bt709",
+            "color_transfer": "bt709",
+            "color_primaries": "bt709",
+            "chroma_location": "left",
+            "field_order": "progressive",
+            "refs": 1,
+            "is_avc": "true",
+            "nal_length_size": "4",
+            "id": "0x1",
+            "r_frame_rate": "25/1",
+            "avg_frame_rate": "25/1",
+            "time_base": "1/12800",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 45530112,
+            "duration": "3557.040000",
+            "bit_rate": "530658",
+            "bits_per_raw_sample": "8",
+            "nb_frames": "88926",
+            "extradata_size": 43,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "creation_time": "2023-09-12T19:52:34.000000Z",
+              "language": "und",
+              "handler_name": "ISO Media file produced by Google Inc. Created on: 09/12/2023.",
+              "vendor_id": "[0][0][0][0]"
+            }
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "initial_padding": 0,
+            "id": "0x2",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/44100",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 156865536,
+            "duration": "3557.041633",
+            "bit_rate": "127999",
+            "nb_frames": "153189",
+            "extradata_size": 16,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "creation_time": "2023-09-12T19:52:34.000000Z",
+              "language": "und",
+              "handler_name": "ISO Media file produced by Google Inc. Created on: 09/12/2023.",
+              "vendor_id": "[0][0][0][0]"
+            }
+          }
+        ],
+        "format": {
+          "filename": "/NVME2/liangh/datasets/zyy/Video-MME/videos/yG0W82PGAcQ.mp4",
+          "nb_streams": 2,
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "format_long_name": "QuickTime / MOV",
+          "start_time": "0.000000",
+          "duration": "3557.041633",
+          "size": "294526355",
+          "bit_rate": "662407",
+          "probe_score": 100,
+          "tags": {
+            "major_brand": "mp42",
+            "minor_version": "0",
+            "compatible_brands": "isommp42",
+            "creation_time": "2023-09-12T19:52:34.000000Z"
+          }
+        }
+      },
+      "actual_clips": 119
+    },
+    {
+      "video_id": "lvbench",
+      "path": "/NVME2/liangh/datasets/zyy/LVBench/videos/vHlSoxg8WHo.mp4",
+      "exists": true,
+      "expected_clips": 110,
+      "bytes": 258467972,
+      "sha256": "b15798a24464f8ca181b647883db7b687d9100976ff36f0c44ee073f36d62c7a",
+      "ffprobe": {
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+            "profile": "Main",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "codec_tag": "0x31637661",
+            "width": 1280,
+            "height": 720,
+            "coded_width": 1280,
+            "coded_height": 720,
+            "has_b_frames": 1,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "16:9",
+            "pix_fmt": "yuv420p",
+            "level": 31,
+            "color_range": "tv",
+            "color_space": "bt709",
+            "color_transfer": "bt709",
+            "color_primaries": "bt709",
+            "chroma_location": "left",
+            "field_order": "progressive",
+            "refs": 1,
+            "is_avc": "true",
+            "nal_length_size": "4",
+            "id": "0x1",
+            "r_frame_rate": "30000/1001",
+            "avg_frame_rate": "30000/1001",
+            "time_base": "1/30000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 98777679,
+            "duration": "3292.589300",
+            "bit_rate": "491814",
+            "bits_per_raw_sample": "8",
+            "nb_frames": "98679",
+            "extradata_size": 42,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "language": "und",
+              "handler_name": "ISO Media file produced by Google Inc.",
+              "vendor_id": "[0][0][0][0]"
+            }
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "initial_padding": 0,
+            "id": "0x2",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/44100",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 145205248,
+            "duration": "3292.636009",
+            "bit_rate": "128000",
+            "nb_frames": "141802",
+            "extradata_size": 16,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "language": "eng",
+              "handler_name": "ISO Media file produced by Google Inc.",
+              "vendor_id": "[0][0][0][0]"
+            }
+          }
+        ],
+        "format": {
+          "filename": "/NVME2/liangh/datasets/zyy/LVBench/videos/vHlSoxg8WHo.mp4",
+          "nb_streams": 2,
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "format_long_name": "QuickTime / MOV",
+          "start_time": "0.000000",
+          "duration": "3292.636009",
+          "size": "258467972",
+          "bit_rate": "627990",
+          "probe_score": 100,
+          "tags": {
+            "major_brand": "isom",
+            "minor_version": "512",
+            "compatible_brands": "isomiso2avc1mp41",
+            "encoder": "Lavf62.12.100"
+          }
+        }
+      },
+      "actual_clips": 110
+    },
+    {
+      "video_id": "shawshank",
+      "path": "/NVME2/liangh/datasets/zyy/m3-agent/shawshank-1994/The.Shawshank.Redemption.1994.REMASTERED.720p.BluRay.H264.AAC-RARBG.mp4",
+      "exists": true,
+      "expected_clips": 286,
+      "bytes": 1850201612,
+      "sha256": "ac71a3a58e2ee538f5340809a6f603645a31f39374d21e887aced8e0a4987537",
+      "ffprobe": {
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+            "profile": "High",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "codec_tag": "0x31637661",
+            "width": 1280,
+            "height": 692,
+            "coded_width": 1280,
+            "coded_height": 692,
+            "has_b_frames": 2,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "320:173",
+            "pix_fmt": "yuv420p",
+            "level": 41,
+            "chroma_location": "left",
+            "field_order": "progressive",
+            "refs": 1,
+            "is_avc": "true",
+            "nal_length_size": "4",
+            "id": "0x1",
+            "r_frame_rate": "2997/125",
+            "avg_frame_rate": "2997/125",
+            "time_base": "1/11988",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 102528000,
+            "duration": "8552.552553",
+            "bit_rate": "1499722",
+            "bits_per_raw_sample": "8",
+            "nb_frames": "205056",
+            "extradata_size": 46,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "creation_time": "2021-12-13T16:29:54.000000Z",
+              "language": "und",
+              "handler_name": "L-SMASH Video Media Handler",
+              "vendor_id": "[0][0][0][0]"
+            }
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 6,
+            "channel_layout": "5.1",
+            "bits_per_sample": 0,
+            "initial_padding": 0,
+            "id": "0x2",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 410522112,
+            "duration": "8552.544000",
+            "bit_rate": "224000",
+            "nb_frames": "400903",
+            "extradata_size": 2,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "creation_time": "2021-12-13T16:29:54.000000Z",
+              "language": "eng",
+              "handler_name": "SoundHandler",
+              "vendor_id": "[0][0][0][0]"
+            }
+          }
+        ],
+        "format": {
+          "filename": "/NVME2/liangh/datasets/zyy/m3-agent/shawshank-1994/The.Shawshank.Redemption.1994.REMASTERED.720p.BluRay.H264.AAC-RARBG.mp4",
+          "nb_streams": 2,
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "format_long_name": "QuickTime / MOV",
+          "start_time": "0.000000",
+          "duration": "8552.552553",
+          "size": "1850201612",
+          "bit_rate": "1730666",
+          "probe_score": 100,
+          "tags": {
+            "major_brand": "isom",
+            "minor_version": "512",
+            "compatible_brands": "isomiso2avc1mp41",
+            "creation_time": "2021-12-13T16:29:54.000000Z",
+            "title": "The.Shawshank.Redemption.1994.REMASTERED.720p.BluRay.H264.AAC-RARBG",
+            "encoder": "Lavf58.20.100",
+            "comment": "The.Shawshank.Redemption.1994.REMASTERED.720p.BluRay.H264.AAC-RARBG"
+          }
+        }
+      },
+      "actual_clips": 286
+    }
+  ],
+  "instructions": {},
+  "files": {
+    "m3_repro/asr_speakers.py": {
+      "sha256": "8dad4f6c5154b1d7ae1b3494f881f59676682f37de14a82cbbe2eafdf71e9d2d",
+      "bytes": 4127
+    },
+    "m3_repro/asr.py": {
+      "sha256": "067c98043ae2761097c719f049e58593994102d1a51e8eff679413f5154c4fa7",
+      "bytes": 13410
+    },
+    "m3_repro/clients.py": {
+      "sha256": "b12986bc30b31c7352be7bdd20942e952e692d5e6da381528904c58d6bb6bf8b",
+      "bytes": 5463
+    },
+    "m3_repro/cli.py": {
+      "sha256": "60b1bd5daadbb98254c509ea4d95d1f2fa49409eec74b15106990cbd463ab265",
+      "bytes": 15723
+    },
+    "m3_repro/metrics.py": {
+      "sha256": "5f42d65c5ac89f2f4eaa743c5af86ff1294d4a1871b77220dab75bb8896bebe3",
+      "bytes": 925
+    },
+    "m3_repro/reservation.py": {
+      "sha256": "c201b8666880d48e9c4a365c82e60ceda90c4fdbe65047bbb05961643a4b1ffd",
+      "bytes": 3795
+    },
+    "m3_repro/local_rpc.py": {
+      "sha256": "0361e6dc466b5bdd2c35d1feb66542de4427364063290a9ffc58c15e9b02f76e",
+      "bytes": 3383
+    },
+    "m3_repro/embeddings.py": {
+      "sha256": "9d1d8c343757a99528b3c1c8058b04c03d6f5260a02bf49132c1ff153db6b9b8",
+      "bytes": 4506
+    },
+    "m3_repro/generation_memory.py": {
+      "sha256": "204d727f8bd6bbf1e35a697ed55236e1a326fca1ce0f7bfc3833e603ff58016f",
+      "bytes": 1150
+    },
+    "m3_repro/embedding_worker.py": {
+      "sha256": "0333ea15990001ac7ed50250c37f9576945e6d68bbd583bdfa62c6946fdcd4f9",
+      "bytes": 2246
+    },
+    "m3_repro/schema.py": {
+      "sha256": "5efb0796d419583c513e8f6fc3e1238902dcb019be893182bb6828a242392135",
+      "bytes": 719
+    },
+    "m3_repro/asr_boundaries.py": {
+      "sha256": "0effbb64d459883ffd5145aef3ee7b1346088fa54e73680a9a7089d18a473419",
+      "bytes": 3246
+    },
+    "m3_repro/checkpoints.py": {
+      "sha256": "427c536a2ca33d182abfae69bb80af9aa46ad7dd42f00505325cf77dd920359c",
+      "bytes": 4072
+    },
+    "m3_repro/__init__.py": {
+      "sha256": "e5267e86232d166b906e647b571e792ac53e097ad78fc9cfa8d4bbdf1ae34a15",
+      "bytes": 64
+    },
+    "m3_repro/control.py": {
+      "sha256": "0d76b409f213cc0c3da7dcb4e5f900a474a9aaf2db42fe4dc2bda7ecfdff9586",
+      "bytes": 4883
+    },
+    "m3_repro/whisper_worker.py": {
+      "sha256": "272a35065e85979ad7ad0444e3fb3b6d5b1680e85a52d769cd704531c4b1b100",
+      "bytes": 6558
+    },
+    "m3_repro/config.py": {
+      "sha256": "9b2e3e3f35a860c844c81139378ff4c682b907411ee620f5d287a6080309c3b3",
+      "bytes": 3587
+    },
+    "mmagent/voice_processing.py": {
+      "sha256": "6156d11d335309dec8baf530c743378d6ee72324e7efdca06be6a04398acba85",
+      "bytes": 8166
+    },
+    "mmagent/memory_processing.py": {
+      "sha256": "db74d3f96b4a3de0c68e8d8feb73fe9cf0f617f0924e124bf8334e038c83e7b4",
+      "bytes": 10834
+    },
+    "mmagent/retrieve.py": {
+      "sha256": "aa0c74f34bdfc58a1885f3dba6be6ce400906ab0058e7b116530925ace447d30",
+      "bytes": 18590
+    },
+    "mmagent/prompts.py": {
+      "sha256": "e9967c958b67481e5e0635dcaf3f16df52e1ead8d7433e32417f2c1932a93740",
+      "bytes": 79777
+    },
+    "mmagent/memory_processing_qwen.py": {
+      "sha256": "b77ee6622d3283278ce83dfa560b1081105af79076826e8a0b5008b10e1cfb06",
+      "bytes": 9583
+    },
+    "mmagent/videograph.py": {
+      "sha256": "ce289bbb8b066b9fa64a9982ad5565854c334713628006039be295d4f8520a81",
+      "bytes": 40463
+    },
+    "mmagent/__init__.py": {
+      "sha256": "3545acd863f9cad429f5896b95c27902a3895441525fc6ba5bce42e4a6979423",
+      "bytes": 1042
+    },
+    "mmagent/face_processing.py": {
+      "sha256": "3d6ebd7684e3daf35ff76253dbfa4e78138956c2a2a568be9d23db9be6367122",
+      "bytes": 9736
+    },
+    "mmagent/utils/chat_qwen.py": {
+      "sha256": "e70326e86746db3d6b2b643f74b9f41fbe76151208677736191408ecde5261a4",
+      "bytes": 7521
+    },
+    "mmagent/utils/general.py": {
+      "sha256": "e132a929bebdc633ad7801c4fc241298be1bb9274e6d3b988501a5a68a2a7685",
+      "bytes": 13517
+    },
+    "mmagent/utils/chat_api.py": {
+      "sha256": "c34a229a2fca9eaf1ea0a4e6e4b66e0ea9451e30569742fd4b1c8340a366e6b2",
+      "bytes": 5445
+    },
+    "mmagent/utils/video_processing.py": {
+      "sha256": "fe70b386843c593992e437b11a34d7da5ed6ffa884bdccb6e7965114e7444dbf",
+      "bytes": 8602
+    },
+    "mmagent/utils/__init__.py": {
+      "sha256": "d3c3e5ba4b3f38c88664b058ab00665a7d5c15fafda0bf6c04121ff0dd10c729",
+      "bytes": 988
+    },
+    "mmagent/utils/video_verification.py": {
+      "sha256": "1eb9c2c45d6e4bfcc47f2029d7ea2d78dc8fa9d6d1bfd7672acee256fa1fb58f",
+      "bytes": 2903
+    },
+    "mmagent/src/face_clustering.py": {
+      "sha256": "0501546630ccf00217ae1570609e3939b1f90b1c8985d031c0f49df1c501979b",
+      "bytes": 2684
+    },
+    "mmagent/src/face_extraction.py": {
+      "sha256": "aa8f834621a1e72f95bf28c2e46dc88f501420d032ac2a69fe7eb4732f58c099",
+      "bytes": 3273
+    },
+    "m3_agent/memorization_memory_graphs.py": {
+      "sha256": "4eea18b468213c063658ae0208a9e3affeb9aca910be8aae37ede8ee3782781d",
+      "bytes": 6147
+    },
+    "m3_agent/memorization_intermediate_outputs.py": {
+      "sha256": "e594df4d81366239ffdef729310c3822f6bfe4a90631c5cc2a1ccd78d2dad8b7",
+      "bytes": 4095
+    },
+    "m3_agent/control.py": {
+      "sha256": "b8cd5884b1617ba64724367aebdc3e77b9cb3f8676006b37a94508d20a6ce03f",
+      "bytes": 9147
+    },
+    "deployment/prepare_driver_compat.py": {
+      "sha256": "a79cae7f284ff39af3ac39b1cc7e7d5602efcc124f3f1daaf44737dda746e903",
+      "bytes": 1694
+    },
+    "deployment/metrics_specification_830.md": {
+      "sha256": "5289155c26c09e379cbfbd79e5084b472ff334c60cc0f781081d33062ac9330b",
+      "bytes": 10546
+    },
+    "deployment/run-local-model-finalization.py": {
+      "sha256": "2b5774113c38a0d77c6e562eca6d100949ed4b20bd680e98c17c111cbac4aa05",
+      "bytes": 498
+    },
+    "deployment/inspect_clip258.py": {
+      "sha256": "ea3f784e9c489bc24626213d359be078a6fab080577a01f77ff295a311bac250",
+      "bytes": 270
+    },
+    "deployment/resume_when_idle.py": {
+      "sha256": "f8e96a596319e2c3bb4b201993476beafd81083301fa20e6f446d967789e36cb",
+      "bytes": 5292
+    },
+    "deployment/run_full_movie.py": {
+      "sha256": "394da23d3dd4a0681cb55eb9c830b9f08e2ee8b7141d671ff56d16e464c00543",
+      "bytes": 15486
+    },
+    "deployment/watch_progress.py": {
+      "sha256": "6762dd2d55fe0ba16beb8b0f276b2a2ba943035f5e4e8d2092649ab70e361b2e",
+      "bytes": 430
+    },
+    "deployment/download_weights_ranged.py": {
+      "sha256": "886db39b93efca8a91f1e91590cc77340dc141c89ae20b47e56b5d90a5a5b3a5",
+      "bytes": 6049
+    },
+    "deployment/final_repair_report.py": {
+      "sha256": "813797e1350673c2b6d76e7b35d495f59e4b7295cc77eacebd1a4b63cc4e886a",
+      "bytes": 1949
+    },
+    "deployment/inspect_clip12.py": {
+      "sha256": "12dd26af6a2362104c4f0d95dcc7a75132b4bf49166e54b247c70786ddc5cbaf",
+      "bytes": 796
+    },
+    "deployment/instrument_copy.py": {
+      "sha256": "23d2876e6a4e8789ffc27798a9d8c08e0172a27f37c01fcbf4654dc55df6e73e",
+      "bytes": 1304
+    },
+    "deployment/locate_driver_package.py": {
+      "sha256": "23b5b942357500ffd71aa6f28b48be122ab415a6d630e0e5bf309b72817bb322",
+      "bytes": 647
+    },
+    "deployment/locate_driver_snapshot.py": {
+      "sha256": "17eb75ee56c6d147f970a8eb92730c820083943cf71fedfb7add7fa56fd192c6",
+      "bytes": 833
+    },
+    "deployment/run_diagnosis.py": {
+      "sha256": "8671b636fb7eab2949ed692ecd8db7e939463b064e1133962c4b6f055196f0f2",
+      "bytes": 470
+    },
+    "deployment/validate_asr_repair.py": {
+      "sha256": "117cc38046a1616c007373b29aca1dcce68f3fbc81dede11e4f224232140c82c",
+      "bytes": 1508
+    },
+    "deployment/inspect_clip20.py": {
+      "sha256": "a45558fe72422951d4febd67550e63dc4d2f044ad05ce92801c621b495c73d86",
+      "bytes": 543
+    },
+    "deployment/assemble_detailed_report.py": {
+      "sha256": "0ed6ee18b028756cc93a93d1f3f593663aee32cdf2b861980a5f0ccb999e4127",
+      "bytes": 13234
+    },
+    "deployment/run_lvbench_maury.before-repetition-recovery.py": {
+      "sha256": "692c318ec5654d4216e0dbf616d5ac9a8da419487e67f66a3a16b96179da6901",
+      "bytes": 27898
+    },
+    "deployment/download_830.py": {
+      "sha256": "77d183cf15f0543a4ca15b208c37999c98fc1eeb58f72c002c67227f867a226b",
+      "bytes": 3264
+    },
+    "deployment/指标记录方案.md": {
+      "sha256": "5289155c26c09e379cbfbd79e5084b472ff334c60cc0f781081d33062ac9330b",
+      "bytes": 10546
+    },
+    "deployment/check_clip258_vad.py": {
+      "sha256": "a722b207b41b25103ad007c7d399ab896038e1373f42155619b6565bea8207e0",
+      "bytes": 687
+    },
+    "deployment/finalize_deployment.py": {
+      "sha256": "b55f73b858bf98823c8e19ed6afe40c207490bafddb6e9889a59bea27c4afd35",
+      "bytes": 4378
+    },
+    "deployment/resume_generation_repair.py": {
+      "sha256": "b8e6958de4206d563dd27fbbda5e310978e0bb4d5611e48e147ab39c1e7b1625",
+      "bytes": 1453
+    },
+    "deployment/refresh_repair_record.py": {
+      "sha256": "5ab3ab14478e24f258831011721eeb475a77b3aad4f2b861724f34d03e065f5f",
+      "bytes": 659
+    },
+    "deployment/finalize_patch.py": {
+      "sha256": "5ecaa5de028dcd9dfd08ea18d43adbb57c623927f9388bc96325b3d49c4e86cd",
+      "bytes": 889
+    },
+    "deployment/run_lvbench_maury.py": {
+      "sha256": "8490b4c9eb6ec699647033df98fc87fddc08ed75131da29b17bca5c43ee031a8",
+      "bytes": 27622
+    },
+    "deployment/verify_completed_movie.py": {
+      "sha256": "5761b5ce1e671846817dbfd59b11b7da996f710d93f4a8d2b66dfb729ec44b2b",
+      "bytes": 3771
+    },
+    "deployment/assess_shawshank_nomemory.py": {
+      "sha256": "b27186f94451c70a771611ae1fdfd65adee451261557f9fc209c39683b258e51",
+      "bytes": 7768
+    },
+    "deployment/hold_gpus.py": {
+      "sha256": "fd226e59cab915f53f6e573fa36afdbf1f07af0f6a260ee3a3673657ebee0d05",
+      "bytes": 3291
+    },
+    "deployment/resume_speaker_repair.py": {
+      "sha256": "99c4558eb1d11b74c51b27d3aff6612a33c92064f693957b8e59c4211c7e8e21",
+      "bytes": 1083
+    },
+    "deployment/record_driver_repair.py": {
+      "sha256": "a0506db755ba307897795627f34f696f72ec5bca6e30894a24115aefec5aa854",
+      "bytes": 1849
+    },
+    "deployment/start_supervisor.py": {
+      "sha256": "e95ad335c82b9cd171b209681dd648f7eb571f4af110aafc50e535d180e07704",
+      "bytes": 660
+    },
+    "deployment/validate_asr_gpu.py": {
+      "sha256": "8a543e95c4b6c265fb20ec62158fe06cc1d2b698f82d9051c569efe384ad1b50",
+      "bytes": 1194
+    },
+    "deployment/run_video_smoke.py": {
+      "sha256": "beeea76326d4b63f93653ea5545ef12bfd1579930760c07998f864039faed9f8",
+      "bytes": 4289
+    },
+    "deployment/resume_empty_repair.py": {
+      "sha256": "15abb433037b4530c5b42355582a111d59ca5a943ccd5909f2f54763f95ea7ca",
+      "bytes": 1465
+    },
+    "deployment/policy-update.md": {
+      "sha256": "a24984b9a51a78b93b7e1f96036332a2d46c8ca22fa020d0e7fa32f21a7b090b",
+      "bytes": 528
+    },
+    "deployment/run_lvbench_maury.before-output-diagnostics.py": {
+      "sha256": "ea592f84a69268db49fdab95511697006131c406d239c931bc62a142ded013ae",
+      "bytes": 27061
+    },
+    "deployment/apply_copy_patch.py": {
+      "sha256": "18c097c7d1b8ef4987adfdeb9ec5c4006a36f7e807b251c9e5da29cf20ab0b5b",
+      "bytes": 13273
+    },
+    "deployment/clean_documentation.py": {
+      "sha256": "68beef28e2565e5c4bcf38302ec8c19b6e4798d89a08fe1eb84b4278369fbdf4",
+      "bytes": 2183
+    },
+    "deployment/memory_repetition_guard.py": {
+      "sha256": "0e5d9240968cc9e7f09f6ee2472180652e2c39207f8883e62062dd5257d8d2b1",
+      "bytes": 7524
+    },
+    "deployment/download_models.py": {
+      "sha256": "d6056aa1a2e8e71533dd266b81a5419ea2e3aa05d6b67b68f79eb19ae32637d5",
+      "bytes": 5605
+    },
+    "deployment/validate_speaker_gap.py": {
+      "sha256": "956734c277ddc5843004919db7b83d89c41bef5867e0497e9f79873158e1f113",
+      "bytes": 1125
+    },
+    "deployment/check_after_four_hours.py": {
+      "sha256": "c8c654d817f066ffd857c229af1edf30190d3ef7a8ba3104db3e525310645dd8",
+      "bytes": 3014
+    },
+    "deployment/validate_830.py": {
+      "sha256": "b5bf901be9cca228ce969f81a2dca07e23d72c1553067eedf7b06f0fa8e6db3f",
+      "bytes": 3166
+    },
+    "deployment/diagnose_driver.py": {
+      "sha256": "e3d151f2eef94b0ece38b2f9ff87152a08a0eb285c511ea15205800991cc421d",
+      "bytes": 702
+    },
+    "deployment/record_short_voice_repair.py": {
+      "sha256": "9423ca58ed673a3c3bc4dc3157bf40b256963890650639c3b903ed9fd49368ab",
+      "bytes": 1184
+    },
+    "deployment/monitor_resources.py": {
+      "sha256": "6ae11cfa3ede227941d39b59066338e0263f21044c13a1758b8f85cfd75a455a",
+      "bytes": 1479
+    },
+    "deployment/write_repair_report.py": {
+      "sha256": "34f2db4bfe9ab162e7270802b21f4753440152004d98944073b3c2d87fab5534",
+      "bytes": 2025
+    },
+    "deployment/verify_local_stack.py": {
+      "sha256": "a68a92f335f7963fce516c0ddc6ad273f4cb8e22764c8f288a8fad6bbcfc8a93",
+      "bytes": 2120
+    },
+    "deployment/arm_four_hour_check.py": {
+      "sha256": "32a5ee9e155027f09174041b8b389ae97665e1bfbe00529c8c1fbd7accf3332e",
+      "bytes": 1194
+    },
+    "deployment/status_compact.py": {
+      "sha256": "2506addb1eedc74ff58d4306794bc318a4a8fc603600c8ba39039242acf0b28a",
+      "bytes": 1093
+    },
+    "deployment/control_videomme_796.py": {
+      "sha256": "1213dbf0ae41caabbf1cd1dd44316423b608c88d0edd68fe9c07d78af371c0fc",
+      "bytes": 6270
+    },
+    "deployment/finalize_local_models.py": {
+      "sha256": "fa13a3079061376c3321858fb797bc6b0e88a1b6653427e7c2c46ed68a53496f",
+      "bytes": 7588
+    },
+    "deployment/check_structure.py": {
+      "sha256": "76d874b0103b14b091a46ed15018a914794600f83d234f73c71b60b593e67d53",
+      "bytes": 1860
+    },
+    "deployment/install_nltk_assets.py": {
+      "sha256": "2cf951ebf983f4365bc8a34b257806d35014d252ee8a9d731811637d11d983c3",
+      "bytes": 2029
+    },
+    "deployment/download_local_models.py": {
+      "sha256": "78a756b911a74bf031c8659b444c9f8b7f847a3094243b05d76100a639ed0e81",
+      "bytes": 7328
+    },
+    "deployment/verify_final_830.py": {
+      "sha256": "94fbc801dc6df6f702e3690fe5c3a507dc812980b5097f3a2f467b2c1875ef79",
+      "bytes": 2437
+    },
+    "deployment/memory_repetition_guard.before-output-only-ngram.py": {
+      "sha256": "daba00cc38c844308100921e0814887c2c7ab8d3e71291af31577e5326d359ed",
+      "bytes": 6642
+    },
+    "deployment/run_videomme_796.py": {
+      "sha256": "fb48140aea694366d76f6a1d261624ba06b1a535a319943bace167e131d5de57",
+      "bytes": 14750
+    },
+    "deployment/update_policy_report.py": {
+      "sha256": "caf566bc7525bc2a86184ec6a48b25779ca5cadf7d0b42fdb63390c6eba3ba2d",
+      "bytes": 1245
+    },
+    "deployment/validate_empty_fallback.py": {
+      "sha256": "2dc991256816d34b5d3b8e165b0da5dc96e490dbcc645ae387336ef40f14e469",
+      "bytes": 1134
+    },
+    "deployment/verify_driver_handoff.py": {
+      "sha256": "f0c496f08eb779030abc9e6127b0de386e51921f4cf0f149bc4c6ef58a06a08e",
+      "bytes": 593
+    },
+    "deployment/run_830.py": {
+      "sha256": "9aa811d517cc4571fe7d57f9ef3cb008553562cb31c61467f0b7c5fa1ed39bc6",
+      "bytes": 27099
+    },
+    "deployment/inspect_frames_830.py": {
+      "sha256": "5a6483be5737174171d5309f2cddda3971b8e4244c7a72d465b3412eb90ea75a",
+      "bytes": 686
+    },
+    "deployment/write_full_movie_report.py": {
+      "sha256": "a2c11e8fd121a73fa3105e14eb02d92ba805079b5f73c4900522311b46449e95",
+      "bytes": 2677
+    },
+    "deployment/restart_queue.py": {
+      "sha256": "e8015916953d3f356a06140390898da97abeb4ce214bd5725abcff969f014c5a",
+      "bytes": 911
+    },
+    "deployment/assess_shawshank.py": {
+      "sha256": "b54d8b7ede8f58fc614bbfd3ae771f335090c3361a52265755dcce08f127fc2d",
+      "bytes": 16856
+    },
+    "deployment/diagnose_clip5_cpu.py": {
+      "sha256": "a29ffee1378c5afadc1d8c8d1f9de416ab30ea122f2a95c2f6668bc6b8a55ea4",
+      "bytes": 635
+    },
+    "deployment/watch_830.py": {
+      "sha256": "560ce18f4f791a8442479b2f286766571d27ad102b5031341985f7caafad9524",
+      "bytes": 1662
+    },
+    "deployment/watch_m3_compact.py": {
+      "sha256": "d715b70b05c672b3f9d1dbf395dba27c6a3ffc2d53a67327459266eb0f084ca7",
+      "bytes": 1042
+    },
+    "deployment/supervise_m3.py": {
+      "sha256": "74a3fd4be5bf86454a67c121b9b88d1867c6e1d99581bffd4572328bb6c466d9",
+      "bytes": 2406
+    },
+    "deployment/videomme830_tools/pyarrow/util.py": {
+      "sha256": "75355a0e4b499d93778aa766c30f37ed32bf4f8ea392a964a505c4d4cf6ee606",
+      "bytes": 9267
+    },
+    "deployment/videomme830_tools/pyarrow/dataset.py": {
+      "sha256": "4b78383bd1bd2218d6072afbb59e6af07c0c0b7e489e806680ab225f66860987",
+      "bytes": 40507
+    },
+    "deployment/videomme830_tools/pyarrow/json.py": {
+      "sha256": "24c1170798cd669f8339898606bcecd91b703822dd28245adc4e6451f1f409e8",
+      "bytes": 869
+    },
+    "deployment/videomme830_tools/pyarrow/flight.py": {
+      "sha256": "1cb074e00d12677e4c649ba63c8b81bb92367697ad8c473e08630476341e4114",
+      "bytes": 2177
+    },
+    "deployment/videomme830_tools/pyarrow/_compute_docstrings.py": {
+      "sha256": "bdf73a625b078ea22d04c22f860b2f2a398bd7c524e83a6a4ef1c0c36744fa00",
+      "bytes": 7989
+    },
+    "deployment/videomme830_tools/pyarrow/substrait.py": {
+      "sha256": "c8e32009bf80e575bdb760ca82eb51c9d0c7a45bd092234daba648bb4848501f",
+      "bytes": 1230
+    },
+    "deployment/videomme830_tools/pyarrow/benchmark.py": {
+      "sha256": "93d677c90ca8a23a58cf895303a0e409fa93e9f3c6dcdd9f26db072a3a5b605a",
+      "bytes": 856
+    },
+    "deployment/videomme830_tools/pyarrow/fs.py": {
+      "sha256": "a8bee55eed9049b0f725b3b02444307fae366393677b9eada56e6743c3bdb790",
+      "bytes": 14972
+    },
+    "deployment/videomme830_tools/pyarrow/cffi.py": {
+      "sha256": "84472b3c7f4a786e8d112dd90a949b3956213a00ceb8107fd8b80c32e720c3ef",
+      "bytes": 2396
+    },
+    "deployment/videomme830_tools/pyarrow/types.py": {
+      "sha256": "77bf5c9a0af6303cfbf54432e8286829fe0c49c282b43bed38154621b575eb8e",
+      "bytes": 9734
+    },
+    "deployment/videomme830_tools/pyarrow/orc.py": {
+      "sha256": "c83a77bc3e2039d3ac3819972857b6e0aab7c4edc50c17c8387becbf341490a6",
+      "bytes": 12602
+    },
+    "deployment/videomme830_tools/pyarrow/ipc.py": {
+      "sha256": "b2c89c9f5c768d166dda6d67419e2c07bd2c6b5141dddf0fa2a88e9d63beb738",
+      "bytes": 9603
+    },
+    "deployment/videomme830_tools/pyarrow/jvm.py": {
+      "sha256": "fdcc9e9fa062f9c054960f8e01bfd14c6ea78f65b9ee432b4751ee01655c110b",
+      "bytes": 9577
+    },
+    "deployment/videomme830_tools/pyarrow/_generated_version.py": {
+      "sha256": "73b0214d71c60cf5de583b31e010ce5db688b2734cb6ba9347eee8accbd53ade",
+      "bytes": 522
+    },
+    "deployment/videomme830_tools/pyarrow/cuda.py": {
+      "sha256": "8fefbc1dc0409b921bfa46e12b877633a4954260d692beccb797e7c14d8bcdd4",
+      "bytes": 1087
+    },
+    "deployment/videomme830_tools/pyarrow/pandas_compat.py": {
+      "sha256": "3d8b3b09e5e14183e55c3429ec11516ba082f835a6b6a8e3984ebac300d3bcca",
+      "bytes": 46184
+    },
+    "deployment/videomme830_tools/pyarrow/acero.py": {
+      "sha256": "caeb3a91502d7d856849e9df3d93c78267849a76b249be5408cd6554c9331753",
+      "bytes": 15743
+    },
+    "deployment/videomme830_tools/pyarrow/conftest.py": {
+      "sha256": "f5635028f38a666e0d3b2be74131d371998f2a892a631809444af153070710da",
+      "bytes": 10025
+    },
+    "deployment/videomme830_tools/pyarrow/feather.py": {
+      "sha256": "85f58de6ba0409e1ba16dd96a0e4e4f12e73b3c84aec339151e1a7c205b9c9b5",
+      "bytes": 11231
+    },
+    "deployment/videomme830_tools/pyarrow/__init__.py": {
+      "sha256": "04ef85e330eb3cda057b5f4f8e9c06891536bf06d7b26341d392153ecaa861e2",
+      "bytes": 19173
+    },
+    "deployment/videomme830_tools/pyarrow/csv.py": {
+      "sha256": "4bab66df506b6bd1cf7fd22c63004b96d6412ccbcdcf2a567de08bc92b2399db",
+      "bytes": 974
+    },
+    "deployment/videomme830_tools/pyarrow/compute.py": {
+      "sha256": "a6ae9e92943d79be56725f097fc8b5c16bf47965d362f8cd0653029b07de7df6",
+      "bytes": 24952
+    },
+    "deployment/videomme830_tools/pyarrow/tests/util.py": {
+      "sha256": "af1eb332e524cead5335311d768e4b25285cb5be1ac791a9cb1d2bb89227e156",
+      "bytes": 13197
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_cuda.py": {
+      "sha256": "7cb84acf3b35d792001f486c5b448b6e4dc5dec594349d210436a7c1cbf2c6db",
+      "bytes": 36219
+    },
+    "deployment/videomme830_tools/pyarrow/tests/arrow_39313.py": {
+      "sha256": "d29c818b1a17dfc7e57533ced55c2c862fc7d170400abcfc7ac6282f8a3bd4a2",
+      "bytes": 1431
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_pandas.py": {
+      "sha256": "00930aa6143d87648c365e3d316be9fd46aebd1981444921e921e6d116d51aad",
+      "bytes": 198625
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_device.py": {
+      "sha256": "a9ef568b0a3e5d56b3b7da5dc72a90254cfa7cd4748d3b3d0878b26a8a69340e",
+      "bytes": 2550
+    },
+    "deployment/videomme830_tools/pyarrow/tests/arrow_7980.py": {
+      "sha256": "b5929bfed44b7f11daa2c0e4f58bb618b12c26331aaee5c3e422a16caffa1eaf",
+      "bytes": 1094
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_strategies.py": {
+      "sha256": "f522fc2352418c3f96d92998c85ca013acd6873762d9622bf1657fd9a94f8c1e",
+      "bytes": 2160
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_flight.py": {
+      "sha256": "a550d27d41667010e8d0284edd7e6b1f6e64d2592d7f18f2fea0060e1aff21da",
+      "bytes": 103657
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_schema.py": {
+      "sha256": "c7931256dea43a1bd23d30883081554e6dbb2e9eb39c9e1e9a4f4be738aa2707",
+      "bytes": 23347
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_adhoc_memory_leak.py": {
+      "sha256": "3e7e0f7086ce051b5226ecfd02bfe872e6dca3440e319f9e004f41b3b5a9e260",
+      "bytes": 1453
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_builder.py": {
+      "sha256": "ccd11cb252f0c9be34a186c6ee522741c23cd501cc2833b38b5ced870d497bb7",
+      "bytes": 2803
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_gdb.py": {
+      "sha256": "9a2adc19f2bb1f73d0827e1d5587c35186c2d370b3b805ea196e283a677eb99c",
+      "bytes": 45052
+    },
+    "deployment/videomme830_tools/pyarrow/tests/pandas_threaded_import.py": {
+      "sha256": "6ffb9b2ebe5d8f8756261b7de79daa7374b762dddf41081a507eb6d3ca19bc78",
+      "bytes": 1429
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_cpp_internals.py": {
+      "sha256": "48d459268f458b9687b7bb18bede76f74217bc069ec2292a1cdbb3518643eec7",
+      "bytes": 1923
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_io.py": {
+      "sha256": "fd0d53169ade3613af5b5f53c35e01aa95c5bbdf4176d8cff5a1e49d98745825",
+      "bytes": 64458
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_jvm.py": {
+      "sha256": "40b447785c7c19bcf5532c259c38b66a457a0c1b6a18745e404b8d976bd26dc1",
+      "bytes": 15475
+    },
+    "deployment/videomme830_tools/pyarrow/tests/wsgi_examples.py": {
+      "sha256": "bd02036f9f7cf6c4552ec10bc3e7d11e17d7f9d13deac4e5e49da512e10aba9f",
+      "bytes": 1348
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_scalars.py": {
+      "sha256": "a50bd168c51387536edbb3932a60389b94324bfc83120e65528907b3726db3ad",
+      "bytes": 32216
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_flight_async.py": {
+      "sha256": "20343a084c28e7fda97823373f6c758a66901c65d4ad515c8928208a5f59ae4b",
+      "bytes": 2870
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_util.py": {
+      "sha256": "db5e9e9f7d38a3ecea8286013b4f07c46f992bd37401ad6c6e2a51c113780961",
+      "bytes": 5092
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_cython.py": {
+      "sha256": "a773f3ff0f18b1dea93107ef8c63ec040f9f6235fba2cf4cf41f4af54078da6f",
+      "bytes": 7040
+    },
+    "deployment/videomme830_tools/pyarrow/tests/arrow_16597.py": {
+      "sha256": "0cd6f8d61f44dc84c6bc0249bbcea2e527ec2abc2cb50274139813fdba534bf9",
+      "bytes": 1354
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_cffi.py": {
+      "sha256": "8fef4abbfba6b2f1c70023b92cb5450b42082999c7e5f9745de6b4c804bcd690",
+      "bytes": 27531
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_memory.py": {
+      "sha256": "6566e741d62e1769d36b5342b3be35f443c8beedea8cf3530717d7f2dcb4c0d9",
+      "bytes": 9720
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_orc.py": {
+      "sha256": "52b0f23472684d7ef62851952dff96473cc2f1eea7b0ff86b029bdef1d25e37a",
+      "bytes": 21565
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_csv.py": {
+      "sha256": "d0a769a34fafe385d9668d6c8751124112546e1a3a8669755996243f8067e50d",
+      "bytes": 83458
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_dataset_encryption.py": {
+      "sha256": "1290f6cd755c2d2ff78b87f0962ed9e3989b0c54a05c2145436aa25ed03106c8",
+      "bytes": 18023
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_types.py": {
+      "sha256": "8de5fa00f9072f826e047922396b3a06861e40213c2abc2c93718eadbeae5db7",
+      "bytes": 44483
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_deprecations.py": {
+      "sha256": "5bfae77aae230bacea08da068410dfd45dbc43ed0b1c8ed828b82db1b57a2c73",
+      "bytes": 891
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_json.py": {
+      "sha256": "9d4d238dd332dcf431d0880d20588bcb79ace93049cf57b673d7bcecfb5d52d2",
+      "bytes": 23491
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_sparse_tensor.py": {
+      "sha256": "6c63bb12ce03eb9ce618d44dd35dc6f5550243fbfe98f51bf74b0093efb7cb2c",
+      "bytes": 17666
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_extension_type.py": {
+      "sha256": "e689b4b63844e4a57f628919f700850408d961393f90cb8739f55b2d9927f11a",
+      "bytes": 78016
+    },
+    "deployment/videomme830_tools/pyarrow/tests/pandas_examples.py": {
+      "sha256": "4833cbf3b11af7dee71a2eda7ceaa571eabac07e01879211e52d1f1d957701cb",
+      "bytes": 5107
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_substrait.py": {
+      "sha256": "aec2cf3650cf0c0c59d4e22ef8b0083520f8abf5192613afb53ccf7d78eb58cf",
+      "bytes": 32223
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_fs.py": {
+      "sha256": "1bf1dc78c29033564c660ba7df1c1fd7edc6aeed230c2eb2724900fccec26f5a",
+      "bytes": 74250
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_gandiva.py": {
+      "sha256": "0047fd967fa3e4c988310d094d03e19d9c1b361f36ca749446c58f68a68d8a78",
+      "bytes": 15623
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_exec_plan.py": {
+      "sha256": "a633a449a59eaa337a71e94ac54107ded0465cb87c90a6e6492b2f28e5ac6d04",
+      "bytes": 10096
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_without_numpy.py": {
+      "sha256": "cac6c1fa330bdf5f08d38562413e0e93b88c835708f8d53c920b8fbbe1534a5e",
+      "bytes": 1855
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_convert_builtin.py": {
+      "sha256": "2a6cb1ec45535a90aedff33afe927171399d341bb396ecb6f9be9399650c6e74",
+      "bytes": 82416
+    },
+    "deployment/videomme830_tools/pyarrow/tests/read_record_batch.py": {
+      "sha256": "f58d17d21d378545f038a673ee3041652c2022b8f14fe164588c3aa6edfc16b7",
+      "bytes": 953
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_acero.py": {
+      "sha256": "86267f7f64aab7b6c7f559a633ccf8f8a750c86b8fccb2cc8a9a58929ce74cae",
+      "bytes": 18569
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_table.py": {
+      "sha256": "f7bf95a00e60607e65d9d62c57de51f3520f6ad7f0cae94e61a580d78780621a",
+      "bytes": 128035
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_ipc.py": {
+      "sha256": "2852b813a11eff3679da4f616f14ba9cc14da38d5ab2ea29a6216c256f0f1842",
+      "bytes": 46053
+    },
+    "deployment/videomme830_tools/pyarrow/tests/conftest.py": {
+      "sha256": "8e62599a0538548a206414ee4bbbc6be63dd0e9f4187496422f24b5b8e0adc3a",
+      "bytes": 10041
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_misc.py": {
+      "sha256": "2a5c080224c04a867386476dc1d0bcfef976092221aa37c4db3b6f36b9f1b4a3",
+      "bytes": 7657
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_feather.py": {
+      "sha256": "4e0c7eb79011ad4c25a341f65df0aa3e6ed0c50da211d38d0b29b9cdc0acc631",
+      "bytes": 27446
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_udf.py": {
+      "sha256": "580f44e6c914aa1eee32bff31f7ad0d752d1c7448ad86dd63bc1e3547196c906",
+      "bytes": 29792
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_array.py": {
+      "sha256": "e7ede143bb430656e06e8840871ca335c9e159f92a5dff2c447d91a3e33ee3e8",
+      "bytes": 153963
+    },
+    "deployment/videomme830_tools/pyarrow/tests/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_dataset.py": {
+      "sha256": "e3e221dfb4a10576a47252dc15e555714c19e12b2b95226c2515daa4dc231011",
+      "bytes": 218478
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_tensor.py": {
+      "sha256": "2d8484606523b5d9ec6cbd16022afd8c58a7768fabd1b2f24a20c0d6e0172fc1",
+      "bytes": 6643
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_compute.py": {
+      "sha256": "ec6d9c87f61a9f198397bb7c743da795a196e5bd29222af4f156b6f8cd66a489",
+      "bytes": 167268
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_cuda_numba_interop.py": {
+      "sha256": "357f573f49d7fc050eb370315d0069ed76e11466614023662b6f79e73955c481",
+      "bytes": 8816
+    },
+    "deployment/videomme830_tools/pyarrow/tests/test_dlpack.py": {
+      "sha256": "1830e4c773f98efbbfc53cc80c5705bf222cf479c0ac8908e87dbfb202341da5",
+      "bytes": 5996
+    },
+    "deployment/videomme830_tools/pyarrow/tests/strategies.py": {
+      "sha256": "6df3652b848406c1ef6eef6bad787d5978be44408e05e04155378157c04ee91c",
+      "bytes": 16300
+    },
+    "deployment/videomme830_tools/pyarrow/tests/data/orc/README.md": {
+      "sha256": "ff85f95eccd9a90b56015133e4dd556b8572c9ac864203432ab71d317d886f8b",
+      "bytes": 932
+    },
+    "deployment/videomme830_tools/pyarrow/tests/parquet/test_pandas.py": {
+      "sha256": "e2bf6c8a9d8dd176e405be9266e879d52507267f41940b5f8dbcc1ddddc693f3",
+      "bytes": 23543
+    },
+    "deployment/videomme830_tools/pyarrow/tests/parquet/test_encryption.py": {
+      "sha256": "fa5b24a8f943228bdd7d6f0ff7360aa5a291f37ab674fe85f965877314100f2b",
+      "bytes": 37403
+    },
+    "deployment/videomme830_tools/pyarrow/tests/parquet/test_datetime.py": {
+      "sha256": "03765a463f3cbb422b96108da76298fc0f2dc6b6fbcb6a4a3e0115bc8edeedb5",
+      "bytes": 16398
+    },
+    "deployment/videomme830_tools/pyarrow/tests/parquet/test_data_types.py": {
+      "sha256": "63f46a4017c382bc509ce734223b8703bb9e20e9a8b47f023249aa438a6bcfd2",
+      "bytes": 19319
+    },
+    "deployment/videomme830_tools/pyarrow/tests/parquet/encryption.py": {
+      "sha256": "36bdb7d84dae79ec585c658d65039f429c372e43d36d23475927f07f50ee0552",
+      "bytes": 5218
+    },
+    "deployment/videomme830_tools/pyarrow/tests/parquet/test_compliant_nested_type.py": {
+      "sha256": "2f3eed08fad2a6ff46aca3cc4be7aed4b7a1b024f0cfb29d51d09827cb45f1d1",
+      "bytes": 3901
+    },
+    "deployment/videomme830_tools/pyarrow/tests/parquet/common.py": {
+      "sha256": "7b3778c80b115c8d51f8cc44d6221bc871c89441b22ae99c910cd51c0c78eab3",
+      "bytes": 6149
+    },
+    "deployment/videomme830_tools/pyarrow/tests/parquet/test_parquet_writer.py": {
+      "sha256": "f7e0632a25e32f380a0b42287624fc2a70ad48f068d592a29d2feca455fcb96b",
+      "bytes": 18215
+    },
+    "deployment/videomme830_tools/pyarrow/tests/parquet/conftest.py": {
+      "sha256": "0b22899554fea5035bd9fd81c2551a200a16b686dc67ae58d2f829197dadb670",
+      "bytes": 3157
+    },
+    "deployment/videomme830_tools/pyarrow/tests/parquet/test_basic.py": {
+      "sha256": "c15a111faaa93499dca7ef07559eb33c555f75680abf6c532cae746f3713e26b",
+      "bytes": 40906
+    },
+    "deployment/videomme830_tools/pyarrow/tests/parquet/__init__.py": {
+      "sha256": "74ab1753d33eb09cb3db0608baac2c28cf6678e94afea63aaa1990cc8bc4a421",
+      "bytes": 931
+    },
+    "deployment/videomme830_tools/pyarrow/tests/parquet/test_dataset.py": {
+      "sha256": "e6291198977d712a9f32114a48552627b920f7f85c1c18ec0c1780be28efee28",
+      "bytes": 42782
+    },
+    "deployment/videomme830_tools/pyarrow/tests/parquet/test_parquet_file.py": {
+      "sha256": "565b18e09c1951c905e6ec43ad596b2510559ef4e6bae6a3774877ec13246cea",
+      "bytes": 13872
+    },
+    "deployment/videomme830_tools/pyarrow/tests/parquet/test_metadata.py": {
+      "sha256": "bf7d0cb095b6a1d89fa7b5f766e17205197445ffab238c81b78365fced982a7b",
+      "bytes": 29821
+    },
+    "deployment/videomme830_tools/pyarrow/tests/interchange/test_conversion.py": {
+      "sha256": "282f1b6605a176eb5aca9dd5ed1a81628c64efdff634263953033fb3d0fe11ab",
+      "bytes": 18716
+    },
+    "deployment/videomme830_tools/pyarrow/tests/interchange/test_interchange_spec.py": {
+      "sha256": "030ab00fc6f6815d5fe47111b731ba52d388b2114669f508ffd0903952cf9e1a",
+      "bytes": 9381
+    },
+    "deployment/videomme830_tools/pyarrow/tests/interchange/__init__.py": {
+      "sha256": "f617571c006b56991ba6366051fb77f643852f6c5219e1b8184b9ad0799e96eb",
+      "bytes": 785
+    },
+    "deployment/videomme830_tools/pyarrow/vendored/version.py": {
+      "sha256": "e7e568e10de43c9ae6d43486bac9cc953c6e03cca7238840af202905de8c9e94",
+      "bytes": 14345
+    },
+    "deployment/videomme830_tools/pyarrow/vendored/docscrape.py": {
+      "sha256": "a614e3c2ece83b9841f3c41ead9937b86bbd7393ab6708c5cc8eef10821b0944",
+      "bytes": 22975
+    },
+    "deployment/videomme830_tools/pyarrow/vendored/__init__.py": {
+      "sha256": "f617571c006b56991ba6366051fb77f643852f6c5219e1b8184b9ad0799e96eb",
+      "bytes": 785
+    },
+    "deployment/videomme830_tools/pyarrow/parquet/encryption.py": {
+      "sha256": "fcb2ab4d9f061398f473c001454c5cbbc3b5b84bf32ebd8038925d25fd95c772",
+      "bytes": 1295
+    },
+    "deployment/videomme830_tools/pyarrow/parquet/__init__.py": {
+      "sha256": "e16eb809bbf0bceeb4b46e7c9df36dc82c0c5427ee3ee9adbbcda9fa48863da1",
+      "bytes": 822
+    },
+    "deployment/videomme830_tools/pyarrow/parquet/core.py": {
+      "sha256": "149cfca45f9767541a6b6a9c002da5becc35d106f6eac35eb08b6878b153858b",
+      "bytes": 98264
+    },
+    "deployment/videomme830_tools/pyarrow/interchange/buffer.py": {
+      "sha256": "345fc6535b90e8836a1ea0b0cd8e97410a91c4a0e1eb39c47831e246a684210d",
+      "bytes": 3359
+    },
+    "deployment/videomme830_tools/pyarrow/interchange/dataframe.py": {
+      "sha256": "b6648c981bc101cf99494cc4f2d04d6ef40b1eebb12ee0643242ba298c2d4bc3",
+      "bytes": 8405
+    },
+    "deployment/videomme830_tools/pyarrow/interchange/column.py": {
+      "sha256": "9fd7f79a5562a9414e6b72a87ddc28a39daa0be598569c85d988a546c978b9ac",
+      "bytes": 19350
+    },
+    "deployment/videomme830_tools/pyarrow/interchange/__init__.py": {
+      "sha256": "0c7d1bc1b2a97630f55825b55629e75c4b952d8d3df2e1ca922aefec315cf493",
+      "bytes": 845
+    },
+    "deployment/videomme830_tools/pyarrow/interchange/from_dataframe.py": {
+      "sha256": "9cbc1caf71fae8fab4038108d0a46b7eb56764ff5ede1ef46ec35454715e4b3d",
+      "bytes": 19072
+    },
+    "deployment/backups/persistent-reservation-20261204/resume_when_idle.py": {
+      "sha256": "adb41c80c3476434f15402c400a9b982c720d77a76e7ba446b3d608585c60007",
+      "bytes": 3789
+    },
+    "deployment/backups/persistent-reservation-20261204/run_full_movie.py": {
+      "sha256": "11efe5afada7df7a93064b4c393bef414046d1a0c8816ce675a4fd061c5aa10d",
+      "bytes": 14397
+    },
+    "deployment/backups/persistent-reservation-20261204/hold_gpus.py": {
+      "sha256": "5f37fa208d6a38a8d6b6b108c13297f127f90adeef259dac97feead96d20a4a6",
+      "bytes": 2362
+    },
+    "deployment/backups/asr-20261204-1914/run_full_movie.py": {
+      "sha256": "7af36d2f8669f0945adf7040aa2cddcdfc2046abddb138b738e7f1d9c2d2edac",
+      "bytes": 14295
+    },
+    "deployment/backups/asr-20261204-1914/asr.py": {
+      "sha256": "86f0f86788dc6fc9f7e2d74db017a8ee47d23f9f5dfda061abf30477933af729",
+      "bytes": 12936
+    },
+    "deployment/backups/asr-20261204-1914/whisper_worker.py": {
+      "sha256": "e6d3b17530c3506c7f2b488fd4e5a7d3a1dabaa620b429cb1370a8b0676b9287",
+      "bytes": 2060
+    },
+    "deployment/backups/incremental-reservation-20261204/resume_when_idle.py": {
+      "sha256": "ef7f6dba56170a3d3e5c93a863b0c68e15ccb489e1f6a42927dee1e489023545",
+      "bytes": 4777
+    },
+    "deployment/backups/incremental-reservation-20261204/reservation.py": {
+      "sha256": "bae24027ab80e0767fa6b3e82fec95de140ffc06d8cdc467f22e3403bef05997",
+      "bytes": 1510
+    },
+    "deployment/backups/incremental-reservation-20261204/hold_gpus.py": {
+      "sha256": "c165c3132d91b78f7a51aeef6219f687ab4da6f1306bcf5f779ea39377bde93c",
+      "bytes": 2440
+    },
+    "deployment/backups/speaker-gap-20261205/whisper_worker.py": {
+      "sha256": "1502cdc749d53f63cc76a7d46a4330dd68ff8ca3de0f89f049a33e81780ac432",
+      "bytes": 4800
+    },
+    "deployment/backups/generation-memory-20261205/cli.py": {
+      "sha256": "1dcf5b59bdc44ab8b5e17bf10fdfa4ea09ff2d1085ee0ed5098bf8b641614599",
+      "bytes": 15641
+    },
+    "deployment/backups/generation-memory-20261205/chat_qwen.py": {
+      "sha256": "6cb55e617e0e9479194eb1e81842240f1d74aa3a2dd3c62c5dd244d3b5c4d7f0",
+      "bytes": 7191
+    },
+    "deployment/backups/driver-handoff-20261205/resume_when_idle.py": {
+      "sha256": "724d531f549e4ce306f04bdbc28c00d96f236fd8c5a5ffaf2bad83abd167bda7",
+      "bytes": 5079
+    },
+    "deployment/backups/driver-handoff-20261205/cli.py": {
+      "sha256": "1738a36c25f15f4e44ed797e81f0a2d83ed0c3e44d5dd20531474785fe3f85ec",
+      "bytes": 14729
+    },
+    "deployment/backups/driver-handoff-20261205/reservation.py": {
+      "sha256": "001e1dc5fdfcf79b407a4c549d44574ba4bd8e14da6e902f88ec6ef6f880480d",
+      "bytes": 2816
+    },
+    "deployment/backups/short-voice-20261205/asr_speakers.py": {
+      "sha256": "4e6dc44bb989a64ef27ec200dd52d162a2dedbaa41b039e4a0afd5fe50e47049",
+      "bytes": 1863
+    },
+    "deployment/backups/short-voice-20261205/whisper_worker.py": {
+      "sha256": "5c90c942ef206b46cbafa7e8203f102d0de636068b534efc37b06438f9e6961d",
+      "bytes": 5398
+    },
+    "deployment/backups/videomme-vad-word-20261205/whisper_worker.py": {
+      "sha256": "2a92c93eb9e35a3dbcfd7d7cbbbb6dc59cb368fb08c787cdf908be4109c300f3",
+      "bytes": 6281
+    },
+    "deployment/backups/empty-fallback-20261205/asr_speakers.py": {
+      "sha256": "b1a3df9d286df7c93b876b81e4631b3d1bc80ec7841e28ea7068224ac7dee834",
+      "bytes": 2838
+    },
+    "deployment/backups/empty-fallback-20261205/whisper_worker.py": {
+      "sha256": "65a2ab243fbe6807f3dba6b8efba968dd6eba32386f42e870138c3ad1bfc6488",
+      "bytes": 5734
+    },
+    "deployment/vendor/3D-Speaker/README.md": {
+      "sha256": "a4136e9ab27b42909de86b7d1debbb166dc7461039808a7c51db48cf3a6b5d02",
+      "bytes": 13850
+    },
+    "deployment/vendor/3D-Speaker/egs/ava-asd/talknet/README.md": {
+      "sha256": "cebb1b8bce00ebcdf87a5bdd4d45ef7670aafd9312c758106b9d4c8f85e25a39",
+      "bytes": 1303
+    },
+    "deployment/vendor/3D-Speaker/egs/ava-asd/talknet/local/extract_audio_clips.py": {
+      "sha256": "72cc35a9db0b89a7bc476294631870df121d2dfa12b47c7415d9666d13803f09",
+      "bytes": 1961
+    },
+    "deployment/vendor/3D-Speaker/egs/ava-asd/talknet/local/extract_video_clips.py": {
+      "sha256": "b45ea5161a6d79629b7f7d328a8392cd9c728774c618c3c295dbba13c0f7f23b",
+      "bytes": 2237
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/README.md": {
+      "sha256": "87fb82ad9cb86b447b9b5038247fef34dc0f4a3f3077a003daa3ccba6a33bbbf",
+      "bytes": 2120
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-eres2netv2/README.md": {
+      "sha256": "49254f37034f330838b153589193bf0e144fe6f6a3b8e84ad32ce4580574907b",
+      "bytes": 2053
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-eres2netv2/local/flac2wav.py": {
+      "sha256": "5066cf353acfbcf7ad77d8eb223bc05d493ca1baaa5a12fbf1a41b5d8b98f2cc",
+      "bytes": 2413
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-eres2netv2/local/prepare_data_csv.py": {
+      "sha256": "a86230dd504fb1282bcb269898c00f97fafacbb41ece4e1600cc810da767d987",
+      "bytes": 8375
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-rdino/README.md": {
+      "sha256": "8fadd1f0da976fece5f9eb13da97a69fdd79a2b7ae4e3871988e2f5a84b7d32b",
+      "bytes": 1574
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-rdino/local/process_musan.py": {
+      "sha256": "8cbd856c8a8ed13540deda104167b72750a403d7925bf06315a395b9cff0c8d0",
+      "bytes": 1309
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-rdino/local/flac2wav.py": {
+      "sha256": "5066cf353acfbcf7ad77d8eb223bc05d493ca1baaa5a12fbf1a41b5d8b98f2cc",
+      "bytes": 2413
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-eres2net/README.md": {
+      "sha256": "367d9167c1c19924a08f49f6f62c914e6da7c185920b2caff894e9ce4395d179",
+      "bytes": 2011
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-eres2net/local/flac2wav.py": {
+      "sha256": "5066cf353acfbcf7ad77d8eb223bc05d493ca1baaa5a12fbf1a41b5d8b98f2cc",
+      "bytes": 2413
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-eres2net/local/prepare_data_csv.py": {
+      "sha256": "a86230dd504fb1282bcb269898c00f97fafacbb41ece4e1600cc810da767d987",
+      "bytes": 8375
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-resnet/README.md": {
+      "sha256": "b9bebb0d9e3306f70c0f38d508d4958fe64660a1245226cc6fc6b64431af6c38",
+      "bytes": 514
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-resnet/local/flac2wav.py": {
+      "sha256": "5066cf353acfbcf7ad77d8eb223bc05d493ca1baaa5a12fbf1a41b5d8b98f2cc",
+      "bytes": 2413
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-resnet/local/prepare_data_csv.py": {
+      "sha256": "a86230dd504fb1282bcb269898c00f97fafacbb41ece4e1600cc810da767d987",
+      "bytes": 8375
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-ecapa/README.md": {
+      "sha256": "28ddeb9cb3fb85efec15602313dbcf4052ec34279f04b1e4aefe13d98cd2e028",
+      "bytes": 1533
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-ecapa/local/flac2wav.py": {
+      "sha256": "5066cf353acfbcf7ad77d8eb223bc05d493ca1baaa5a12fbf1a41b5d8b98f2cc",
+      "bytes": 2413
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-ecapa/local/prepare_data_csv.py": {
+      "sha256": "a86230dd504fb1282bcb269898c00f97fafacbb41ece4e1600cc810da767d987",
+      "bytes": 8375
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-cam++/README.md": {
+      "sha256": "ca5727cc162d55ccb1844299d2d924233fa214472f32e7d444b6f157e547a725",
+      "bytes": 1718
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-cam++/local/flac2wav.py": {
+      "sha256": "5066cf353acfbcf7ad77d8eb223bc05d493ca1baaa5a12fbf1a41b5d8b98f2cc",
+      "bytes": 2413
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-cam++/local/prepare_data_csv.py": {
+      "sha256": "a86230dd504fb1282bcb269898c00f97fafacbb41ece4e1600cc810da767d987",
+      "bytes": 8375
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-res2net/README.md": {
+      "sha256": "126cd84ad40ea765f1383c2e8f368ce7f96302e27f67ce5af8ef95c776c6f036",
+      "bytes": 513
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-res2net/local/flac2wav.py": {
+      "sha256": "5066cf353acfbcf7ad77d8eb223bc05d493ca1baaa5a12fbf1a41b5d8b98f2cc",
+      "bytes": 2413
+    },
+    "deployment/vendor/3D-Speaker/egs/cnceleb/sv-res2net/local/prepare_data_csv.py": {
+      "sha256": "a86230dd504fb1282bcb269898c00f97fafacbb41ece4e1600cc810da767d987",
+      "bytes": 8375
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/README.md": {
+      "sha256": "a6b81a22a0ca791794874f1a2852d1b949c25377ba27ca31321a1fefe275546d",
+      "bytes": 2018
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/sv-eres2netv2/README.md": {
+      "sha256": "f4edd93103b7c9a97089a914a7c895315e98e2301f0438ca426e78d31a34144d",
+      "bytes": 1730
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/sv-eres2netv2/local/prepare_data_csv.py": {
+      "sha256": "c5869728a613ef32db510203270d610cd671a65ab2714d9b67293f7ac3ee021a",
+      "bytes": 8492
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/sv-rdino/README.md": {
+      "sha256": "62fd25ba93bc75f5b7d9eddbc7f3502f4c047e8c9391586ed1679f1e8c5a558f",
+      "bytes": 1769
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/sv-rdino/local/process_musan.py": {
+      "sha256": "8cbd856c8a8ed13540deda104167b72750a403d7925bf06315a395b9cff0c8d0",
+      "bytes": 1309
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/sv-eres2net/README.md": {
+      "sha256": "e7063a8a3ff8aee1b952c000a1a45539d28aaabd1db2b513b363f9673476a1d3",
+      "bytes": 2015
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/sv-eres2net/local/prepare_data_csv.py": {
+      "sha256": "c5869728a613ef32db510203270d610cd671a65ab2714d9b67293f7ac3ee021a",
+      "bytes": 8492
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/sv-sdpn/README.md": {
+      "sha256": "e9eb4c1ab9428e7561b5d59281f2a411a050c24eb1b5840bac683d690d2181f6",
+      "bytes": 1376
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/sv-sdpn/local/process_musan.py": {
+      "sha256": "8cbd856c8a8ed13540deda104167b72750a403d7925bf06315a395b9cff0c8d0",
+      "bytes": 1309
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/sv-resnet/README.md": {
+      "sha256": "e9fcbd4be269818f3478216090b99c0d6ade34812a37bb40839a6ce860e5844b",
+      "bytes": 423
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/sv-resnet/local/prepare_data_csv.py": {
+      "sha256": "c5869728a613ef32db510203270d610cd671a65ab2714d9b67293f7ac3ee021a",
+      "bytes": 8492
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/sv-ecapa/README.md": {
+      "sha256": "01e360e578d18dc6deeefc83c266bc1a3e332a167478c8686f76008b00665bb7",
+      "bytes": 1490
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/sv-ecapa/local/prepare_data_csv.py": {
+      "sha256": "c5869728a613ef32db510203270d610cd671a65ab2714d9b67293f7ac3ee021a",
+      "bytes": 8492
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/sv-cam++/README.md": {
+      "sha256": "5a76c0068ebc5f17ce739d8ef9242c8ff1cb44243589dd06b5857a90db378d1b",
+      "bytes": 1711
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/sv-cam++/local/prepare_data_csv.py": {
+      "sha256": "731243ad6a5205663d04e72b0480ade80179fa181a464cc25bcc53896ba5d3fe",
+      "bytes": 8492
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/sv-res2net/README.md": {
+      "sha256": "c97bbd4410da903cf8e21ede842b42362c255a2b7ad86205b632fd49457616b2",
+      "bytes": 423
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/sv-res2net/local/prepare_data_csv.py": {
+      "sha256": "c5869728a613ef32db510203270d610cd671a65ab2714d9b67293f7ac3ee021a",
+      "bytes": 8492
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/sv-xvector/README.md": {
+      "sha256": "cf0611aa07c3ef037e1f00e3403c39bf12ee579dd4e796da1b810941e3b8bc44",
+      "bytes": 417
+    },
+    "deployment/vendor/3D-Speaker/egs/voxceleb/sv-xvector/local/prepare_data_csv.py": {
+      "sha256": "c5869728a613ef32db510203270d610cd671a65ab2714d9b67293f7ac3ee021a",
+      "bytes": 8492
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/README.md": {
+      "sha256": "a52f488cabea07f7cb6d5ddae856a1e9d59ef087bd0866d3a93498ca64346577",
+      "bytes": 2604
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/sv-eres2netv2/README.md": {
+      "sha256": "49e93c412f8c303a9033e85fcafd274e18fe1a8c0df86e182afa331962001df6",
+      "bytes": 2158
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/sv-eres2netv2/local/prepare_data_csv.py": {
+      "sha256": "c5869728a613ef32db510203270d610cd671a65ab2714d9b67293f7ac3ee021a",
+      "bytes": 8492
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/language-identification/README.md": {
+      "sha256": "30c07b3a0e68689d9a050c916c84bbcd0a3051b713eff60d28e63f851c9ce373",
+      "bytes": 1181
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/language-identification/local/predict.py": {
+      "sha256": "628565035d2d7bed91cf329c3247856f69cc9c0a780545dac38d48f9dc3f8793",
+      "bytes": 3423
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/language-identification/local/prepare_pretrained_model.py": {
+      "sha256": "16260ff34f5fd86c37cd39c65c4c2c169c0ba40ac539ede112042e3d07c98f77",
+      "bytes": 1260
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/language-identification/local/predict_para.py": {
+      "sha256": "12f1b1b6fc80b1d4385ab702a1f31198938ad5aeb0cd94598c1ec42c6f507e6c",
+      "bytes": 4215
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/language-identification/local/prepare_data_csv.py": {
+      "sha256": "1a9238cbbe3b27364a107425d677c8cd5f42beff17210d87fca023e9388ddb9f",
+      "bytes": 8437
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/language-identification/local/compute_acc.py": {
+      "sha256": "34998c8809f64b8d2e353ca74945dbeb287451b26646ccb66807860c5386fe33",
+      "bytes": 2262
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/sv-rdino/README.md": {
+      "sha256": "c6fa020c51a2984a1f302e65205f0e67422e322c3f13112b3b0f6025af751ecd",
+      "bytes": 1665
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/sv-rdino/local/process_musan.py": {
+      "sha256": "8cbd856c8a8ed13540deda104167b72750a403d7925bf06315a395b9cff0c8d0",
+      "bytes": 1309
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/sv-eres2net/README.md": {
+      "sha256": "ae6244ab3193c6b379ed9338af29cd0f17b58f75bab3d7a5a3446b0d5dacfe78",
+      "bytes": 2107
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/sv-eres2net/local/prepare_data_csv.py": {
+      "sha256": "c5869728a613ef32db510203270d610cd671a65ab2714d9b67293f7ac3ee021a",
+      "bytes": 8492
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/speaker-diarization/README.md": {
+      "sha256": "81fad50ec7e980eea5ae8c01164d84dc61993f15240bb46881846013b16d1509",
+      "bytes": 4018
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/speaker-diarization/local/overlap_detection.py": {
+      "sha256": "0e39a42f403fbed7de264f9b44b3f8a78dbb7e5ecb98c295e4a6deb2eab2e5c1",
+      "bytes": 3739
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/speaker-diarization/local/prepare_subseg_json.py": {
+      "sha256": "0c40d5cd1c3550dd7ae6030514ed2c37b0ed82dfaed843ae15b706cbc4ebbc2e",
+      "bytes": 1807
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/speaker-diarization/local/extract_diar_embeddings.py": {
+      "sha256": "88bd81124274567ac52727add6f82af0f1babcc40e88c1711bcff85edb2a69b9",
+      "bytes": 7911
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/speaker-diarization/local/voice_activity_detection.py": {
+      "sha256": "def8864825fd032e257db91a53ce6bb2a5a6c925420637b5d3f6a7d2bb2bcad6",
+      "bytes": 3654
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/speaker-diarization/local/refine_with_OD.py": {
+      "sha256": "e837482e92091bf3d29fe5741502b9a771fda03e5530c315029561b7d6113df4",
+      "bytes": 6899
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/speaker-diarization/local/extract_visual_embeddings.py": {
+      "sha256": "fbe959ebb3973f8ffd68d2afec65349a96851514175755d9e093e6a15fc757eb",
+      "bytes": 4232
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/speaker-diarization/local/DER.py": {
+      "sha256": "9c058ee00b6122543c6fd2805b2fac570db6c034b283de3f9622a2466516ab65",
+      "bytes": 4460
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/speaker-diarization/local/out_transcription.py": {
+      "sha256": "fb417b348d473de7ee15c0563822d0f815b4e5d76d1875ce1527b4bd6634aebb",
+      "bytes": 7283
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/speaker-diarization/local/cluster_and_postprocess.py": {
+      "sha256": "954c4406a2a503a395e84910a26b3b24709132b66f3e4647049f30195dbec405",
+      "bytes": 5224
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/speaker-diarization/local/compute_der.py": {
+      "sha256": "994a32144ed3360b0f10410770e79a35014498cafafa714a4532f28d04a549b2",
+      "bytes": 2422
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/speaker-diarization/local/vision_processer.py": {
+      "sha256": "651180a1117b9c453ce3adf022564a4bd821e98025d24c7fda56620f153773d4",
+      "bytes": 15790
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/speaker-diarization/local/vision_tools/face_quality_assessment.py": {
+      "sha256": "2651c9cc276a390eecc5a842f0de85dd80c663a4cab519d9f8972de4eb47ac20",
+      "bytes": 1743
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/speaker-diarization/local/vision_tools/face_detection.py": {
+      "sha256": "a67e25146ad93bd91f193d279b25b3143c0faef62ad10b0f5df7ed2ec8c02d2d",
+      "bytes": 7223
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/speaker-diarization/local/vision_tools/face_recognition.py": {
+      "sha256": "03bb849aa24ded9757275fe4805312ceec5a4702225bff29c7bdf9fb3bae4d1c",
+      "bytes": 1786
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/speaker-diarization/local/vision_tools/active_speaker_detection.py": {
+      "sha256": "adbf5c7e03df6bcbfd6f433e61a455edf5ad0e2f1d164f2e979f58c80fd74b76",
+      "bytes": 1584
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/sv-resnet/README.md": {
+      "sha256": "5f7b0ef51f3aa8c5bb30f05bea3c74410da59a489363b3f248be4577fd7f1a7c",
+      "bytes": 1240
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/sv-resnet/local/prepare_data_csv.py": {
+      "sha256": "c5869728a613ef32db510203270d610cd671a65ab2714d9b67293f7ac3ee021a",
+      "bytes": 8492
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/sv-ecapa/README.md": {
+      "sha256": "93a3e6785c6bd99a3ced7f479449fadd49ee257c0a40bcc63caa65df185b3b80",
+      "bytes": 1576
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/sv-ecapa/local/prepare_data_csv.py": {
+      "sha256": "c5869728a613ef32db510203270d610cd671a65ab2714d9b67293f7ac3ee021a",
+      "bytes": 8492
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/sv-cam++/README.md": {
+      "sha256": "ae47fd23ee16f276f57d285569becdfc3b2083ac243635bf03fd6b2cde58a018",
+      "bytes": 1815
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/sv-cam++/local/prepare_data_csv.py": {
+      "sha256": "731243ad6a5205663d04e72b0480ade80179fa181a464cc25bcc53896ba5d3fe",
+      "bytes": 8492
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/sv-res2net/README.md": {
+      "sha256": "3d7c8a6fa98e13ca8127429ce1519e096ca051999188b80fc35624d3b5de223d",
+      "bytes": 1238
+    },
+    "deployment/vendor/3D-Speaker/egs/3dspeaker/sv-res2net/local/prepare_data_csv.py": {
+      "sha256": "c5869728a613ef32db510203270d610cd671a65ab2714d9b67293f7ac3ee021a",
+      "bytes": 8492
+    },
+    "deployment/vendor/3D-Speaker/egs/semantic_speaker/bert/README.md": {
+      "sha256": "4b8b5dc7d7f0438cf5fcf75f875bb11678a614f0f0728576282fd0c49ee444b6",
+      "bytes": 7791
+    },
+    "deployment/vendor/3D-Speaker/egs/semantic_speaker/bert/local/prepare_files_for_aishell_4.py": {
+      "sha256": "235093ee82d2a95bcc50c2100589ac8f02ce67a286fa0a337fedf0cd7fe42824",
+      "bytes": 13827
+    },
+    "deployment/vendor/3D-Speaker/egs/semantic_speaker/bert/local/merge_json_files_for_semantic_speaker.py": {
+      "sha256": "f3c80c9055fc5aa6b7ee0a6dc6ed574c12d20ab387f57db5c14ac8624f41bda8",
+      "bytes": 1379
+    },
+    "deployment/vendor/3D-Speaker/egs/semantic_speaker/bert/local/prepare_files_for_alimeeting.py": {
+      "sha256": "420a9cf1c228c858a581d12487bab961976125d3d93bc1b1e4d15e7fdf4db9bd",
+      "bytes": 4882
+    },
+    "deployment/vendor/3D-Speaker/egs/semantic_speaker/bert/local/prepare_json_files_for_semantic_speaker.py": {
+      "sha256": "3bb4eba7e0ccd0ab8cd8a2eafd3300047e6cbbfb4cf016983d5203af3ef1bf89",
+      "bytes": 9637
+    },
+    "deployment/vendor/3D-Speaker/egs/semantic_speaker/bert/bin/run_speaker_turn_detection.py": {
+      "sha256": "f0e404456e4a374cc7fabe04800459cebab7ff47f7592de1016e51f2077fcc2f",
+      "bytes": 25412
+    },
+    "deployment/vendor/3D-Speaker/egs/semantic_speaker/bert/bin/run_dialogue_detection.py": {
+      "sha256": "ae990a183bac8ab94554644ac436a50c752ae80593f8c2720f9be862bdbb83b5",
+      "bytes": 18773
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/utils/utils_rdino.py": {
+      "sha256": "39d569b1c2d1825ce8555e9bde148346a0ffcf01df9c894de3cb5bbc4df2eca2",
+      "bytes": 14122
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/utils/checkpoint.py": {
+      "sha256": "270b2de8ae0eb1ca7a7ab129a47bdc629d16c0fce4815720c68f089e97f1f8f7",
+      "bytes": 6414
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/utils/fileio.py": {
+      "sha256": "83c66a90d2fd819e259a5904e84460e1472d7e914a0462ea3a477e44f89a260d",
+      "bytes": 4218
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/utils/epoch.py": {
+      "sha256": "1fcd531dc78fb17dba7729fc6a5da0cb2151c61f5b76770d36de4112a55e41aa",
+      "bytes": 1943
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/utils/builder.py": {
+      "sha256": "09275a41fccb29a5bdda0ac8c646089c8687110c60b50ae0ecf80bdee15e4718",
+      "bytes": 2908
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/utils/config.py": {
+      "sha256": "efb6e549fbed54a57a35b827b8ce5659268ead4c1862100195d4f5b339e299e2",
+      "bytes": 1685
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/utils/utils.py": {
+      "sha256": "cc6729418ebd92f26a2cc9982535017844bf75d432680fc367e503d8713cae49",
+      "bytes": 7232
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/utils/score_metrics.py": {
+      "sha256": "1abae1607e0cf82d1cf466b50072e918c308d457c7af38996282570662132e15",
+      "bytes": 5973
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/dataset/dataset.py": {
+      "sha256": "9140ad15f9629c7bd8ac85c463bee9f15516ab526498658d09eb027cb7dda528",
+      "bytes": 1258
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/dataset/dataset_asd.py": {
+      "sha256": "534925c80c9a1f6a31a04b8b22ba5c70e82f18bb162ccfd8122ce92fbc2d4cf0",
+      "bytes": 6184
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/dataset/dataset_sdpn.py": {
+      "sha256": "9347d071b3c71f867814d09dc1038056f44c434c01845d42ffe7af38c43dade6",
+      "bytes": 7585
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/dataset/dataset_rdino.py": {
+      "sha256": "05fc4da9b689fed7be6189973339272065e575bc7f225bfbf5322c0b96a9d5f4",
+      "bytes": 7337
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/rdino/combiner.py": {
+      "sha256": "a9dac510881675d5992a1c7585756b2a1a8704911cda15df46e860834ccbaed7",
+      "bytes": 547
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/rdino/ECAPA_TDNN.py": {
+      "sha256": "15bd674814136a053f22de3a586b3074f8019f9a66ca1fe9adef50fa585f7b1a",
+      "bytes": 13312
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/rdino/RDINO_Head.py": {
+      "sha256": "dd801869e5b24eb2f32b1db003a1f11784966cd0a5b57a8a36843d3972a70146",
+      "bytes": 1799
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/eres2net/ERes2Net.py": {
+      "sha256": "cc5d58982ca1696874a1e479ac6383ee4a1d54edcedefe06f7bec40a0d3d7480",
+      "bytes": 9196
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/eres2net/pooling_layers.py": {
+      "sha256": "46c6b480ffdd284af90da90ac1bbf9a0e00bd46229e567c0828d7ebe0e178a0a",
+      "bytes": 3777
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/eres2net/fusion.py": {
+      "sha256": "b76cfbf8adb99336f10ea43953e90228bda85a56de97cda122d9c436a4c94c53",
+      "bytes": 948
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/eres2net/ERes2Net_huge.py": {
+      "sha256": "3c153d165b64a4452605b6db2bdab1ff8deca35630e89f15b2cfa80d0ae36e24",
+      "bytes": 8936
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/eres2net/ERes2NetV2.py": {
+      "sha256": "1f7713af4981efea38c70de11ae470a7b31fdd295204f10ca655abf4494eb821",
+      "bytes": 9736
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/xvector/TDNN.py": {
+      "sha256": "d96328f826aca042500979aa5c59bb1dea6eea77514d9e703195c0c78364d2f7",
+      "bytes": 3362
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/res2net/Res2Net.py": {
+      "sha256": "fb294ed17a5841a2d4fd0e9ac6995ea161b201be1d81592480999e3d1180ab36",
+      "bytes": 5649
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/sdpn/combiner.py": {
+      "sha256": "0a63eb93b2c3197522c3c64adfca44136965a56c394e5abd8be8d0bb965a7fe4",
+      "bytes": 549
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/sdpn/ECAPA_TDNN.py": {
+      "sha256": "15bd674814136a053f22de3a586b3074f8019f9a66ca1fe9adef50fa585f7b1a",
+      "bytes": 13312
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/sdpn/SDPN_Head.py": {
+      "sha256": "87488c0f5d55fdbb1629b5cc426dab49919a28f1f512c62b9f48ced243410f7a",
+      "bytes": 1496
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/ecapa_tdnn/ECAPA_TDNN.py": {
+      "sha256": "dfdfa7616986e8df9d9f9f358e19c83cf0a5c99cd12038fc1cbfb160e9e0169b",
+      "bytes": 13218
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/resnet/ResNet.py": {
+      "sha256": "334f64f758b7a388b0cd3742ef7c9de30c4acbe2a63388dd986eb49f190e5c26",
+      "bytes": 4315
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/campplus/DTDNN.py": {
+      "sha256": "52272359361ef9f03a8b4198f50139301ce712833e777396940a5b437177cd34",
+      "bytes": 4379
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/campplus/layers.py": {
+      "sha256": "b3d28ad94d14b30fcd20c96d1d83516d4e44de733959460b358e90d97476adb8",
+      "bytes": 9100
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/campplus/classifier.py": {
+      "sha256": "c4bcf751a3f38732733f2813845e40fdebddeba3e89e9e6b3d5a774f180cab1c",
+      "bytes": 1809
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/talknet/attentionLayer.py": {
+      "sha256": "ff8e137c80f687dc57d00a1a886ec4263da81416a2b20ba0b05bf06e188e64db",
+      "bytes": 1348
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/talknet/talknet.py": {
+      "sha256": "98f53c48b721149d5b939aafe6a4c9767411c488e9f6516a05026631c1f8c06d",
+      "bytes": 2547
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/talknet/audioEncoder.py": {
+      "sha256": "f2ab55ab84e05044167a506e197ded24b588c1dcbb5b4a8b008c1442e90195fa",
+      "bytes": 3853
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/models/talknet/visualEncoder.py": {
+      "sha256": "d308aca6c405697fca419dd38b3f01449469aee71631cdf8d97bbab61bdaec67",
+      "bytes": 6130
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/loss/sdpn_loss.py": {
+      "sha256": "c7c2859190d4590f2e0395e17284dc56dc8af24560f34dbf48bc03faf156264a",
+      "bytes": 3612
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/loss/keleo_loss.py": {
+      "sha256": "896cd8b873a98ae8e99362566ae2d8fe01e4989923f044334f94e78aa0dec349",
+      "bytes": 1462
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/loss/dino_loss.py": {
+      "sha256": "a50c43ee172f5b5919732d63f710cebb27dd824c691d673b9d0e7cc1200350bc",
+      "bytes": 4686
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/loss/margin_loss.py": {
+      "sha256": "32ca36140931fe8b5e2ea3d491fc751414c4483774d966b647cb22337942a48a",
+      "bytes": 3043
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/process/processor.py": {
+      "sha256": "b97da9ffb97572ed1e0d112d9ed3a4013299a72fcd582c224e2db9279ff5a537",
+      "bytes": 4675
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/process/augmentation.py": {
+      "sha256": "28ddff0b88c2cec886c7aa1a78ab1d1f4ff0ebdb826118ef2bef17aba7f59143",
+      "bytes": 3246
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/process/processor_para.py": {
+      "sha256": "326a07a4f167971f79bbb829717c511a6e57db2ce71af7a4ace72ed40cc88eb1",
+      "bytes": 7055
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/process/cluster.py": {
+      "sha256": "365728dc289149f638f95f1c1d5f36ec302478b694accb8fac488135ebc2ddb0",
+      "bytes": 13446
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/process/scheduler.py": {
+      "sha256": "77df2a6b4f555c6b6c155363c418e183a2ddeeacf7904efc89dfab0972a9c1d7",
+      "bytes": 4494
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/bin/infer_sv.py": {
+      "sha256": "f66089cba483491790613a18f5faae0cbb077b27de859f48a2f7ab86ce18e41d",
+      "bytes": 11134
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/bin/extract_ssl.py": {
+      "sha256": "8be70877687e96ab1725a0089e21585c205750ee1afbe089a19e924be0c53182",
+      "bytes": 3353
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/bin/train_sdpn.py": {
+      "sha256": "e2cd8de8c1e0593ef0c313a54669dca267a578af4bd2693ba9597a0d4cfc2a90",
+      "bytes": 10172
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/bin/infer_diarization.py": {
+      "sha256": "8961f5774245b2fd450845e529f68e99efacdd5c68efe2b4c404f1cf87a92da9",
+      "bytes": 20290
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/bin/train_asd.py": {
+      "sha256": "95fdc5ae32a8ae7e52cd9528d7faa8eaacb21fdcf8d793f6f9712931625db0f6",
+      "bytes": 9435
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/bin/infer_sv_ssl.py": {
+      "sha256": "d5338ae18d46b888c312735ab47cf3061d5ecb9af09fb0fe9fa4e0172b498b9f",
+      "bytes": 6728
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/bin/compute_score_metrics.py": {
+      "sha256": "02383cb1e57937c6604a63f8f2d3dc8d80da0406e7cbbd57830f00fcbbaa4716",
+      "bytes": 3762
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/bin/train_rdino.py": {
+      "sha256": "790a97619c766fd642441a75510ec77e9b423217831c065c8a115ae41abd0658",
+      "bytes": 9241
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/bin/train.py": {
+      "sha256": "44f0498b67cb602ac9e1d829ad57aa1d61f7783c6047dfc5cdf1908b15e1d88b",
+      "bytes": 5626
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/bin/train_para.py": {
+      "sha256": "6a29245abdf12b701dfa4c64b3c2b65a7b2574eb9a0a282c644941eef4d21d9b",
+      "bytes": 6700
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/bin/export_speaker_embedding_onnx.py": {
+      "sha256": "15848f10c33ae292e0c74983c72c4c03483c80d364956de65101ef1f9f0333a1",
+      "bytes": 9207
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/bin/infer_sv_batch.py": {
+      "sha256": "7850f05b549cbe74f97884f8503edaa08fca27d1efab4da2891344564254ab7d",
+      "bytes": 14275
+    },
+    "deployment/vendor/3D-Speaker/speakerlab/bin/extract.py": {
+      "sha256": "69276603a77f0463c340c678d24049ecf29ce572014639089b88b26de2b58d59",
+      "bytes": 3234
+    },
+    "deployment/vendor/3D-Speaker/runtime/onnxruntime/README.md": {
+      "sha256": "5c6135252f98506b4281dca95db1312c084ac0e048fd793cf76fa635f9d7205a",
+      "bytes": 7665
+    },
+    "tests/test_memory_repetition_guard.py": {
+      "sha256": "8b6122c76c2515b5b75f8c14156a4219c30f835e603e17b743d80e9b0436fae3",
+      "bytes": 4422
+    },
+    "tests/test_asr_boundaries.py": {
+      "sha256": "124718c67286c4e14da2939d2cd056d778fac712212c12953784aff6c6b35ab4",
+      "bytes": 4711
+    },
+    "tests/test_adapters.py": {
+      "sha256": "d724cc0a11155bf75a24c9d59a3a41d5752bbc402ee2a83a0625fee3cb8720ff",
+      "bytes": 13164
+    },
+    "tests/test_generation_memory.py": {
+      "sha256": "00af6b4c6360dc4258f588c643bd44f520b9c94648312332025d402847f43db7",
+      "bytes": 1345
+    },
+    "tests/test_reservation.py": {
+      "sha256": "8984ebea58ac0e053026b47dc9613198e85888964ec64b22c62ce775f50111e9",
+      "bytes": 2905
+    },
+    "tests/test_checkpoints.py": {
+      "sha256": "cb9d10e4affcea16ceefda8b6f3df6c0fec37d60f3887165c51a5f691ea0292f",
+      "bytes": 4016
+    },
+    "tests/test_asr_decode_fallback.py": {
+      "sha256": "4366164b0d9b0e00c80110966cd685b80b9116c77b269d161e49661221f1c862",
+      "bytes": 1777
+    },
+    "tests/test_asr_speakers.py": {
+      "sha256": "eec93b99a18cb49eaca0cb6015a6574d58645fdb581511f56dec79a7718e1723",
+      "bytes": 3663
+    },
+    "configs/processing_config.json": {
+      "sha256": "123ba6893baf3095566f69c08c4653d44fd98608b6ec896d0b04117b01531dea",
+      "bytes": 762
+    },
+    "configs/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "configs/memory_config.json": {
+      "sha256": "51ff06eb6e8fa9a2670fec2eacfcdd8cc20b121ce8b172563c919161c9720a4e",
+      "bytes": 136
+    },
+    "data/assessments/shawshank_custom_v1/questions.json": {
+      "sha256": "3e66c95f8ba4e6a159dcd36c0e957f706c790d037014aa094469078479c4a4a9",
+      "bytes": 6367
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "input_tokens": 39,
+  "batch": 1,
+  "dimension": 1024,
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "texts": [
+    "How many magic tricks does the father teach his daughter in the video?"
+  ],
+  "role": "query",
+  "source": "actual formal memories or actual formal Search query"
+}

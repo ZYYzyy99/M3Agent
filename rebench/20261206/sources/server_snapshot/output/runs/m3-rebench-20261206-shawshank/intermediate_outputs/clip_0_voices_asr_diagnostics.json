@@ -1,0 +1,235 @@
+{
+  "policy": "whisperx-bounds-v1",
+  "decode_policy": "segment-vad/word-no-vad/word-vad-v1",
+  "audio_seconds": 30.03,
+  "attempts": [
+    {
+      "vad_filter": true,
+      "word_timestamps": false,
+      "hallucination_silence_threshold": null,
+      "started_at_unix": 1796598177.1522138,
+      "raw_segments": [
+        {
+          "start": 23.54,
+          "end": 30.04,
+          "text": " If I didn't care more than words care.",
+          "words": []
+        }
+      ],
+      "whisper_segment_output_tokens": 12,
+      "pre_alignment_corrections": [
+        {
+          "segment": 0,
+          "kind": "end_clamp",
+          "before": 30.04,
+          "after": 30.03
+        }
+      ],
+      "aligned_segments": [
+        {
+          "start": 23.7,
+          "end": 30.01,
+          "text": " If I didn't care more than words care.",
+          "words": [
+            {
+              "word": "If",
+              "start": 23.7,
+              "end": 23.76,
+              "score": 0.438
+            },
+            {
+              "word": "I",
+              "start": 24.121,
+              "end": 24.241,
+              "score": 0.935
+            },
+            {
+              "word": "didn't",
+              "start": 24.301,
+              "end": 25.022,
+              "score": 0.756
+            },
+            {
+              "word": "care",
+              "start": 25.102,
+              "end": 28.407,
+              "score": 0.91
+            },
+            {
+              "word": "more",
+              "start": 28.708,
+              "end": 29.008,
+              "score": 0.92
+            },
+            {
+              "word": "than",
+              "start": 29.089,
+              "end": 29.289,
+              "score": 0.912
+            },
+            {
+              "word": "words",
+              "start": 29.369,
+              "end": 29.83,
+              "score": 0.831
+            },
+            {
+              "word": "care.",
+              "start": 29.85,
+              "end": 30.01,
+              "score": 0.233
+            }
+          ]
+        }
+      ],
+      "post_alignment_corrections": [],
+      "diarization_segments": [
+        {
+          "start": 23.453468750000003,
+          "end": 26.89596875,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start": 28.58346875,
+          "end": 29.96721875,
+          "speaker": "SPEAKER_00"
+        }
+      ],
+      "speaker_segments_before_gap_fill": [
+        {
+          "start": 23.7,
+          "end": 30.01,
+          "text": " If I didn't care more than words care.",
+          "words": [
+            {
+              "word": "If",
+              "start": 23.7,
+              "end": 23.76,
+              "score": 0.438,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "I",
+              "start": 24.121,
+              "end": 24.241,
+              "score": 0.935,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "didn't",
+              "start": 24.301,
+              "end": 25.022,
+              "score": 0.756,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "care",
+              "start": 25.102,
+              "end": 28.407,
+              "score": 0.91,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "more",
+              "start": 28.708,
+              "end": 29.008,
+              "score": 0.92,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "than",
+              "start": 29.089,
+              "end": 29.289,
+              "score": 0.912,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "words",
+              "start": 29.369,
+              "end": 29.83,
+              "score": 0.831,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "care.",
+              "start": 29.85,
+              "end": 30.01,
+              "score": 0.233,
+              "speaker": "SPEAKER_00"
+            }
+          ],
+          "speaker": "SPEAKER_00"
+        }
+      ],
+      "duration_filtered_unlabelled": [],
+      "speaker_gap_corrections": [],
+      "speaker_segments": [
+        {
+          "start": 23.7,
+          "end": 30.01,
+          "text": " If I didn't care more than words care.",
+          "words": [
+            {
+              "word": "If",
+              "start": 23.7,
+              "end": 23.76,
+              "score": 0.438,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "I",
+              "start": 24.121,
+              "end": 24.241,
+              "score": 0.935,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "didn't",
+              "start": 24.301,
+              "end": 25.022,
+              "score": 0.756,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "care",
+              "start": 25.102,
+              "end": 28.407,
+              "score": 0.91,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "more",
+              "start": 28.708,
+              "end": 29.008,
+              "score": 0.92,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "than",
+              "start": 29.089,
+              "end": 29.289,
+              "score": 0.912,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "words",
+              "start": 29.369,
+              "end": 29.83,
+              "score": 0.831,
+              "speaker": "SPEAKER_00"
+            },
+            {
+              "word": "care.",
+              "start": 29.85,
+              "end": 30.01,
+              "score": 0.233,
+              "speaker": "SPEAKER_00"
+            }
+          ],
+          "speaker": "SPEAKER_00"
+        }
+      ]
+    }
+  ],
+  "status": "complete"
+}

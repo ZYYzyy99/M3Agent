@@ -1,0 +1,41 @@
+{
+  "wav2vec2_alignment": {
+    "class": "transformers.models.wav2vec2.modeling_wav2vec2.Wav2Vec2ForCTC",
+    "parameter_elements": 94396320,
+    "requires_grad_parameter_elements": 94396320,
+    "buffer_elements": 0,
+    "parameter_dtype_elements": {
+      "torch.float32": 94396320
+    },
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "scope": "loaded nn.Module tensors; requires_grad describes flags, not a training run"
+  },
+  "pyannote_segmentation": {
+    "class": "pyannote.audio.models.segmentation.PyanNet.PyanNet",
+    "parameter_elements": 1473265,
+    "requires_grad_parameter_elements": 1473265,
+    "buffer_elements": 250,
+    "parameter_dtype_elements": {
+      "torch.float32": 1473265
+    },
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "scope": "loaded nn.Module tensors; requires_grad describes flags, not a training run"
+  },
+  "pyannote_embedding": {
+    "class": "pyannote.audio.models.embedding.wespeaker.WeSpeakerResNet34",
+    "parameter_elements": 6634336,
+    "requires_grad_parameter_elements": 6634336,
+    "buffer_elements": 8548,
+    "parameter_dtype_elements": {
+      "torch.float32": 6634336
+    },
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "scope": "loaded nn.Module tensors; requires_grad describes flags, not a training run"
+  }
+}

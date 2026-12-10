@@ -1,0 +1,19 @@
+{
+  "event_id": "60606f5c846a40d9bf08450627b27703",
+  "request_id": "392b60d201bc4051847d933eeb0c9bc4",
+  "span_id": "392b60d201bc4051847d933eeb0c9bc4",
+  "parent_span_id": null,
+  "event_type": "pipeline_stage_end",
+  "experiment_id": "m3-rebench-profiler-retrieval-dot-products",
+  "run_id": "run-001",
+  "session_id": "1a859f377e48453285232c14476aa905",
+  "stage": "profiler-retrieval-dot-products",
+  "start_time_utc": "2026-12-07T05:00:36.490447+00:00",
+  "monotonic_start_s": 158066.07680076,
+  "status": "success",
+  "log": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/profiler/profiler-retrieval-dot-products.1a859f377e48453285232c14476aa905.log",
+  "pid": 193211,
+  "end_time_utc": "2026-12-07T05:01:15.385408+00:00",
+  "seconds": 38.89498422300676,
+  "exit_code": 0
+}

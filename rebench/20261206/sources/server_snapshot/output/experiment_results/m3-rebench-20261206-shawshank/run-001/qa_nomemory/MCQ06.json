@@ -1,0 +1,77 @@
+{
+  "id": "MCQ06",
+  "type": "mcq",
+  "prompt": "哪一项最准确、完整地描述了 Tommy 向 Andy 提供的、可能证明 Andy 无辜的关键证词？\nA. 他曾经在其他监狱见过真正的凶手。\nB. 他听一名狱友讲述过一起涉及 Andy 妻子和另一名男子的谋杀案，供述者承认自己实施了这起犯罪。\nC. 他发现 Andy 曾经伪造过银行账户。\nD. 他从监狱长那里得知了案件的调查报告。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+  "options": {
+    "A": "他曾经在其他监狱见过真正的凶手。",
+    "B": "他听一名狱友讲述过一起涉及 Andy 妻子和另一名男子的谋杀案，供述者承认自己实施了这起犯罪。",
+    "C": "他发现 Andy 曾经伪造过银行账户。",
+    "D": "他从监狱长那里得知了案件的调查报告。"
+  },
+  "reference": {
+    "id": "MCQ06",
+    "answer": "B",
+    "evidence": "Tommy 转述此前狱友 Elmo Blatch 对谋杀案的供述，案情与 Andy 的案件对应。",
+    "dimensions": [
+      "跨人物关联",
+      "跨事件关联"
+    ],
+    "original_question": "Tommy 向 Andy 讲述的哪件事情，使 Andy 有机会证明自己是无辜的？"
+  },
+  "time_reference": null,
+  "answer": "B",
+  "predicted": "B",
+  "result_valid": true,
+  "correct": true,
+  "grade_status": "automatic_option_comparison",
+  "trace": {
+    "status": "answered",
+    "question": "哪一项最准确、完整地描述了 Tommy 向 Andy 提供的、可能证明 Andy 无辜的关键证词？\nA. 他曾经在其他监狱见过真正的凶手。\nB. 他听一名狱友讲述过一起涉及 Andy 妻子和另一名男子的谋杀案，供述者承认自己实施了这起犯罪。\nC. 他发现 Andy 曾经伪造过银行账户。\nD. 他从监狱长那里得知了案件的调查报告。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。",
+    "answer": "B",
+    "trace": [
+      {
+        "round": 1,
+        "action": "Search",
+        "content": "What did Tommy tell Andy in The Shawshank Redemption about Elmo Blatch confessing to murdering Andy’s wife and her lover?",
+        "retrieved_memories": {}
+      },
+      {
+        "round": 2,
+        "action": "Answer",
+        "content": "B"
+      }
+    ],
+    "conversations": [
+      {
+        "role": "system",
+        "content": "You are given a question and some relevant knowledge. Your task is to reason about whether the provided knowledge is sufficient to answer the question. If it is sufficient, output [Answer] followed by the answer. If it is not sufficient, output [Search] and generate a query that will be encoded into embeddings for a vector similarity search. The query will help retrieve additional information from a memory bank.\n\nQuestion: 哪一项最准确、完整地描述了 Tommy 向 Andy 提供的、可能证明 Andy 无辜的关键证词？\nA. 他曾经在其他监狱见过真正的凶手。\nB. 他听一名狱友讲述过一起涉及 Andy 妻子和另一名男子的谋杀案，供述者承认自己实施了这起犯罪。\nC. 他发现 Andy 曾经伪造过银行账户。\nD. 他从监狱长那里得知了案件的调查报告。\n根据电影记忆选择最佳选项。最终 Action: [Answer] 的 Content 只能是 A、B、C 或 D 一个字母。\n检索时可以使用 Andy、Red、Norton 等英文人物名和英文关键词。"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Search]\nContent: What did Tommy tell Andy in The Shawshank Redemption about Elmo Blatch confessing to murdering Andy’s wife and her lover?"
+      },
+      {
+        "role": "user",
+        "content": "Searched knowledge: {}\n(The search result is empty. Please try searching from another perspective.)\n\nOutput the answer in the format:\nAction: [Answer] or [Search]\nContent: {content}\n\nIf the answer cannot be derived yet, the {content} should be a single search query that would help retrieve the missing information. The search {content} needs to be different from the previous.\nYou can get the mapping relationship between character ID and name by using search query such as: \"What is the name of <character_{i}>\" or \"What is the character id of {name}\".\nAfter obtaining the mapping, it is best to use character ID instead of name for searching.\nIf the answer can be derived from the provided knowledge, the {content} is the specific answer to the question. Only name can appear in the answer, not character ID like <character_{i}>."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: [Answer]\nContent: B"
+      }
+    ]
+  },
+  "error_type": null,
+  "seconds": 3.6648921520099975,
+  "condition": "no-memory-empty-search",
+  "tools": {
+    "Search": 1,
+    "Answer": 1,
+    "other": 0,
+    "retrieved_unique_clips": [],
+    "empty_searches": 1
+  }
+}

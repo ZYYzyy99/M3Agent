@@ -1,0 +1,19 @@
+{
+  "event_id": "f23b88fa927740a3891929716844e42b",
+  "request_id": "760087c08efc4810a82c86ecd1ddaf00",
+  "span_id": "760087c08efc4810a82c86ecd1ddaf00",
+  "parent_span_id": null,
+  "event_type": "pipeline_stage_end",
+  "experiment_id": "m3-rebench-profiler-prepare-inputs",
+  "run_id": "run-001",
+  "session_id": "4b59fdcffc5b4fa3921098a9f0aa39e5",
+  "stage": "profiler-prepare-inputs",
+  "start_time_utc": "2026-12-07T05:02:45.513098+00:00",
+  "monotonic_start_s": 158195.099454683,
+  "status": "success",
+  "log": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/profiler/profiler-prepare-inputs.4b59fdcffc5b4fa3921098a9f0aa39e5.log",
+  "pid": 197637,
+  "end_time_utc": "2026-12-07T05:02:53.708162+00:00",
+  "seconds": 8.19509284402011,
+  "exit_code": 0
+}

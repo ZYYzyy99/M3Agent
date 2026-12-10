@@ -1,0 +1,108 @@
+{
+  "provenance": {
+    "video": "shawshank",
+    "clip_id": 0,
+    "clip_sha256": "28d8eaec8deeecd8128be22081887f407e12cb21175ea3ea3b0c399ced8a9322",
+    "memory_input_signature": "e33eeb87d7359c4cb09d2875278a70719b1a0679ae0730e819c51e5eb2cc7e96",
+    "formal_input_signature_match": true,
+    "source": "first actual formal clip, empty initial graph",
+    "face_identity_count": 0,
+    "voice_identity_count": 1
+  },
+  "rows": [
+    {
+      "video": "shawshank",
+      "clip_id": 0,
+      "repeat": 0,
+      "warmup": true,
+      "input_tokens": 23365,
+      "seconds": 2.981517808,
+      "tokens_per_s": 7836.612592856934,
+      "inputs_embeds_shape": [
+        1,
+        23365,
+        3584
+      ],
+      "inputs_embeds_dtype": "torch.bfloat16",
+      "last_hidden_state_fingerprint": "35270ecd2f7de5cceaa86bef7604e0cc22eaf9d6da82976af26108319b0b2ef2",
+      "empty_kv_cache_before": true,
+      "output_cache_length": 23365,
+      "peak_allocated_bytes": {
+        "0": 13814727680,
+        "1": 12516841984
+      }
+    },
+    {
+      "video": "shawshank",
+      "clip_id": 0,
+      "repeat": 1,
+      "warmup": false,
+      "input_tokens": 23365,
+      "seconds": 2.979009894,
+      "tokens_per_s": 7843.209935978816,
+      "inputs_embeds_shape": [
+        1,
+        23365,
+        3584
+      ],
+      "inputs_embeds_dtype": "torch.bfloat16",
+      "last_hidden_state_fingerprint": "35270ecd2f7de5cceaa86bef7604e0cc22eaf9d6da82976af26108319b0b2ef2",
+      "empty_kv_cache_before": true,
+      "output_cache_length": 23365,
+      "peak_allocated_bytes": {
+        "0": 14388945920,
+        "1": 13449946624
+      }
+    },
+    {
+      "video": "shawshank",
+      "clip_id": 0,
+      "repeat": 2,
+      "warmup": false,
+      "input_tokens": 23365,
+      "seconds": 2.983580847,
+      "tokens_per_s": 7831.193856701951,
+      "inputs_embeds_shape": [
+        1,
+        23365,
+        3584
+      ],
+      "inputs_embeds_dtype": "torch.bfloat16",
+      "last_hidden_state_fingerprint": "35270ecd2f7de5cceaa86bef7604e0cc22eaf9d6da82976af26108319b0b2ef2",
+      "empty_kv_cache_before": true,
+      "output_cache_length": 23365,
+      "peak_allocated_bytes": {
+        "0": 14388945920,
+        "1": 13449946624
+      }
+    },
+    {
+      "video": "shawshank",
+      "clip_id": 0,
+      "repeat": 3,
+      "warmup": false,
+      "input_tokens": 23365,
+      "seconds": 2.981058119,
+      "tokens_per_s": 7837.821024381041,
+      "inputs_embeds_shape": [
+        1,
+        23365,
+        3584
+      ],
+      "inputs_embeds_dtype": "torch.bfloat16",
+      "last_hidden_state_fingerprint": "35270ecd2f7de5cceaa86bef7604e0cc22eaf9d6da82976af26108319b0b2ef2",
+      "empty_kv_cache_before": true,
+      "output_cache_length": 23365,
+      "peak_allocated_bytes": {
+        "0": 14388945920,
+        "1": 13449946624
+      }
+    }
+  ],
+  "n_measured": 3,
+  "input_tokens": 23365,
+  "mean_seconds": 2.9812162866666667,
+  "mean_tokens_per_s": 7837.408272353936,
+  "weighted_tokens_per_s": 7837.405190793683,
+  "sample_std_seconds": 0.002289577600811178
+}

@@ -1,0 +1,2639 @@
+{
+  "path": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/runs/m3-rebench-20261206-shawshank/memory.pkl",
+  "bytes": 91660677,
+  "sha256": "dea262a1670ba75058372cb1a13dbfdf87726887e742e8e432aea629df129c8a",
+  "reload_s": 0.5909534989914391,
+  "nodes": 8813,
+  "node_types": {
+    "voice": 74,
+    "episodic": 4039,
+    "semantic": 4628,
+    "img": 72
+  },
+  "directional_edge_entries": 8388,
+  "unique_effective_undirected_edges": 4194,
+  "effective_edge_definition": "positive weight with both endpoints present",
+  "isolated_nodes": 5133,
+  "isolated_node_ratio": 0.5824350391467151,
+  "edge_weight_min": 1.0,
+  "edge_weight_max": 33.0,
+  "automatic_character_count": 79,
+  "not_true_person_count": true,
+  "text_vector_dimensions": {
+    "1024": 8667
+  },
+  "embedding_signature": {
+    "schema_version": 1,
+    "model": "Qwen/Qwen3-Embedding-0.6B",
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "dimension": 1024,
+    "pooling": "last_non_padding_token",
+    "normalization": "l2",
+    "max_length": 8192,
+    "query_instruction": "Given a question about a video, retrieve relevant episodic or semantic memories that answer the question"
+  },
+  "text_clips": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285
+  ],
+  "memory_cache_clips": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285
+  ],
+  "per_clip_memories": [
+    {
+      "clip_id": 0,
+      "episodic_count": 14,
+      "semantic_count": 11,
+      "present_in_text_clip_index": true,
+      "input_signature": "e33eeb87d7359c4cb09d2875278a70719b1a0679ae0730e819c51e5eb2cc7e96"
+    },
+    {
+      "clip_id": 1,
+      "episodic_count": 11,
+      "semantic_count": 8,
+      "present_in_text_clip_index": true,
+      "input_signature": "784b78374e86a78ce74152bc4156a0a8ceac6af5313e46da44709a91e83f813f"
+    },
+    {
+      "clip_id": 2,
+      "episodic_count": 12,
+      "semantic_count": 10,
+      "present_in_text_clip_index": true,
+      "input_signature": "de107aafa37b4906b880644fc2495067dcd2f6d975402dc9cf6a9ad5629bd1c1"
+    },
+    {
+      "clip_id": 3,
+      "episodic_count": 15,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "8785453420ffbdb1d78237a6d2f1803e673cdb5fea54154d0904085d41a7f00d"
+    },
+    {
+      "clip_id": 4,
+      "episodic_count": 14,
+      "semantic_count": 24,
+      "present_in_text_clip_index": true,
+      "input_signature": "c851e709d63492208726a2d2a9e9fc33c5d1d366dbe01be9b373b0aef446971b"
+    },
+    {
+      "clip_id": 5,
+      "episodic_count": 17,
+      "semantic_count": 24,
+      "present_in_text_clip_index": true,
+      "input_signature": "dd033139ac4eb4117ef8e37bbced69cf9a1fba892dea08eb7a094b5394442803"
+    },
+    {
+      "clip_id": 6,
+      "episodic_count": 19,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "ff52491fe796eb7f0fc55f5e7d81396ad238da04c0c4684800597a0761c4295d"
+    },
+    {
+      "clip_id": 7,
+      "episodic_count": 12,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "ce390ab9dc72e2ea9c7f4c1f572e226866186817f7490271c8a232cfaa832760"
+    },
+    {
+      "clip_id": 8,
+      "episodic_count": 12,
+      "semantic_count": 22,
+      "present_in_text_clip_index": true,
+      "input_signature": "13e9adcb49b7b98af1be38874e3e06667601e42e9f4030fc3bfc6ea095aca2c0"
+    },
+    {
+      "clip_id": 9,
+      "episodic_count": 9,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "ecf9c157a5b3dab1dc5c0613484a2df99c08166db1041b8d8e192d563af0b038"
+    },
+    {
+      "clip_id": 10,
+      "episodic_count": 13,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "7e2b769df6e6c93c02cf710d7d624eef026c786911c9a97593380394c411c96f"
+    },
+    {
+      "clip_id": 11,
+      "episodic_count": 11,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "a0d6daad4c87584f4f15b5cb0144d08e540cfe9e8e9160e1460fc4c455d05440"
+    },
+    {
+      "clip_id": 12,
+      "episodic_count": 10,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "933d8aa14bb41e814a813e9768738a92532128fc5c998c3ec84a6ffe16aaa0be"
+    },
+    {
+      "clip_id": 13,
+      "episodic_count": 15,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "178426639b141bb15191c4d45bb12927e25e5e8edbcf5dfc338c5ab3d4f5c08b"
+    },
+    {
+      "clip_id": 14,
+      "episodic_count": 7,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "c3abcefc85f80a43b115934fad18c0b894c4cf2e2eff7114e40d1d8f77a9e6b5"
+    },
+    {
+      "clip_id": 15,
+      "episodic_count": 13,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "ffe248bd18d39e2d7331cd5beac39aae3a0b21013aedaaafd8d79204bf2abb9c"
+    },
+    {
+      "clip_id": 16,
+      "episodic_count": 23,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "22e8b4ab5b5e0851cd849daaf79d0f03e01a3a6764bbdf11c50cc0d97a2786f7"
+    },
+    {
+      "clip_id": 17,
+      "episodic_count": 15,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "288699d4830dd6aa3e9b5d2a31d50bf777946abbc66a10e013b669e028c8a618"
+    },
+    {
+      "clip_id": 18,
+      "episodic_count": 12,
+      "semantic_count": 10,
+      "present_in_text_clip_index": true,
+      "input_signature": "46de60eac30bb5ceb66572d34ab20b260f9484b49bc2338c6aff4d6306802c25"
+    },
+    {
+      "clip_id": 19,
+      "episodic_count": 18,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "7aa790af8848c4eb320c8b42878c600b1530586488d3e57d9adccb83e57169a0"
+    },
+    {
+      "clip_id": 20,
+      "episodic_count": 18,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "c5be0498db07e6be8b7e6f2c91d4310f3d3e14f0f92eed192c50264e59cf1f90"
+    },
+    {
+      "clip_id": 21,
+      "episodic_count": 11,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "5f0b01b8159140f17891a3b38f1a27406609497858f86decf89e52861d877dde"
+    },
+    {
+      "clip_id": 22,
+      "episodic_count": 16,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "a422377f4274a1327901a6c889a47903f6dddfadc3101d53469f7f4da4a15329"
+    },
+    {
+      "clip_id": 23,
+      "episodic_count": 21,
+      "semantic_count": 22,
+      "present_in_text_clip_index": true,
+      "input_signature": "143c70bb9e80fd9bb38425a187b4221f30ecde165a2c4ec3db6b01ec5a9f37e8"
+    },
+    {
+      "clip_id": 24,
+      "episodic_count": 19,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "dd00f4aef9b72a9ac40a9a246ac4e3a92b47b0e5799bb601bb84a692a6930d6c"
+    },
+    {
+      "clip_id": 25,
+      "episodic_count": 11,
+      "semantic_count": 10,
+      "present_in_text_clip_index": true,
+      "input_signature": "e4bc5a5a0ad5ab186b8f408aeb10c59aaa89726fbf2fc4e09c2e1808c6f2f545"
+    },
+    {
+      "clip_id": 26,
+      "episodic_count": 13,
+      "semantic_count": 22,
+      "present_in_text_clip_index": true,
+      "input_signature": "6685a6e9652f3a39a1d134f530a6a8f6cf20ff29a86737645db105aef350b77a"
+    },
+    {
+      "clip_id": 27,
+      "episodic_count": 14,
+      "semantic_count": 24,
+      "present_in_text_clip_index": true,
+      "input_signature": "7487cc810299fbcfbf49f2f1fa6ae165371874c2269bd7197c946dabb23f6078"
+    },
+    {
+      "clip_id": 28,
+      "episodic_count": 13,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "8c0bab4615fbe2b24f955b190f4099a61417d544f6c17858778407a9c00db17f"
+    },
+    {
+      "clip_id": 29,
+      "episodic_count": 27,
+      "semantic_count": 20,
+      "present_in_text_clip_index": true,
+      "input_signature": "4b1051f67f0aa1fbfc8ce8df25ba3358a59e87af8e450e4b3037f2db5fd2ef2b"
+    },
+    {
+      "clip_id": 30,
+      "episodic_count": 17,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "931a5535c3227936e8fd7a67a9128187a2ab455dcda2eddff631518aec023e3b"
+    },
+    {
+      "clip_id": 31,
+      "episodic_count": 18,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "e00b38d4deb256491d85024d2c0b4bb790492dd66cccda1255128b547c426466"
+    },
+    {
+      "clip_id": 32,
+      "episodic_count": 16,
+      "semantic_count": 11,
+      "present_in_text_clip_index": true,
+      "input_signature": "6d4a995d53c019f7ff41fdc6264c7ccf2e11092ba2cf9d1d7120210ab276d27b"
+    },
+    {
+      "clip_id": 33,
+      "episodic_count": 24,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "4354169696833c22c02870386df3cb6f204fb28335d1b4428345f198b64a571a"
+    },
+    {
+      "clip_id": 34,
+      "episodic_count": 14,
+      "semantic_count": 20,
+      "present_in_text_clip_index": true,
+      "input_signature": "10bb579a639d2883e7b45a013bac3cc9dd5f68e2f120c287214f6e7abc5734cd"
+    },
+    {
+      "clip_id": 35,
+      "episodic_count": 15,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "2a6782894e6a2ca17515cad0413edfe06b462841783d87c8ed9d731cd8d2bf42"
+    },
+    {
+      "clip_id": 36,
+      "episodic_count": 15,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "7f833a7862a34f8d5acc4e88d17b701a58fe8710e169f899f25951f9aa917573"
+    },
+    {
+      "clip_id": 37,
+      "episodic_count": 15,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "e063cba41d54349f5d3e75f1202b86401718cc68a00c557fc5cda2db66545f79"
+    },
+    {
+      "clip_id": 38,
+      "episodic_count": 15,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "7ef8269e7170d86a2d10ced4533542916a3acc31f2938eb1a55f551bcc7bf7a2"
+    },
+    {
+      "clip_id": 39,
+      "episodic_count": 12,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "05b52bae43a1664c8d6e7ab867827af357b69d85a2ccae8470f8ca2946d0779a"
+    },
+    {
+      "clip_id": 40,
+      "episodic_count": 17,
+      "semantic_count": 10,
+      "present_in_text_clip_index": true,
+      "input_signature": "cb5d7076fe39d7ae68ebf21f38781f09c37a8aea978538f9bafaa22cff2a9a4d"
+    },
+    {
+      "clip_id": 41,
+      "episodic_count": 17,
+      "semantic_count": 12,
+      "present_in_text_clip_index": true,
+      "input_signature": "e645b23e6b49e7e73adccdb68f9c53ce67541b421f1fff18e94a9315fa9844aa"
+    },
+    {
+      "clip_id": 42,
+      "episodic_count": 13,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "30a9bc4f5d4ca62729fb1f7a8e85623033f8f5d2c7d5cf9f94ae8d7bf6c0a2b3"
+    },
+    {
+      "clip_id": 43,
+      "episodic_count": 14,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "d7cd5e3481b3e8b0bde96f0fef390e3a192ab602bc660c2d60ac70d4eea46a91"
+    },
+    {
+      "clip_id": 44,
+      "episodic_count": 16,
+      "semantic_count": 22,
+      "present_in_text_clip_index": true,
+      "input_signature": "ec99aa61a6ce2b86d868417e3b9344674eb1cdefa0c4bc8028f34794246f7d3c"
+    },
+    {
+      "clip_id": 45,
+      "episodic_count": 14,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "97c21b38344dd6f7aa698684f52eb2b5bb83e55288089b4caf11c236650dfe05"
+    },
+    {
+      "clip_id": 46,
+      "episodic_count": 12,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "9d423b3e9d907083762d80e620ed22603647ebe29e0a0fea81078d689d23cdc7"
+    },
+    {
+      "clip_id": 47,
+      "episodic_count": 10,
+      "semantic_count": 13,
+      "present_in_text_clip_index": true,
+      "input_signature": "a4d101a458c7c19eb8495aaa8a5fc0e5de54302eb72dbc307e0022faaec3ceaa"
+    },
+    {
+      "clip_id": 48,
+      "episodic_count": 11,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "4d9b8326aa8109680e82fb50b6abf7f3f8b572a868cd394f7b8e2dfb139cb70f"
+    },
+    {
+      "clip_id": 49,
+      "episodic_count": 13,
+      "semantic_count": 20,
+      "present_in_text_clip_index": true,
+      "input_signature": "dcd73ba07383f1845ff6d457c086e74230c18dcebdccb6fb1a638285b6f532ea"
+    },
+    {
+      "clip_id": 50,
+      "episodic_count": 23,
+      "semantic_count": 21,
+      "present_in_text_clip_index": true,
+      "input_signature": "9f58179b5028b5def242336ffb62f3c21bb4ff2887cb3cdf02ceda70c4901921"
+    },
+    {
+      "clip_id": 51,
+      "episodic_count": 20,
+      "semantic_count": 21,
+      "present_in_text_clip_index": true,
+      "input_signature": "952c8fe0ae9346d483b86290e1f471a4878da22d3d663340a0af4238a2bf90c8"
+    },
+    {
+      "clip_id": 52,
+      "episodic_count": 22,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "e7b6625da5d30f91105de273247024434e43f7f80e7e93cf94d93093e98593ef"
+    },
+    {
+      "clip_id": 53,
+      "episodic_count": 16,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "3dd9b74a57720f23da213b1b266e7941412d91214511ba002067af737ec2bfe6"
+    },
+    {
+      "clip_id": 54,
+      "episodic_count": 19,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "6080e51f8bf489296e46165910857f177aca5c5fa80ff9b0595cf21d64021bf8"
+    },
+    {
+      "clip_id": 55,
+      "episodic_count": 17,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "8c83f91fef047b59740dbc9277f729ee2812397c5c7098af7078a18ed9f0a2ff"
+    },
+    {
+      "clip_id": 56,
+      "episodic_count": 11,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "98bb5f2fa03e5075bea5dd87cb46d7f025f50672e0ed4e48f2c96f55e3bc021a"
+    },
+    {
+      "clip_id": 57,
+      "episodic_count": 15,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "6503a390a20e6a020122a80d93d4265cfaa3f1162b54b7b81ed6af8a2b5d3389"
+    },
+    {
+      "clip_id": 58,
+      "episodic_count": 14,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "7cebebb863f98c97b6d6af19b3b9f4880ae9fc03a8e3c66ca1b6f5890948c74c"
+    },
+    {
+      "clip_id": 59,
+      "episodic_count": 11,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "146fb2f5bebb5c925ae0262efb73a60c436f2b99e1598f34ac137cb1aa65e53d"
+    },
+    {
+      "clip_id": 60,
+      "episodic_count": 18,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "487cb0dcff3c56d18e9dc7f0a1a44212b94b2ddf250d2b52dd31575b2548304e"
+    },
+    {
+      "clip_id": 61,
+      "episodic_count": 9,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "14641a735db5d2e99ba2d8d3d94a2511652b3839d18257d59df772fa35f19f0f"
+    },
+    {
+      "clip_id": 62,
+      "episodic_count": 14,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "f80c11a69608fbd18d75fb49439b4ca2206486f15abc81ea1c76421ac4b04ab6"
+    },
+    {
+      "clip_id": 63,
+      "episodic_count": 12,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "626c724de5fb3dbeab4136e56c900d266d789d6ab788ea9aa51272bb5f7d9fa9"
+    },
+    {
+      "clip_id": 64,
+      "episodic_count": 13,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "e499178eb70b38f72e47f5edbe4ae44380fe5410fe6b884d86d262088f5134d7"
+    },
+    {
+      "clip_id": 65,
+      "episodic_count": 15,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "abc3662b9ae03cf228113379dbab37286fc7f4298add202d724327ff3a51c8ca"
+    },
+    {
+      "clip_id": 66,
+      "episodic_count": 11,
+      "semantic_count": 20,
+      "present_in_text_clip_index": true,
+      "input_signature": "eccdcdcf3bba227a5f5e8bd62af686d13116848b3578398f08ffd68475a3caaf"
+    },
+    {
+      "clip_id": 67,
+      "episodic_count": 14,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "f5329f3af5aa4dd683a30b77ccc4f8f6229750ca016b4363de3ec9f23cd73dff"
+    },
+    {
+      "clip_id": 68,
+      "episodic_count": 18,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "03f6e3b43b8667377ae6a40d2abf5bca94d722be0dfeba6fcb106662760fb3d1"
+    },
+    {
+      "clip_id": 69,
+      "episodic_count": 15,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "cb36644809dd6993bab01b15f5fe6c650b7711598f880c5317fdcadc77a95f3c"
+    },
+    {
+      "clip_id": 70,
+      "episodic_count": 20,
+      "semantic_count": 24,
+      "present_in_text_clip_index": true,
+      "input_signature": "c26da62b966ce0dff94fdb8303736bc783d88d39af5a1c17c11c9cd6ae1db527"
+    },
+    {
+      "clip_id": 71,
+      "episodic_count": 16,
+      "semantic_count": 22,
+      "present_in_text_clip_index": true,
+      "input_signature": "4fa0bb66b23797ef8e643762043d75eac3d715f099fb02f6db1f10ba6e4b7ced"
+    },
+    {
+      "clip_id": 72,
+      "episodic_count": 16,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "639a4e4dbc7a6333846b35c50fc5714f54c834595d02ae60fd1113e971cbc30e"
+    },
+    {
+      "clip_id": 73,
+      "episodic_count": 18,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "ce114e716f9a14d7108c08bc079f81b3857fc4411b6eabb9c0ded9178ed0649f"
+    },
+    {
+      "clip_id": 74,
+      "episodic_count": 17,
+      "semantic_count": 21,
+      "present_in_text_clip_index": true,
+      "input_signature": "ef24825b98449383d683955ab2966ac7da110826fbf2ee9dc3038c9a3965e357"
+    },
+    {
+      "clip_id": 75,
+      "episodic_count": 20,
+      "semantic_count": 24,
+      "present_in_text_clip_index": true,
+      "input_signature": "74a3a644a9ed75cb91c501a11f545ad16cbcd70052918ea4b7441e33e7627a19"
+    },
+    {
+      "clip_id": 76,
+      "episodic_count": 16,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "55dc3c770fa424444adac41ad54c7ae54b39c7be5af3ba0e3cc49d751c412661"
+    },
+    {
+      "clip_id": 77,
+      "episodic_count": 11,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "3f774a7064d21b630e7c312731889d4034e6360e8aa73eeddefb1f73f7581842"
+    },
+    {
+      "clip_id": 78,
+      "episodic_count": 16,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "dc96e7900a10e8cb092a927534f8ba116861577a933f5e7c5ce9a7dc792a34c4"
+    },
+    {
+      "clip_id": 79,
+      "episodic_count": 14,
+      "semantic_count": 13,
+      "present_in_text_clip_index": true,
+      "input_signature": "9bc66c5c20517ade6efde00be1e5435efba5700eca14ffdaf49b5b00003ae17e"
+    },
+    {
+      "clip_id": 80,
+      "episodic_count": 8,
+      "semantic_count": 13,
+      "present_in_text_clip_index": true,
+      "input_signature": "4417c44dec1bcae8f5d43739836c512453b8dd0323262961507e4f7c15e004c7"
+    },
+    {
+      "clip_id": 81,
+      "episodic_count": 10,
+      "semantic_count": 10,
+      "present_in_text_clip_index": true,
+      "input_signature": "aa4c6ac47074aedbad54d26c5774a3a414622c233a268f7edfa253c16c72376b"
+    },
+    {
+      "clip_id": 82,
+      "episodic_count": 12,
+      "semantic_count": 20,
+      "present_in_text_clip_index": true,
+      "input_signature": "392c99cbe746b72452b0a1df648650bb0d82e809077cd266e81553eeb9161828"
+    },
+    {
+      "clip_id": 83,
+      "episodic_count": 15,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "56652b3d26d0193997227577301d510334d245b730296b98e283b732ac6863b0"
+    },
+    {
+      "clip_id": 84,
+      "episodic_count": 21,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "eb8f1db85da54038655d022a77c1f9ae73e049e4006a439e478f8d679fe2cf9f"
+    },
+    {
+      "clip_id": 85,
+      "episodic_count": 14,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "4a4ec62e11c39d9ec3ac1b00e57485906a6d5e3791531b4743bacb22645d44ce"
+    },
+    {
+      "clip_id": 86,
+      "episodic_count": 14,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "3088346a820cc8fa29100f7e658f9c8c7f0d96a8484ccde9716e0038b07a9ace"
+    },
+    {
+      "clip_id": 87,
+      "episodic_count": 17,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "43ac05d5898892b46694bc196e3988396894e2121de18b390fba34e1aaff9f72"
+    },
+    {
+      "clip_id": 88,
+      "episodic_count": 17,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "a10122cd9ca889f97be82b5670b9c7f411948dd6bc3d3cb515b0d352b3fb84c8"
+    },
+    {
+      "clip_id": 89,
+      "episodic_count": 19,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "773ca5338215ed485b4255d6e4ebd06398e58c847d64a3207c636f2d6872b293"
+    },
+    {
+      "clip_id": 90,
+      "episodic_count": 20,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "13f9fed8d249372fb0e5b84e650150b6242e9e601a3ed6fd3a7a853bca9d6931"
+    },
+    {
+      "clip_id": 91,
+      "episodic_count": 14,
+      "semantic_count": 25,
+      "present_in_text_clip_index": true,
+      "input_signature": "88619fd426cc02a933fc05c859a42afc56195b7a6494077d77bb915ffd43e699"
+    },
+    {
+      "clip_id": 92,
+      "episodic_count": 15,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "0c7aa9c04e95b7201b951bcfd75c8bccf81a62095b60d4afb82af7175dad672d"
+    },
+    {
+      "clip_id": 93,
+      "episodic_count": 18,
+      "semantic_count": 11,
+      "present_in_text_clip_index": true,
+      "input_signature": "61d2c8867e0a9bb6c5f78bcccee75e485f1f078312fbcc225d193841db501fd5"
+    },
+    {
+      "clip_id": 94,
+      "episodic_count": 17,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "a4e1e2b2ca0eedadcca1993254a00ac787fdcc7e7182f2660bfde9e74d60c4d2"
+    },
+    {
+      "clip_id": 95,
+      "episodic_count": 18,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "a0359b4dfb89ef51cf7cf8cf27d24574390cf4abd375ee0714153602c973c7b4"
+    },
+    {
+      "clip_id": 96,
+      "episodic_count": 14,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "2c4c8139a08cea1f217211efb77cff61852775057c1edef0a53fa229d32b2a28"
+    },
+    {
+      "clip_id": 97,
+      "episodic_count": 11,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "a214d9d0b547cce7d26c9ea70f2988e8b9f0c3913f33cef2d4bbda2bd8d8c2a0"
+    },
+    {
+      "clip_id": 98,
+      "episodic_count": 13,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "6369744df70aeb7c48dd4ea152753f6af119add47431f1b78007b27694947767"
+    },
+    {
+      "clip_id": 99,
+      "episodic_count": 11,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "7d3b896022c682dc46edb94bda82d8a8c954becd9ac628b65ee3885c38eb5fa6"
+    },
+    {
+      "clip_id": 100,
+      "episodic_count": 14,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "18a6cb00c3d2c5f6967e88f3856eae46e948e284448b925bae83e22b9e8ee8a3"
+    },
+    {
+      "clip_id": 101,
+      "episodic_count": 15,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "4785ad3161bbf589e49bb7ed38f7ffc00b89f8d90a9ffe598c49a9e4a5fec4a9"
+    },
+    {
+      "clip_id": 102,
+      "episodic_count": 17,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "9223360f808f066c5a131e620fd0dabf8999a1b1454480c63b90a637d845787d"
+    },
+    {
+      "clip_id": 103,
+      "episodic_count": 17,
+      "semantic_count": 22,
+      "present_in_text_clip_index": true,
+      "input_signature": "3810fc1120e99974f4c9e45c922dc074871fd9239a888742b586eb3cec1d6d2b"
+    },
+    {
+      "clip_id": 104,
+      "episodic_count": 17,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "f9598dbfc1f478e4411a88d1d2bacdc481974c418b523ac93df5eb9ae42e629b"
+    },
+    {
+      "clip_id": 105,
+      "episodic_count": 17,
+      "semantic_count": 21,
+      "present_in_text_clip_index": true,
+      "input_signature": "b0d2c6a7f18490085f9afcd55b32c86593bcdcb3db3cf59fa0f8a09441f3fdf3"
+    },
+    {
+      "clip_id": 106,
+      "episodic_count": 16,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "548a3f99dd5ca21f546bd2ced8feb211eb0c8282d7dfb01e3f9224566ab22ea1"
+    },
+    {
+      "clip_id": 107,
+      "episodic_count": 17,
+      "semantic_count": 24,
+      "present_in_text_clip_index": true,
+      "input_signature": "add4d6014b47c74c61107d8e7d48619791ebeb6c4b8b250143fbe4e091f27fc7"
+    },
+    {
+      "clip_id": 108,
+      "episodic_count": 12,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "d4dc6659f96bc89952f8c46c9ca3f5e081e7159aa99edbd5c6d03964239bad9e"
+    },
+    {
+      "clip_id": 109,
+      "episodic_count": 13,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "76a6241eeb3a2d0cfa4fad5dfd8a215563bdb56bb0078226ffdc21f514b1ab9a"
+    },
+    {
+      "clip_id": 110,
+      "episodic_count": 20,
+      "semantic_count": 24,
+      "present_in_text_clip_index": true,
+      "input_signature": "6b2ab0275b9e0c2f814ff90a4b8f06f696177b69fc06393d2ff2934a9fa4e66d"
+    },
+    {
+      "clip_id": 111,
+      "episodic_count": 17,
+      "semantic_count": 26,
+      "present_in_text_clip_index": true,
+      "input_signature": "d53c1375bc9926c1fcc73149a65e0297d63e2e2b0fbc67f37d20519752133b64"
+    },
+    {
+      "clip_id": 112,
+      "episodic_count": 20,
+      "semantic_count": 20,
+      "present_in_text_clip_index": true,
+      "input_signature": "7cda07423879901c7e06556829c0e3b95d61f45727d000d973a27cba6431d161"
+    },
+    {
+      "clip_id": 113,
+      "episodic_count": 16,
+      "semantic_count": 27,
+      "present_in_text_clip_index": true,
+      "input_signature": "a98985059212c02c077baf13451e168010a6d1f9e1bdcb418b4b14583ab6cd81"
+    },
+    {
+      "clip_id": 114,
+      "episodic_count": 18,
+      "semantic_count": 27,
+      "present_in_text_clip_index": true,
+      "input_signature": "d986ef677c891358feea88b44dcfc00695cc9f6c25e9cb068ad70d33a791635b"
+    },
+    {
+      "clip_id": 115,
+      "episodic_count": 17,
+      "semantic_count": 20,
+      "present_in_text_clip_index": true,
+      "input_signature": "5b2504d7f10126c5b640519e96b015b1ad0f619d6af045da7b44ed306a24de63"
+    },
+    {
+      "clip_id": 116,
+      "episodic_count": 18,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "aaef5bd62e1d9945bd3b21845c3102106bb4a5028b871e10799677fcbd1e8a5a"
+    },
+    {
+      "clip_id": 117,
+      "episodic_count": 12,
+      "semantic_count": 25,
+      "present_in_text_clip_index": true,
+      "input_signature": "cedeb873b2f9b8d42ccb0ac3e372006906a39dfabecc5a587a4e3084faa32f74"
+    },
+    {
+      "clip_id": 118,
+      "episodic_count": 16,
+      "semantic_count": 20,
+      "present_in_text_clip_index": true,
+      "input_signature": "faeaa33ed8fcecb0c4092e5f316bfcce25a21f092b7f09aca73e7c66b0af8e6a"
+    },
+    {
+      "clip_id": 119,
+      "episodic_count": 19,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "f3998a2db7b5a2e71fff9f36a4b08ebafec521c8abe267189f744e1091ac96c8"
+    },
+    {
+      "clip_id": 120,
+      "episodic_count": 7,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "0a8984d78e7eff40463e1d15ed58b8752b18700bbafd0dc46cf66841539eace3"
+    },
+    {
+      "clip_id": 121,
+      "episodic_count": 13,
+      "semantic_count": 12,
+      "present_in_text_clip_index": true,
+      "input_signature": "6694afb98cdfad057ba01c36db00d39d49a907b12d8e327140998aa58ddcb42b"
+    },
+    {
+      "clip_id": 122,
+      "episodic_count": 12,
+      "semantic_count": 12,
+      "present_in_text_clip_index": true,
+      "input_signature": "5705c9c20138fded0f8037a02d0eb3c7c625ff9551c7e1e1919a0bd7674b21f3"
+    },
+    {
+      "clip_id": 123,
+      "episodic_count": 11,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "fe698abc8920d6fd4cfd3aa075fce7f6d9ea8f7f4252c7997a50689b14c1b073"
+    },
+    {
+      "clip_id": 124,
+      "episodic_count": 14,
+      "semantic_count": 13,
+      "present_in_text_clip_index": true,
+      "input_signature": "edbbdf3d662570db2cb9ad9592ecdbea07b318f52d5d1b89130957b5b8106906"
+    },
+    {
+      "clip_id": 125,
+      "episodic_count": 16,
+      "semantic_count": 23,
+      "present_in_text_clip_index": true,
+      "input_signature": "d7706c396db16db95c032f5fa97c49e5e2937d0d626ba628e35ddaf87d150a20"
+    },
+    {
+      "clip_id": 126,
+      "episodic_count": 13,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "1ab2fe49fe8a65ae2a2ec1171a218dbfe108a7a721a50e47e79b4d8d9e3cfff2"
+    },
+    {
+      "clip_id": 127,
+      "episodic_count": 15,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "ba6d0814ae4958f074e628724a7d6743c8f1c218ac882a4ed164b1a6c820c7b0"
+    },
+    {
+      "clip_id": 128,
+      "episodic_count": 9,
+      "semantic_count": 13,
+      "present_in_text_clip_index": true,
+      "input_signature": "7b72a0931fca085c72b14b7913b6ef826ccb4716a11fcecfcbe561abe44313ac"
+    },
+    {
+      "clip_id": 129,
+      "episodic_count": 13,
+      "semantic_count": 10,
+      "present_in_text_clip_index": true,
+      "input_signature": "0b5cdd343133872f6c451e70a815419a015e58b989d90501775b4ee15672dfd0"
+    },
+    {
+      "clip_id": 130,
+      "episodic_count": 15,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "3a1668bc6622123529099422967359a9cd396c03ecd6b1bd2e9d18a080fc3ed8"
+    },
+    {
+      "clip_id": 131,
+      "episodic_count": 19,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "81123aeea84f2c26d72980e17ac8beea81b269b618ff8749aac162febc647258"
+    },
+    {
+      "clip_id": 132,
+      "episodic_count": 16,
+      "semantic_count": 20,
+      "present_in_text_clip_index": true,
+      "input_signature": "a96d9c3e1060a26f85fbc6f0833b85832aeee9e91eca17ae069bd2add68e21df"
+    },
+    {
+      "clip_id": 133,
+      "episodic_count": 12,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "35e96b8f360e8c1df986878dd601ded846da30ab16ae2bd0d109225fa6e60e7b"
+    },
+    {
+      "clip_id": 134,
+      "episodic_count": 6,
+      "semantic_count": 12,
+      "present_in_text_clip_index": true,
+      "input_signature": "51cd083eed3595b2a2aab400d9a56764e3556d704760aff07b81215cb919343c"
+    },
+    {
+      "clip_id": 135,
+      "episodic_count": 11,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "c92b3425b0935f4b6e8801e58c5eb639f00d7bb682881e34da26cafbad4a316f"
+    },
+    {
+      "clip_id": 136,
+      "episodic_count": 7,
+      "semantic_count": 11,
+      "present_in_text_clip_index": true,
+      "input_signature": "101878d67bf56748e5ed897857e85fbe74c5c3b95409925ec860f8359c4c41ed"
+    },
+    {
+      "clip_id": 137,
+      "episodic_count": 16,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "e3169fc0e46a696aaa759b9fc3891009d6c336973441035476fb7a573e273746"
+    },
+    {
+      "clip_id": 138,
+      "episodic_count": 18,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "2867d17072800c6023741695e1cbb326310060ca7665d2b3b675dbe294fb13fd"
+    },
+    {
+      "clip_id": 139,
+      "episodic_count": 19,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "c00236d6996a37fada07ad2d5395fab4d47a4cce36ea65fe0841e7d649576d0c"
+    },
+    {
+      "clip_id": 140,
+      "episodic_count": 18,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "32a20459de2ac68320e827939546a1caeb6aa93ea96610a7a404807e6d76084f"
+    },
+    {
+      "clip_id": 141,
+      "episodic_count": 15,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "c564672aa9047c86d77c5aff504a22e7df0f23b4aaf8eace59f3028540c6e1d5"
+    },
+    {
+      "clip_id": 142,
+      "episodic_count": 20,
+      "semantic_count": 30,
+      "present_in_text_clip_index": true,
+      "input_signature": "3cdb1b8aeb5e59f0b8e760024d765ac2fd41a3d2527a301ed42f05dd93c0170e"
+    },
+    {
+      "clip_id": 143,
+      "episodic_count": 9,
+      "semantic_count": 23,
+      "present_in_text_clip_index": true,
+      "input_signature": "47b65f0aae6fcb721d17279945aaa467e584d84b1baffea8d6a073bc4af965da"
+    },
+    {
+      "clip_id": 144,
+      "episodic_count": 14,
+      "semantic_count": 20,
+      "present_in_text_clip_index": true,
+      "input_signature": "80713589a7d3ef2d5a9eb7e284495c2fe5cb2ca1aea5b0bb09d32bca7f912572"
+    },
+    {
+      "clip_id": 145,
+      "episodic_count": 24,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "8dbf16207e482b2c2018445253d3eeacbf6880e69e9e71c920df8a93b5e48816"
+    },
+    {
+      "clip_id": 146,
+      "episodic_count": 16,
+      "semantic_count": 25,
+      "present_in_text_clip_index": true,
+      "input_signature": "8dd1ce1a6e89410a318235125428ac5fbf150c1cb157f15c5ce7183f5822b3e0"
+    },
+    {
+      "clip_id": 147,
+      "episodic_count": 21,
+      "semantic_count": 21,
+      "present_in_text_clip_index": true,
+      "input_signature": "b4ba1156675d57912e7ce81471a314ec47784067902e97e753fd5750ee1034a8"
+    },
+    {
+      "clip_id": 148,
+      "episodic_count": 14,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "93c0e68c6b9a51ea5f91b29a000a2692cacd0893b7679e649c9c00f83149eef6"
+    },
+    {
+      "clip_id": 149,
+      "episodic_count": 11,
+      "semantic_count": 12,
+      "present_in_text_clip_index": true,
+      "input_signature": "1ee7a1b1ded8901920b4207cb89466364f4b7f224f7e14565d791c89aa3e7e82"
+    },
+    {
+      "clip_id": 150,
+      "episodic_count": 8,
+      "semantic_count": 13,
+      "present_in_text_clip_index": true,
+      "input_signature": "b628b89779edaa84e42fdd834926dea36ece0a77c549154e5369d128b5731060"
+    },
+    {
+      "clip_id": 151,
+      "episodic_count": 14,
+      "semantic_count": 9,
+      "present_in_text_clip_index": true,
+      "input_signature": "6b201c977d35e6f159320cc88351356d266c66610b46c4f8ece42606e95ea69a"
+    },
+    {
+      "clip_id": 152,
+      "episodic_count": 14,
+      "semantic_count": 10,
+      "present_in_text_clip_index": true,
+      "input_signature": "0749dd2d10c62836f268f1c82cdb3b6cc5b43b49ec9088b2ca32eac080a01430"
+    },
+    {
+      "clip_id": 153,
+      "episodic_count": 16,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "11a073a1549192ae55780c368c8486a7cee685124ff03eb393b3b3a7b3441270"
+    },
+    {
+      "clip_id": 154,
+      "episodic_count": 17,
+      "semantic_count": 24,
+      "present_in_text_clip_index": true,
+      "input_signature": "8f81f7f5e891042d59d3e29f21f529b02bde6d8d152f99b8c0184534abca4eec"
+    },
+    {
+      "clip_id": 155,
+      "episodic_count": 16,
+      "semantic_count": 23,
+      "present_in_text_clip_index": true,
+      "input_signature": "dbcdb002710bbfc43e97ef7f90ce32e0e3fda1e5843625029097a17e55001ba3"
+    },
+    {
+      "clip_id": 156,
+      "episodic_count": 16,
+      "semantic_count": 22,
+      "present_in_text_clip_index": true,
+      "input_signature": "a92c116d217a9fda61ec94f799c9fa810f8b056bfd7bcd723012e862a2336004"
+    },
+    {
+      "clip_id": 157,
+      "episodic_count": 14,
+      "semantic_count": 22,
+      "present_in_text_clip_index": true,
+      "input_signature": "0ac408aaafcf325e9f340f4522b4b1f6191c6589ebe545bfc083f2ab9091d379"
+    },
+    {
+      "clip_id": 158,
+      "episodic_count": 16,
+      "semantic_count": 32,
+      "present_in_text_clip_index": true,
+      "input_signature": "2a186f59e0f3241a3c19e0431f8a23f70ff348fa029075aa25fa852ca79b3255"
+    },
+    {
+      "clip_id": 159,
+      "episodic_count": 15,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "aafaaf09c4ab6926fe3123b13142bfa1fc01744171e19208362eb67503d4b2f4"
+    },
+    {
+      "clip_id": 160,
+      "episodic_count": 10,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "148b8303d39c479909e9c429d568fdf6d8820b75fdedf272e9090888d2700ba2"
+    },
+    {
+      "clip_id": 161,
+      "episodic_count": 17,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "01159e465b949f99afa962eef97f08c1dd0eadb1db414e69dd41bc457b118f5c"
+    },
+    {
+      "clip_id": 162,
+      "episodic_count": 11,
+      "semantic_count": 26,
+      "present_in_text_clip_index": true,
+      "input_signature": "262fe0d920566f6779ebf611185688f923c768bbbfc78105aee0ae878841d5ad"
+    },
+    {
+      "clip_id": 163,
+      "episodic_count": 15,
+      "semantic_count": 22,
+      "present_in_text_clip_index": true,
+      "input_signature": "f9c3e48717b654d6c4ab15c3de564fcd8b72d4ee660ae759239f2b3b21c22199"
+    },
+    {
+      "clip_id": 164,
+      "episodic_count": 20,
+      "semantic_count": 22,
+      "present_in_text_clip_index": true,
+      "input_signature": "1aac0e606676fcfeb1c5a4ab63779bcfa66d8ee999f96aa368c9990f0dfdf1c0"
+    },
+    {
+      "clip_id": 165,
+      "episodic_count": 12,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "c6aac4d253a4f482d89735f64de4b7f4040362d8e525da1c28165c3b45d77c21"
+    },
+    {
+      "clip_id": 166,
+      "episodic_count": 17,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "e00ec46097c26161fd9f470183ac27556f269e24068445b2f95b55adfbecb126"
+    },
+    {
+      "clip_id": 167,
+      "episodic_count": 12,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "11253d528050c5c171bffc907867f54445e79afc51fe68e6956adbb187d3ec3e"
+    },
+    {
+      "clip_id": 168,
+      "episodic_count": 13,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "41eb7684f8a22c89110006277dc781a493ef45cf1f570052fd95a63be6cd28f4"
+    },
+    {
+      "clip_id": 169,
+      "episodic_count": 18,
+      "semantic_count": 20,
+      "present_in_text_clip_index": true,
+      "input_signature": "8231c76be37430bd2f53ae49845564a231149b9418b7bf2b40033ffa65e01d4e"
+    },
+    {
+      "clip_id": 170,
+      "episodic_count": 19,
+      "semantic_count": 22,
+      "present_in_text_clip_index": true,
+      "input_signature": "0035ecbc9e77354b76cc9099e895695eb59243fa01b22e5af570541cd139a84a"
+    },
+    {
+      "clip_id": 171,
+      "episodic_count": 14,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "3f2a3b0c548c005adb5cf0e0857e3d0da05cbabad880052762cb9773a3c6589e"
+    },
+    {
+      "clip_id": 172,
+      "episodic_count": 16,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "ff6ea5912d9713501aadd55579b5a9b4e99016c3df3ddc36d9cabc973536e7ed"
+    },
+    {
+      "clip_id": 173,
+      "episodic_count": 16,
+      "semantic_count": 22,
+      "present_in_text_clip_index": true,
+      "input_signature": "59b220048b148404e4d72328ff2415c01cf64583c90407e3f44283a603ede58f"
+    },
+    {
+      "clip_id": 174,
+      "episodic_count": 24,
+      "semantic_count": 22,
+      "present_in_text_clip_index": true,
+      "input_signature": "c52a5fe919191b4b117b61f35dab26465200ecc6dd0d6ac7acb01a25f865c4bf"
+    },
+    {
+      "clip_id": 175,
+      "episodic_count": 12,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "ea955888c7b2380a89f55d2d369cd20dbf3abf18dccacb42ee72930b057b421e"
+    },
+    {
+      "clip_id": 176,
+      "episodic_count": 17,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "a3bd4f6f9976f0bae4a7b1c294098c48a4fac598facc0533daf602be5454e100"
+    },
+    {
+      "clip_id": 177,
+      "episodic_count": 19,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "99c3b5590a6df08f4d2500d363439356555e3d9e4b47c9657f83f2324ad41d85"
+    },
+    {
+      "clip_id": 178,
+      "episodic_count": 14,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "06d6570fa21635cd2c3b65ad9087d820b6df9d1aa55d033d7a2e9c24a389affb"
+    },
+    {
+      "clip_id": 179,
+      "episodic_count": 22,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "343c639e8dc5d047d8b22c10ed842ba40a567a6c70c5a170d5c28928adc4fb34"
+    },
+    {
+      "clip_id": 180,
+      "episodic_count": 18,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "084fb3cdf8270d90228fddb524c76ca74428cdb00c469a4bb106eb41ca6e48cb"
+    },
+    {
+      "clip_id": 181,
+      "episodic_count": 11,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "7e68d5be9514a1d8cd222eaf50c45a932b322c0f4a4a8f11d617a7c97f2001ef"
+    },
+    {
+      "clip_id": 182,
+      "episodic_count": 7,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "545b4d8f74d6925ff7e07820d5a3174c9a8f90239908433bbcffd913c27f6f38"
+    },
+    {
+      "clip_id": 183,
+      "episodic_count": 12,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "a003f94b4fbcf81a13ee1c995f04391015be9c71b97d5280fe6d89468ef84d68"
+    },
+    {
+      "clip_id": 184,
+      "episodic_count": 11,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "c4aebf3017e8bd659774644b3def3b458aee2c89510c66191a8fd8545c523b17"
+    },
+    {
+      "clip_id": 185,
+      "episodic_count": 21,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "b8cac42c8b62d81b8f807d44f7df70b965465c92b11589842e75a5299b8842db"
+    },
+    {
+      "clip_id": 186,
+      "episodic_count": 15,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "1cf14317ff1db9057258419f11b5563b91b27b821e6c31b9144eb7e154604e62"
+    },
+    {
+      "clip_id": 187,
+      "episodic_count": 20,
+      "semantic_count": 20,
+      "present_in_text_clip_index": true,
+      "input_signature": "0c8e03925a88e00a8e253c9bee0cd3396971da368aaf154bb1e8e7760ebe9029"
+    },
+    {
+      "clip_id": 188,
+      "episodic_count": 21,
+      "semantic_count": 23,
+      "present_in_text_clip_index": true,
+      "input_signature": "4ec8c02add40a7ef49e7280d8309e011ad97ef5f3c69b3d4df6f9877c4923171"
+    },
+    {
+      "clip_id": 189,
+      "episodic_count": 18,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "25211a096fc044a62bc1ed134186802afb29f9608f9d4f01bb37a27afac75a8a"
+    },
+    {
+      "clip_id": 190,
+      "episodic_count": 12,
+      "semantic_count": 13,
+      "present_in_text_clip_index": true,
+      "input_signature": "dc494cc3dacefa8396df898865547667f3acd4e223ab9712f4d903c6feea8063"
+    },
+    {
+      "clip_id": 191,
+      "episodic_count": 15,
+      "semantic_count": 12,
+      "present_in_text_clip_index": true,
+      "input_signature": "9b124603945b53dacf3b006baef1b00b483f2a2600eca1055c0f5f75eb0aa988"
+    },
+    {
+      "clip_id": 192,
+      "episodic_count": 8,
+      "semantic_count": 13,
+      "present_in_text_clip_index": true,
+      "input_signature": "bc8fd9d1eee7d1639f95a943f4e154490202c52c9853d0dd77a033337b05fc00"
+    },
+    {
+      "clip_id": 193,
+      "episodic_count": 12,
+      "semantic_count": 13,
+      "present_in_text_clip_index": true,
+      "input_signature": "c37fa3cddee487381546d46183532fb54fc976a19e36541d1684ff4afae2339f"
+    },
+    {
+      "clip_id": 194,
+      "episodic_count": 14,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "9223180fd6980f61821a784363088e9bc141f9962c28edc443ac9cce66daf099"
+    },
+    {
+      "clip_id": 195,
+      "episodic_count": 10,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "341f0b84eea9fc0c83ed40093c66cd26bf0e215cbd58a0df9e5df01f7823288c"
+    },
+    {
+      "clip_id": 196,
+      "episodic_count": 10,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "d8920bf63ed13e69e5b2fa3420196824efc4e961aa22005fc638568a004058ac"
+    },
+    {
+      "clip_id": 197,
+      "episodic_count": 10,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "8bce35f24b6c9b403b01ac9717609b8c6ffd0b78fb7572f447e8ec10da79a0fe"
+    },
+    {
+      "clip_id": 198,
+      "episodic_count": 16,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "6523efcf9f4fcabbebf054d8494945a4157e77ef19188d4093f101cb687c83e1"
+    },
+    {
+      "clip_id": 199,
+      "episodic_count": 16,
+      "semantic_count": 20,
+      "present_in_text_clip_index": true,
+      "input_signature": "8f894f7723c57fc8e546e0837bd08f52adba51d7fa89abcc84ead0e68aecc951"
+    },
+    {
+      "clip_id": 200,
+      "episodic_count": 11,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "4d0d4d1269f283b69fc186c9a86bb6d771f553b1634296d629e590a8be9977f7"
+    },
+    {
+      "clip_id": 201,
+      "episodic_count": 11,
+      "semantic_count": 10,
+      "present_in_text_clip_index": true,
+      "input_signature": "b0bdd2bfa59cd1f03a350eb858e40d5129739aeeca654fa978ff0f055532da45"
+    },
+    {
+      "clip_id": 202,
+      "episodic_count": 15,
+      "semantic_count": 12,
+      "present_in_text_clip_index": true,
+      "input_signature": "f2557570f7f91736e25509f9b06235a8a5e13510a71305c8c0ea366f120e6627"
+    },
+    {
+      "clip_id": 203,
+      "episodic_count": 11,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "0cfa70bfab2368f3bf3161671830f56a0748cb4f34c8ae8c40eb7ff04426f300"
+    },
+    {
+      "clip_id": 204,
+      "episodic_count": 14,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "d790f12fe3ae1bfed16003896c1ec6ecc944671343e652a7f6aa931240eb9582"
+    },
+    {
+      "clip_id": 205,
+      "episodic_count": 12,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "5f8630f5b89d8f4dd3d280d87e2c32c368f32673df1181a9b904bcb1ecf9a6ad"
+    },
+    {
+      "clip_id": 206,
+      "episodic_count": 14,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "a0fdb3a0b6e460509d934bc597dad251427904e0cb138d24c8b3b2d9e396fe81"
+    },
+    {
+      "clip_id": 207,
+      "episodic_count": 8,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "961018e7d5adb777b7d7a37b6056b1a293120d1e7cd02e0e1cb0db92fab4368e"
+    },
+    {
+      "clip_id": 208,
+      "episodic_count": 8,
+      "semantic_count": 11,
+      "present_in_text_clip_index": true,
+      "input_signature": "ed481e67f30e55782e8c8ce4b843fe2a88093a446892de370cd57e053b49a7ab"
+    },
+    {
+      "clip_id": 209,
+      "episodic_count": 11,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "fb6e04947e7d591ff3f59e7d0660a8c679fe6a7579b21d0fba18a99a1af0dbce"
+    },
+    {
+      "clip_id": 210,
+      "episodic_count": 11,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "d4550599db7377952710ff80b0bdf11ace57e2a672ef42c91d276c70f56a3f42"
+    },
+    {
+      "clip_id": 211,
+      "episodic_count": 14,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "d787b463150af4c098bfa648f8489394735795867376ff32f3a601dffc8e0323"
+    },
+    {
+      "clip_id": 212,
+      "episodic_count": 14,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "988f1952d4876342e1269368dfba6f5377db1ed9084b771f890c1adeb8fe462c"
+    },
+    {
+      "clip_id": 213,
+      "episodic_count": 11,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "d7f145ff451cd3031d61d51b622b5a1f76399b1d29f1c835749f8e536767fdbb"
+    },
+    {
+      "clip_id": 214,
+      "episodic_count": 18,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "036282db5fc2be66b1f9646784bdce5815426db3afc123af7161ff6942f33e7a"
+    },
+    {
+      "clip_id": 215,
+      "episodic_count": 20,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "8825114a6796ac11268acf9535401299d3d9d9f36760810590a6070a0a3ef1ff"
+    },
+    {
+      "clip_id": 216,
+      "episodic_count": 13,
+      "semantic_count": 23,
+      "present_in_text_clip_index": true,
+      "input_signature": "8bb6dbb19a88a420f562ee9f402a7885a3f497f55e296221adc3dd50b855d92d"
+    },
+    {
+      "clip_id": 217,
+      "episodic_count": 8,
+      "semantic_count": 12,
+      "present_in_text_clip_index": true,
+      "input_signature": "014c4695cf97f92a94611620487a037939d49158f0485de199e5f7895d211f7d"
+    },
+    {
+      "clip_id": 218,
+      "episodic_count": 8,
+      "semantic_count": 11,
+      "present_in_text_clip_index": true,
+      "input_signature": "c293b75817e8f3d50c91c6e29bd9631f6db9099f00ca1b147a9017c52b36096e"
+    },
+    {
+      "clip_id": 219,
+      "episodic_count": 10,
+      "semantic_count": 13,
+      "present_in_text_clip_index": true,
+      "input_signature": "92e479ec865d99b0501273be58d6f1474f88fad410bd0259cae6053c6f84df77"
+    },
+    {
+      "clip_id": 220,
+      "episodic_count": 15,
+      "semantic_count": 12,
+      "present_in_text_clip_index": true,
+      "input_signature": "0a34a29c440d61844d03086e58d3870ce19212caaa4db1ba1c4a817638be35cb"
+    },
+    {
+      "clip_id": 221,
+      "episodic_count": 13,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "91d67835bfbd0f6b80b410bfdf7c1e8c3bbc8ea5181f09a7016ce07d07261af4"
+    },
+    {
+      "clip_id": 222,
+      "episodic_count": 12,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "5f24e78d887266a7b16a341c23e36bd2f405f83ab554b586a99cb61a71f579b6"
+    },
+    {
+      "clip_id": 223,
+      "episodic_count": 16,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "6b9ae8f0885d70897393430655764984ab4a57feab2ce357bd5c9c3f087fe568"
+    },
+    {
+      "clip_id": 224,
+      "episodic_count": 18,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "fac7a698fd197de2ba4b1bcceccc57b0c247b75f5a0073bf94a0d4a2322986ce"
+    },
+    {
+      "clip_id": 225,
+      "episodic_count": 13,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "ddae2d663039abe7e23bde023e046c6a7b48f611765e95138cef24f920df2b05"
+    },
+    {
+      "clip_id": 226,
+      "episodic_count": 15,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "7b2112495e607df4b193fb938ed5bd87d0955a8e0b8fc19752e7435b7bbe5f5b"
+    },
+    {
+      "clip_id": 227,
+      "episodic_count": 16,
+      "semantic_count": 21,
+      "present_in_text_clip_index": true,
+      "input_signature": "4a31b1f5264a618d94f2a700c9ccbd9e0924dc20e56c4a72b62b2205267b6c0f"
+    },
+    {
+      "clip_id": 228,
+      "episodic_count": 12,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "5b9955186d6829c3e165c269176e412dd39086c25cfaad766350cf4e406f2ff9"
+    },
+    {
+      "clip_id": 229,
+      "episodic_count": 15,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "d4f0945847ebab7cf8ec7fd8147ca617155df50ef5ca5a653aa830b81c584c38"
+    },
+    {
+      "clip_id": 230,
+      "episodic_count": 14,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "db7db9f17c053357a56ea4e1295cbb27a8d9478661fca702ecde521f727a2990"
+    },
+    {
+      "clip_id": 231,
+      "episodic_count": 13,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "56e43f206db5225c16b0ae66a562331ee5af68182945731c226676d1dce98305"
+    },
+    {
+      "clip_id": 232,
+      "episodic_count": 11,
+      "semantic_count": 22,
+      "present_in_text_clip_index": true,
+      "input_signature": "0b6473c970c94186ca67f5e8814fabbd8952283794908a72bbb37872488e7e37"
+    },
+    {
+      "clip_id": 233,
+      "episodic_count": 17,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "b2743f76f7a4361e0fdc2b0a064bb23ce54c036847e938dafe161b280e8f89c0"
+    },
+    {
+      "clip_id": 234,
+      "episodic_count": 12,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "1c3953f3d368fab83d1e6c10ec65d7798883ddcb1917652c9f86487246dc6517"
+    },
+    {
+      "clip_id": 235,
+      "episodic_count": 12,
+      "semantic_count": 11,
+      "present_in_text_clip_index": true,
+      "input_signature": "4f3e9ee1f7192e2d5c781b762d2ae13e508137c744e670ba74ec3af22e7aabeb"
+    },
+    {
+      "clip_id": 236,
+      "episodic_count": 7,
+      "semantic_count": 8,
+      "present_in_text_clip_index": true,
+      "input_signature": "74cbee866cf174056556f4e6835255ab401077df95063397fe3f539de77bf6b1"
+    },
+    {
+      "clip_id": 237,
+      "episodic_count": 14,
+      "semantic_count": 11,
+      "present_in_text_clip_index": true,
+      "input_signature": "232aecefd15cf9924198185963f76196af0d980c343ea79e1408898add03d9fa"
+    },
+    {
+      "clip_id": 238,
+      "episodic_count": 13,
+      "semantic_count": 12,
+      "present_in_text_clip_index": true,
+      "input_signature": "2342231999c8987a4191273bf9f03b1a3833397d2341814db98ca0caebcaca27"
+    },
+    {
+      "clip_id": 239,
+      "episodic_count": 10,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "d61d785ecafc6d99f88f1a0ca8acc2966509699b72c2f38ab0d5c688cc0da9e6"
+    },
+    {
+      "clip_id": 240,
+      "episodic_count": 10,
+      "semantic_count": 10,
+      "present_in_text_clip_index": true,
+      "input_signature": "ca98e265cfbf3a137a347b962b3daa577d73131dfe24ccb6105f8746bc4f34f7"
+    },
+    {
+      "clip_id": 241,
+      "episodic_count": 11,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "d7edb6a2c2141d6d0954a956365d017d0d285c8152c1c954c08ecf125bce4eaf"
+    },
+    {
+      "clip_id": 242,
+      "episodic_count": 19,
+      "semantic_count": 23,
+      "present_in_text_clip_index": true,
+      "input_signature": "e8cab6279b012ee2eaabc99db2ac9bb60aad8d6abe0768cda2c69172ce6adf36"
+    },
+    {
+      "clip_id": 243,
+      "episodic_count": 13,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "7ae9039710c9a16c82173dba749db62ba3ace5064bf9a9ecf8d36565dd41bd1a"
+    },
+    {
+      "clip_id": 244,
+      "episodic_count": 8,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "7abd8960095c6630f073004e3e824b7f1b2c5d31696db92d67083da0ed550831"
+    },
+    {
+      "clip_id": 245,
+      "episodic_count": 11,
+      "semantic_count": 21,
+      "present_in_text_clip_index": true,
+      "input_signature": "6afb243a8773df12815844a73c5ec31039eb0b74d968390fe761f2f830da1858"
+    },
+    {
+      "clip_id": 246,
+      "episodic_count": 16,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "4a8a3d464bfb9cf8aebd780226ef00e270f9ef1a9cfe9899a0ea2cf4298258b3"
+    },
+    {
+      "clip_id": 247,
+      "episodic_count": 23,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "e7c401e9262097d9ed928bf9f5efb3cf110e17198b828ca2ccff2b70cce37151"
+    },
+    {
+      "clip_id": 248,
+      "episodic_count": 12,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "2b658c66abff11df4c1fd0b06f9916b6474164950ae871a0e53ccdd097cd4a4b"
+    },
+    {
+      "clip_id": 249,
+      "episodic_count": 13,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "ad98a67ec6ce662f1b9e931c3609adac5867628b9a86ed7968e5c035e39510d5"
+    },
+    {
+      "clip_id": 250,
+      "episodic_count": 13,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "26d619846b4e9490005af8cc1068887594ffbcc9c06733628a95e2847ebbf7e8"
+    },
+    {
+      "clip_id": 251,
+      "episodic_count": 12,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "07db6390813c94734c70e66fd3695d4e71a4caabdd77e3b69f5f0515ce790fb0"
+    },
+    {
+      "clip_id": 252,
+      "episodic_count": 17,
+      "semantic_count": 23,
+      "present_in_text_clip_index": true,
+      "input_signature": "69deea988fbc811aa7a66a6b5bf23bd7bf93ded58c852a339d859accfa18d337"
+    },
+    {
+      "clip_id": 253,
+      "episodic_count": 10,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "ca95471f1fbb86b526ec05f6d60e7f923e2c863d03dde2ad883a5346be4d1242"
+    },
+    {
+      "clip_id": 254,
+      "episodic_count": 13,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "ff947679a2708f4bfb67e5a2ab68546c19ba5c61f5741e4071f6e40826333acc"
+    },
+    {
+      "clip_id": 255,
+      "episodic_count": 6,
+      "semantic_count": 13,
+      "present_in_text_clip_index": true,
+      "input_signature": "4ff83859eccf1e8c2818cf4f19306676bac96df3f5d821ae0513e7a9c3ff4472"
+    },
+    {
+      "clip_id": 256,
+      "episodic_count": 23,
+      "semantic_count": 23,
+      "present_in_text_clip_index": true,
+      "input_signature": "a890d7f3071c42b0c6b9dfd18dc3cce66c63540e0db62c1419a87798eb29cc1a"
+    },
+    {
+      "clip_id": 257,
+      "episodic_count": 12,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "1536aca33f8ce4dd038ef876ff64f06efa9309f158b24962305a0509ded39301"
+    },
+    {
+      "clip_id": 258,
+      "episodic_count": 20,
+      "semantic_count": 18,
+      "present_in_text_clip_index": true,
+      "input_signature": "579db49988ecc92d9e269f1fe18a00dd9a2295b73a2dbfa09d1b28800f76d197"
+    },
+    {
+      "clip_id": 259,
+      "episodic_count": 11,
+      "semantic_count": 21,
+      "present_in_text_clip_index": true,
+      "input_signature": "1b4312370637e808858ab05a376a54ba0aca5a1b9ca32347b18506effc1be51a"
+    },
+    {
+      "clip_id": 260,
+      "episodic_count": 14,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "67b5d6156de443b47b8053dd7e1cb8f8c5ced5f257179538b22bca4e54d9489c"
+    },
+    {
+      "clip_id": 261,
+      "episodic_count": 13,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "e8c39c422b54b63dcfdecd4a1d4ec968fd9082d2f07116b4c3c59b2d473e456f"
+    },
+    {
+      "clip_id": 262,
+      "episodic_count": 10,
+      "semantic_count": 15,
+      "present_in_text_clip_index": true,
+      "input_signature": "1bd282201db82f4d419c783d946ea5613cb04ad2c645334420dfef22180421a1"
+    },
+    {
+      "clip_id": 263,
+      "episodic_count": 12,
+      "semantic_count": 13,
+      "present_in_text_clip_index": true,
+      "input_signature": "e135931ec6fd9e7043c52a31b0f954b5df5bd3b0845de330077dad7129ebdba2"
+    },
+    {
+      "clip_id": 264,
+      "episodic_count": 6,
+      "semantic_count": 9,
+      "present_in_text_clip_index": true,
+      "input_signature": "e3178e32e58502348b18b8b2448700af6df341773b41a9ee920f55c6e85fec6b"
+    },
+    {
+      "clip_id": 265,
+      "episodic_count": 7,
+      "semantic_count": 9,
+      "present_in_text_clip_index": true,
+      "input_signature": "f62b1953d87901552f8db3aabb9a567c11d03f559153e83e9bd250651c7f57c5"
+    },
+    {
+      "clip_id": 266,
+      "episodic_count": 12,
+      "semantic_count": 12,
+      "present_in_text_clip_index": true,
+      "input_signature": "6f66fbbcdef2bc5dbaa90b3d464b1ef7d4fbda7ef220691fccf4e7d3e3acd282"
+    },
+    {
+      "clip_id": 267,
+      "episodic_count": 10,
+      "semantic_count": 10,
+      "present_in_text_clip_index": true,
+      "input_signature": "cbd7f4c762952a08ed6606816f2029e765293b55c2aa8e94797d222028136b80"
+    },
+    {
+      "clip_id": 268,
+      "episodic_count": 11,
+      "semantic_count": 12,
+      "present_in_text_clip_index": true,
+      "input_signature": "52693433f7cb5babaa8b78a0f10880c84266c0b0b6e30e6a7b5c039e88b0beef"
+    },
+    {
+      "clip_id": 269,
+      "episodic_count": 10,
+      "semantic_count": 12,
+      "present_in_text_clip_index": true,
+      "input_signature": "b7c1b62e0811558ad033278c654612c0a0b48708aeab76d1a675c4c616f09727"
+    },
+    {
+      "clip_id": 270,
+      "episodic_count": 11,
+      "semantic_count": 20,
+      "present_in_text_clip_index": true,
+      "input_signature": "8ca2ec71cab5aa3014bd67462f8532cb3b2560407d98085edbb3e75b2eb8067e"
+    },
+    {
+      "clip_id": 271,
+      "episodic_count": 8,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "2d925243fbbb9171ee9656e513ea38eb150292907764871a2e89af42b23f2fa1"
+    },
+    {
+      "clip_id": 272,
+      "episodic_count": 10,
+      "semantic_count": 11,
+      "present_in_text_clip_index": true,
+      "input_signature": "29a4a51523fd56b613d067c11b3e841a2face533b25b58a7cdb3b7bd00f6528d"
+    },
+    {
+      "clip_id": 273,
+      "episodic_count": 13,
+      "semantic_count": 16,
+      "present_in_text_clip_index": true,
+      "input_signature": "e011bc7348caa858fc65a972b238443fadebb8f73d65fa3144744a2cb5d596ad"
+    },
+    {
+      "clip_id": 274,
+      "episodic_count": 25,
+      "semantic_count": 17,
+      "present_in_text_clip_index": true,
+      "input_signature": "b3171337466f498c1f3db6bbcaafa4528c862d942fcd9d252debd593fcbe85c7"
+    },
+    {
+      "clip_id": 275,
+      "episodic_count": 14,
+      "semantic_count": 19,
+      "present_in_text_clip_index": true,
+      "input_signature": "7a734a7a7e49e54acf179881c3cddad68892bd6d691da52f553d50ce2fa0d28f"
+    },
+    {
+      "clip_id": 276,
+      "episodic_count": 12,
+      "semantic_count": 12,
+      "present_in_text_clip_index": true,
+      "input_signature": "af5375a0a336da065e26713e71e8a5d784e72315f32b702cb5ad635f3768711c"
+    },
+    {
+      "clip_id": 277,
+      "episodic_count": 6,
+      "semantic_count": 8,
+      "present_in_text_clip_index": true,
+      "input_signature": "91472cfac88bbb19e4adae09556e55b096ce0a5afd4c0b38ef5354ed0672e3be"
+    },
+    {
+      "clip_id": 278,
+      "episodic_count": 3,
+      "semantic_count": 10,
+      "present_in_text_clip_index": true,
+      "input_signature": "52e13b78634098a0cc8e6ce8023f5d90fe456b26a5c1dc78f47c450a70bf1101"
+    },
+    {
+      "clip_id": 279,
+      "episodic_count": 3,
+      "semantic_count": 22,
+      "present_in_text_clip_index": true,
+      "input_signature": "23599d2996d9df9a88a2e7bf075d4ca8f7f3ab903d38ea9c44aeeb262010f828"
+    },
+    {
+      "clip_id": 280,
+      "episodic_count": 3,
+      "semantic_count": 7,
+      "present_in_text_clip_index": true,
+      "input_signature": "c4d4ba6fc690b7da577de417ecac11a047cffcba0cbdcdb03da550748b01f851"
+    },
+    {
+      "clip_id": 281,
+      "episodic_count": 4,
+      "semantic_count": 10,
+      "present_in_text_clip_index": true,
+      "input_signature": "0b67b47e82dc639f1843a5f066ae12bffe1f1ad03d7e55de57e0febf74c80f6d"
+    },
+    {
+      "clip_id": 282,
+      "episodic_count": 13,
+      "semantic_count": 8,
+      "present_in_text_clip_index": true,
+      "input_signature": "e9e5174ab9fea1bb4daa750586a5a2d4f7345fefa54241b984f0286e07bdc57f"
+    },
+    {
+      "clip_id": 283,
+      "episodic_count": 13,
+      "semantic_count": 12,
+      "present_in_text_clip_index": true,
+      "input_signature": "d3bb224d3dc9f49130dcbc18ba9a467d436c545a62edef40150a54c9b66ae543"
+    },
+    {
+      "clip_id": 284,
+      "episodic_count": 12,
+      "semantic_count": 14,
+      "present_in_text_clip_index": true,
+      "input_signature": "7382738ef4cde825317fe3e21365ef87940bb3afdcd0a1d047c5a86f5cdf7407"
+    },
+    {
+      "clip_id": 285,
+      "episodic_count": 6,
+      "semantic_count": 5,
+      "present_in_text_clip_index": true,
+      "input_signature": "c0ae3f881abe239bfd132e6bd327fc76bb9d0bccd8e813590048fae3b82d754a"
+    }
+  ],
+  "planned_clips": 286,
+  "all_clips_present": true,
+  "checkpoints": [
+    {
+      "path": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/runs/m3-rebench-20261206-shawshank/memory.checkpoint.pkl",
+      "bytes": 91656102,
+      "sha256": "0e0116810c49512e79f543a5cbde29528e375f623ef7e93f6bbb42db91f43400"
+    },
+    {
+      "path": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/runs/m3-rebench-20261206-shawshank/memory.checkpoint.previous.pkl",
+      "bytes": 91553106,
+      "sha256": "d07eea3f608b5fea0753cde2f0d303ff355d4d544981783915b42e26be750a12"
+    }
+  ],
+  "build_progress": {
+    "stage": "memorize",
+    "status": "complete",
+    "completed_clips": 286,
+    "total_clips": 286,
+    "nodes": 8813,
+    "edges": 8388,
+    "signature": "b02fb975a9a1800353e10437def9060421df929305ef8f49b64f3ddf2c08cfb4",
+    "updated_at_unix": 1796619059.6046977
+  }
+}

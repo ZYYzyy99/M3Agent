@@ -1,0 +1,19 @@
+{
+  "event_id": "13e77c98391c4da6a01e37e22fd97873",
+  "request_id": "ea414c3c2ce04c07b6957191d77c8054",
+  "span_id": "ea414c3c2ce04c07b6957191d77c8054",
+  "parent_span_id": null,
+  "event_type": "pipeline_stage_end",
+  "experiment_id": "m3-rebench-profiler-memory",
+  "run_id": "run-001",
+  "session_id": "9f644a89b57a48ed93c55d86c13d8bdf",
+  "stage": "profiler-memory",
+  "start_time_utc": "2026-12-07T04:58:29.053419+00:00",
+  "monotonic_start_s": 157938.639770466,
+  "status": "success",
+  "log": "/home/liangh/Project-VideoMemory/zyy/m3-agent-repro/output/rebench/m3-rebench-20261206/profiler/profiler-memory.9f644a89b57a48ed93c55d86c13d8bdf.log",
+  "pid": 188659,
+  "end_time_utc": "2026-12-07T04:59:46.236201+00:00",
+  "seconds": 77.18282441599877,
+  "exit_code": 0
+}
